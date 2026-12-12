@@ -1,64 +1,95 @@
-# Lista de pendências de conteúdo — Portal PIJ D4571
+# Lista de pendências de conteúdo do Portal PIJ D4571
 
-Todos os itens abaixo aparecem no protótipo como placeholder visual
-`[[entre colchetes duplos]]` (fundo Powder Blue, texto Royal Blue) ou com o
-rótulo **"exemplo ilustrativo"**. Nada deve ir ao ar antes de a Comissão
-Distrital preencher/validar cada item.
+Os itens abaixo aparecem no protótipo como conteúdo pendente (sublinhado
+tracejado; no painel do protótipo, a opção "Destacar conteúdo pendente" mostra
+cada um entre colchetes duplos) ou com o rótulo "exemplo ilustrativo". Nada
+deve ir ao ar antes de a Comissão Distrital preencher ou validar cada item.
+
+A avaliação do estudo de UX e a lista do que já foi aplicado estão em
+`PLANO-UX.md`.
 
 ## Globais (aparecem em várias páginas)
 
 | Item | Onde aparece | O que falta |
 |---|---|---|
-| Rótulo do ciclo (ex.: 2027/2028) | Faixa de prazo, edital, calendário | Definir o ciclo vigente |
-| Datas de abertura e encerramento das inscrições | Faixa de prazo (contador), Quero ir › Prazos, Calendário | Datas oficiais do edital — hoje o site usa datas demonstrativas (01/08–31/10/2026) |
-| E-mail institucional do programa | Contato, rodapé | Confirmar se contato.rye@intercambiod4571.org (último edital) segue ativo — o domínio saiu do ar |
-| Endereço da secretaria | Contato | Confirmar vigência do endereço do último edital (Rua Cap. Emydio Moreira, 109 — Aparecida/SP) |
-| Logo oficial | Cabeçalho, rodapé | Feito: o site usa o PNG oficial. Falta só uma versão para fundo escuro, se existir |
-| Fontes | Todo o site | Feito: Archivo (títulos) e Open Sans (texto) hospedadas no próprio site, licença OFL. Avaliar se a Comissão prefere Frutiger/Sentinel licenciadas |
+| Rótulo do ciclo (ex.: 2028/2029) | Faixa de prazo, edital, calendário | Definir o ciclo vigente |
+| Datas de abertura e encerramento das inscrições | Faixa de prazo, Quero ir › Prazos, Calendário | Datas oficiais do próximo edital. Hoje o site usa datas de demonstração (01/08 a 31/10/2026) |
+| Domínio e e-mail oficiais | Contato, rodapé | Escolher um domínio único. Hoje aparecem intercambiod4571.org.br, intercambiod4571.org (e-mail contato.rye@ do edital 2025/26), um .com.br no diretório da ABIJ e um Gmail como chave PIX |
+| WhatsApp oficial | Contato, rodapé, botões | Confirmar o número institucional e o horário de atendimento |
+| Endereço da secretaria | Contato | Confirmar o endereço do edital 2025/26 (Rua Cap. Emydio Moreira, 109, Aparecida/SP) |
+| Logo oficial | Cabeçalho, rodapé | Feito: o site usa o PNG oficial. Falta uma versão para fundo escuro, se existir |
+| Fontes | Todo o site | Feito: Open Sans (títulos condensados e texto) e Georgia (citações), as alternativas gratuitas que o Brand Center indica para Frutiger e Sentinel |
+
+## Divergências entre os documentos oficiais (a Comissão precisa decidir)
+
+1. **Idade na Longa Duração.** O Edital 007 (item B.3) pede de 15 anos a 17
+   anos e 6 meses na data do embarque. O Regulamento (itens 4.1 e 4.3) fala em
+   até 18 anos incompletos na data da viagem. O site mostra a regra do edital e
+   aponta a divergência.
+2. **Número de famílias anfitriãs.** O Edital 007 pede no mínimo três famílias,
+   contando a própria, mais uma adicional que soma pontos. O Regulamento pede a
+   própria e mais três (item 4.9) e, no item 2.2.4, no mínimo três famílias
+   totalizando de 10 a 12 meses.
+3. **Regras de conduta.** O anexo do Edital 007 cita a "regra dos 6 D's"
+   do RI. O Regulamento (item 3.3) lista nove proibições. O site agora segue o
+   Regulamento.
+4. **Duração da Curta Duração.** O site antigo mostra 3 a 8 semanas na home e
+   2 semanas a 3 meses na página do programa. Falta a duração oficial.
+
+## Dados que só a Comissão pode fornecer
+
+- Composição dos R$ 16.500 de custos fixos (o edital não detalha).
+- Lista de países e distritos parceiros do ciclo.
+- Quantos jovens o distrito envia e recebe por ano.
+- Datas do próximo ciclo, da Curta Duração e dos Camps.
+- Status de certificação do distrito no ano rotário vigente.
+- Lista de clubes certificados do próximo ciclo. A de 2025/26 (29 clubes,
+  Edital 007, item 18) já está no site, na busca de clube e na página de Clubes.
+- Se o distrito mantém o NGSE, que deixou de ser programa oficial do Rotary
+  International em julho de 2024, e com quais regras.
+- Número oficial de clubes e associados. Comunicados do distrito de novembro
+  de 2026 falam em 87 clubes e 1.509 associados; confirmar com a governadoria.
 
 ## Fotos
 
-- As fotos atuais são ilustrativas (Unsplash, créditos em `assets/fotos/CREDITOS.md`). Substituir por fotos do distrito com termo de autorização de uso de imagem, principalmente as de pessoas.
+- As fotos atuais são ilustrativas (Unsplash, créditos em
+  `assets/fotos/CREDITOS.md`). Substituir por fotos do distrito com termo de
+  autorização de uso de imagem, principalmente as de pessoas.
+- Roteiro sugerido pelo estudo para fotos reais: rostos em destaque só de
+  ex-intercambistas e Rotex com 18 anos ou mais; jovens em intercâmbio de
+  costas, em plano aberto ou em detalhes (blazer, pins, mala, bandeira); colegas
+  de escola nunca identificáveis; autorização escrita e revogável de cada pessoa
+  identificável, assinada pelo responsável; nenhuma peça combina nome completo,
+  escola e bairro.
+- Depoimentos de pais de ex-intercambistas (adultos falando ao público que
+  decide).
 
 ## Home
 
-- Foto documental do hero (intercambistas reais, com termo de imagem).
-- Número de jovens já enviados pelo D4571 (bloco "Números").
-- Depoimentos reais com nome, cidade, destino, ano, foto e termo de
-  autorização — os 4 atuais são fictícios e rotulados.
+- Depoimentos reais com nome, cidade, destino, ano e termo de autorização. Os
+  atuais são fictícios e rotulados.
 - Três notícias reais com data (as atuais são ilustrativas).
-- Foto do bloco "Seja uma família anfitriã".
 
 ## Sobre
 
 - Nomes dos titulares das 9 funções da comissão (estrutura já montada).
-- Número oficial de clubes e rotarianos do distrito (fontes divergem: 98
-  clubes/1.609 rotarianos × ~50 clubes no diretório navegável).
-- Foto documental da Alcione com intercambistas; foto de projeto comunitário;
-  foto de encontro ROTEX.
+- Foto documental da Alcione com intercambistas.
 
 ## Quero ir
 
-- **Taxa de inscrição** e **taxa distrital de participação** do D4571
-  (as faixas exibidas são explicitamente de outros distritos, ciclo 2026-27).
-- Lista oficial de países parceiros e vagas do ciclo (grade atual rotulada
-  como ilustrativa).
+- Valores do próximo ciclo. O site publica, como referência, os do Edital 007
+  (2025/26): inscrição de R$ 1.000 e custos fixos de R$ 16.500 em até 6 vezes.
+- Lista oficial de países parceiros e vagas do ciclo (grade atual ilustrativa).
 - Datas de cada uma das 10 etapas do processo seletivo.
-- **Edital do ciclo vigente** em PDF. ✔ Já recuperados do site anterior e
-  publicados em `docs/`: Edital 007 (LTEP 2025/26), Edital 008 (Jovem
-  Destaque), errata de 17/08/2025, Regulamento P.I.I.J. assinado (set/2025)
-  e as 5 fichas/termos em DOCX — todos marcados como "Ciclo 2025/26 ·
-  histórico"; falta confirmar a vigência do Regulamento.
-- Situação do programa de bolsas no ciclo vigente (o Edital 008 de 2025/26
-  já está publicado como referência: 1 vaga, escola pública, renda ≤ 3 SM).
-- Valores do ciclo vigente (o site já publica, como referência histórica, os
-  valores do Edital 007 2025/26: inscrição R$ 1.000; taxa distrital
-  R$ 16.500 em até 6 parcelas).
+- Edital do ciclo vigente em PDF. Os documentos de 2025/26 estão em `docs/`:
+  Edital 007 (LTEP), Edital 008 (Jovem Destaque), errata de 17/08/2025,
+  Regulamento assinado (em vigor desde 01/07/2025) e as 5 fichas e termos em
+  DOCX.
+- Situação do Programa Jovem Destaque no ciclo vigente (em 2025/26: 1 vaga,
+  escola pública ou bolsista integral, renda de até 3 salários mínimos).
 - Prazo de resposta ao formulário de interesse ("em até N dias úteis").
 - Texto oficial do termo de compromisso e da autorização de uso de imagem
-  (checkboxes da etapa 5 do wizard).
-- Diretório de clubes por cidade (o seletor de clube patrocinador hoje lista
-  cidades, não clubes).
+  (etapa 5 da inscrição).
 
 ## Quero hospedar
 
@@ -67,9 +98,9 @@ Distrital preencher/validar cada item.
 
 ## Inbounds
 
-- Checklist detalhado de documentos do inbound (visto/CRNM).
+- Checklist detalhado de documentos do inbound (visto e CRNM).
 - Nome e contato 24 h da coordenação de inbounds.
-- Guia de boas-vindas ("survival kit") em PDF.
+- Guia de boas-vindas em PDF.
 
 ## Clubes e rotarianos
 
@@ -79,36 +110,39 @@ Distrital preencher/validar cada item.
 
 ## Proteção à Juventude
 
-- Nome e contato direto do Representante Distrital de Proteção aos Jovens.
+- Nome e contato direto do Representante Distrital de Proteção aos Jovens (o
+  botão "Canal de proteção" do rodapé já leva ao bloco de denúncia).
 - Política Distrital de Proteção à Juventude em PDF.
 - Conferir a redação oficial em português da Declaração de Conduta (o site usa
   tradução de referência, sinalizada como tal).
 
 ## Documentos
 
-- Todos os PDFs: ficha de inscrição, termo de compromisso, autorização de
-  imagem, edital, manuais próprios do distrito.
-- Acervo histórico de editais anteriores (recuperar do domínio fora do ar).
+- Manuais próprios do distrito e autorização de imagem do ciclo.
+- Acervo de editais anteriores.
 
-## Privacidade / LGPD
+## Privacidade e LGPD
 
-- **Entidade legal controladora dos dados + CNPJ** — pendência crítica: a
-  associação anterior (CNPJ 34.606.242/0001-45) consta baixada desde
-  06/2025; confirmar a estrutura sucessora antes de coletar dados de menores.
+- **Entidade legal controladora dos dados e CNPJ.** Pendência crítica. A
+  associação anterior (CNPJ 34.606.242/0001-45) consta baixada desde 06/2025.
+  O Edital 007 (item E.1) indica pagamentos à Associação de Rotary Clubs do
+  Distrito 4571, CNPJ 34.438.947/0001-09: confirmar se é a entidade controladora
+  e a situação cadastral antes de coletar dados de menores.
 - E-mail do Encarregado de Dados (DPO).
 - Prazos de retenção de dados.
-- Revisão jurídica do texto completo da política.
-
-## Dados em conflito nas fontes (tratados como placeholder)
-
-1. Número de famílias anfitriãs mínimas por intercambista (2 × 3).
-2. Faixa etária do NGSE (18–25 × 18–30).
-3. Número total de clubes do distrito.
+- Revisão jurídica do texto completo da política, incluindo o ECA Digital
+  (Lei 15.211/2025) e as três autorizações separadas do formulário de interesse.
+- Versão da política em linguagem simples para adolescentes.
 
 ## Decisões de produto que cabem à Comissão
 
-- Confirmar o prazo-alvo de resposta dos formulários (SLA dos voluntários).
-- Validar a regra etária aplicada nos formulários (hoje: LTEP/STEP 15–18,
-  Camps 13–25, NGSE 18–30, com aviso explicativo).
-- Definir se a inscrição formal (wizard) ficará no site ou em sistema próprio
-  (exige backend seguro — ver "fora do escopo" na entrega).
+- Prazo-alvo de resposta dos formulários (SLA dos voluntários).
+- Regra etária usada nos formulários. Hoje: Longa Duração calculada pela regra
+  do edital (15 anos a 17 anos e 6 meses no embarque), Curta Duração 15 a 18,
+  Camps 13 a 25, NGSE a partir de 18, sempre com aviso explicativo.
+- Contato do responsável: hoje obrigatório para menores de 18. O estudo sugere
+  obrigatório abaixo de 16 e opcional aos 16 e 17; validar com assessoria
+  jurídica.
+- Se a inscrição formal ficará no site ou com o clube, como manda o edital.
+  O estudo recomenda que o site faça só uma pré-inscrição de três etapas, sem
+  CPF, dados de saúde ou fotos.

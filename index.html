@@ -372,7 +372,7 @@ p{max-width:var(--largura-texto)}
     color:var(--rotary-royal-blue);text-decoration:none;white-space:nowrap;
   }
   .nav-item>a:hover,.nav-item>button:hover{background:var(--rotary-powder-blue);color:var(--rotary-royal-blue)}
-  .nav-item>a[aria-current="page"],.nav-item>button[aria-current="page"]{box-shadow:inset 0 -3px 0 var(--rotary-gold)}
+  .nav-item>a[aria-current="page"],.nav-item>button[aria-current="page"]{box-shadow:inset 0 -3px 0 var(--rotary-royal-blue)}
   .nav-item>button .seta-menu{transition:transform var(--transicao);font-size:.7em}
   .nav-item>button[aria-expanded="true"] .seta-menu{transform:rotate(180deg)}
   .submenu{
@@ -965,17 +965,16 @@ dialog.modal::backdrop{background:rgba(0,0,0,.5)}
 </style>
 <style>
 /* ══════════════════════════════════════════════════════════════════════════
-   VISUAL 2: tipografia real (Archivo nos títulos, Open Sans no texto),
+   VISUAL 2: Open Sans condensada nos títulos e Open Sans no texto,
    formas retas, sem sombras, fotos e faixas escuras
    ══════════════════════════════════════════════════════════════════════════ */
-@font-face{font-family:"Archivo";src:url(assets/fonts/archivo-latin-wdth.woff2) format("woff2");font-weight:100 900;font-stretch:62% 125%;font-display:swap}
-@font-face{font-family:"Open Sans";src:url(assets/fonts/open-sans-latin-wght.woff2) format("woff2");font-weight:300 800;font-style:normal;font-display:swap}
+@font-face{font-family:"Open Sans";src:url(assets/fonts/open-sans-latin-wdth.woff2) format("woff2");font-weight:300 800;font-stretch:75% 100%;font-style:normal;font-display:swap}
 @font-face{font-family:"Open Sans";src:url(assets/fonts/open-sans-latin-wght-italic.woff2) format("woff2");font-weight:300 800;font-style:italic;font-display:swap}
 :root{
-  --fonte-display:"Archivo","Arial Narrow",Arial,sans-serif;
+  --fonte-display:"Open Sans","Arial Narrow",Arial,sans-serif;
   --fonte-condensada:var(--fonte-display);
-  --fonte-serifada:var(--fonte-primaria);
-  --noite:#101216;
+  --fonte-serifada:Georgia,"Times New Roman",serif;
+  --noite:#000000;
   --cor-fundo-alt:#F3F1ED;
   --raio-sm:2px;--raio-md:3px;--raio-lg:4px;--raio-pill:2px;
   --sombra-1:none;--sombra-2:none;
@@ -993,9 +992,13 @@ h2.titulo-condensado{font-size:clamp(2.5rem,1.4rem + 4vw,4.5rem)}
 .pagina-hero h1{font-size:clamp(3rem,1.5rem + 6vw,6.5rem);max-width:none}
 .pagina-hero .lead{font-size:1.125rem;max-width:40rem}
 .pagina-hero{padding-block:clamp(3.5rem,2rem + 6vw,6.5rem)}
-.pagina-hero.com-foto{
-  background:linear-gradient(90deg,rgba(0,0,0,.74) 0%,rgba(0,0,0,.42) 55%,rgba(0,0,0,.12) 100%),var(--foto) center/cover no-repeat;
-  padding-block:clamp(6rem,3rem + 10vw,11rem) clamp(3rem,2rem + 3vw,4.5rem);
+.pagina-hero.com-foto{background:var(--rotary-royal-blue);padding:0;display:grid}
+.pagina-hero.com-foto::before{content:"";display:block;min-height:14rem;background:var(--foto) center/cover no-repeat}
+.pagina-hero.com-foto .container{padding-block:clamp(2.5rem,1.5rem + 3vw,4rem)}
+@media(min-width:900px){
+  .pagina-hero.com-foto{grid-template-columns:minmax(0,1.2fr) minmax(0,1fr)}
+  .pagina-hero.com-foto::before{grid-column:2;grid-row:1;min-height:100%}
+  .pagina-hero.com-foto .container{grid-column:1;grid-row:1;max-width:none;margin:0;padding-block:clamp(4rem,2rem + 5vw,7rem);padding-inline:max(var(--esp-6),calc((100vw - var(--largura-conteudo)) / 2 + var(--esp-6))) var(--esp-6)}
 }
 .pagina-hero.com-foto .lead,.pagina-hero.com-foto .trilha,.pagina-hero.com-foto .trilha a{color:#fff}
 .cabecalho-secao{max-width:60rem}
@@ -1037,8 +1040,8 @@ h2.titulo-condensado{font-size:clamp(2.5rem,1.4rem + 4vw,4.5rem)}
 @media(min-width:960px){.h-hero-corpo{grid-template-columns:minmax(0,5fr) minmax(0,7fr)}}
 .h-hero .lead{color:#fff;font-size:1.15rem;max-width:34rem}
 .h-hero .hero-ctas{margin:var(--esp-5) 0 var(--esp-6)}
-.h-fatos{border-top:1px solid #5C7DB5;list-style:none;padding:0;max-width:34rem}
-.h-fatos li{border-bottom:1px solid #5C7DB5}
+.h-fatos{border-top:1px solid var(--rotary-powder-blue);list-style:none;padding:0;max-width:34rem}
+.h-fatos li{border-bottom:1px solid var(--rotary-powder-blue)}
 .h-fatos a{display:flex;justify-content:space-between;gap:var(--esp-4);padding:.8rem 0;color:#fff;text-decoration:none;font-size:.95rem}
 .h-fatos a strong{font-family:var(--fonte-display);font-stretch:80%;font-weight:760;text-transform:uppercase;color:var(--rotary-gold);flex:none}
 .h-fatos a:hover{color:var(--rotary-gold)}
@@ -1055,10 +1058,10 @@ h2.titulo-condensado{font-size:clamp(2.5rem,1.4rem + 4vw,4.5rem)}
 
 .faixa-noite{background:var(--noite);color:#fff}
 .faixa-noite h2,.faixa-noite h3{color:#fff}
-.faixa-noite p{color:#C9CDD4}
+.faixa-noite p{color:var(--rotary-silver)}
 .h-numeros{display:grid;gap:var(--esp-6) var(--esp-5);grid-template-columns:repeat(2,minmax(0,1fr));margin-top:var(--esp-7)}
 @media(min-width:900px){.h-numeros{grid-template-columns:repeat(4,minmax(0,1fr))}}
-.h-numeros div{border-top:1px solid #3A3F48;padding-top:var(--esp-4)}
+.h-numeros div{border-top:1px solid var(--rotary-charcoal);padding-top:var(--esp-4)}
 .h-numeros strong{display:block;font-family:var(--fonte-display);font-stretch:66%;font-weight:860;font-size:clamp(3rem,2rem + 3vw,4.75rem);line-height:.95;color:#fff}
 .h-numeros strong span{color:var(--rotary-gold)}
 .h-numeros p{margin-top:.35rem;font-size:.95rem}
@@ -1076,14 +1079,14 @@ h2.titulo-condensado{font-size:clamp(2.5rem,1.4rem + 4vw,4.5rem)}
 .foto-card .fc-nome{font-family:var(--fonte-display);font-stretch:68%;font-weight:850;text-transform:uppercase;font-size:clamp(1.5rem,1.2rem + 1vw,2.1rem);line-height:1;color:var(--rotary-royal-blue)}
 .foto-card .fc-meta{font-size:.85rem;color:var(--cor-texto-suave)}
 .faixa-noite .foto-card .fc-nome{color:#fff}
-.faixa-noite .foto-card .fc-meta{color:#AEB4BE}
+.faixa-noite .foto-card .fc-meta{color:var(--rotary-smoke)}
 .foto-card .fc-desc{font-size:.95rem;margin-top:.35rem}
 
 .h-passos-grade{display:grid;gap:var(--esp-7);align-items:center}
 @media(min-width:960px){.h-passos-grade{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
 .h-passos{list-style:none;padding:0;counter-reset:passo;margin-top:var(--esp-6)}
 .h-passos li{display:grid;grid-template-columns:3.5rem minmax(0,1fr);gap:var(--esp-4);padding:var(--esp-4) 0;border-top:1px solid var(--cor-borda);counter-increment:passo}
-.h-passos li::before{content:counter(passo,decimal-leading-zero);font-family:var(--fonte-display);font-stretch:66%;font-weight:860;font-size:2.4rem;line-height:1;color:var(--rotary-gold)}
+.h-passos li::before{content:counter(passo,decimal-leading-zero);font-family:var(--fonte-display);font-stretch:66%;font-weight:860;font-size:2.4rem;line-height:1;color:var(--rotary-royal-blue)}
 .h-passos h3{font-size:1.35rem;margin-bottom:.2rem}
 .h-passos p{font-size:.95rem}
 .h-passos-foto{aspect-ratio:4/5}
@@ -1147,8 +1150,8 @@ body:not(.revisao) .so-revisao{display:none}
 .pais-idioma{font-size:.875rem;color:var(--cor-texto-suave);text-align:right}
 /* depoimentos da Home */
 .h-depo{list-style:none;padding:0;display:grid;gap:var(--esp-6);grid-template-columns:repeat(auto-fit,minmax(16rem,1fr))}
-.h-depo li{border-top:3px solid var(--rotary-gold);padding-top:var(--esp-5)}
-.h-depo blockquote p{font-size:1.15rem;line-height:1.55;font-style:italic;color:var(--rotary-royal-blue);max-width:none}
+.h-depo li{border-top:3px solid var(--rotary-royal-blue);padding-top:var(--esp-5)}
+.h-depo blockquote p{font-family:var(--fonte-serifada);font-size:1.15rem;line-height:1.55;font-style:italic;color:var(--rotary-royal-blue);max-width:none}
 .h-depo-autor{margin-top:var(--esp-4);display:flex;flex-direction:column;gap:.15rem;font-size:.9rem}
 .h-depo-autor span{color:var(--cor-texto-suave)}
 .h-numeros strong{font-variant-numeric:lining-nums tabular-nums}
@@ -1162,6 +1165,43 @@ body:not(.revisao) .so-revisao{display:none}
   .h-hero{padding-top:var(--esp-5)}
   .h-hero .hero-ctas .botao{flex:1 1 100%}
 }
+
+
+/* ── Marca: escala com Open Sans condensada e regras de cor do Brand Center ── */
+h1,.titulo-condensado,.h-numeros strong,.foto-card .fc-nome,.pais-item .pais-nome,.h-passos li::before{font-stretch:75%;font-weight:800}
+h3,h4{font-stretch:100%;font-weight:700;letter-spacing:0}
+.h-hero h1{font-size:clamp(3rem,.9rem + 7.2vw,8.25rem);line-height:.9}
+h2.titulo-condensado{font-size:clamp(2.25rem,1.2rem + 3.2vw,3.75rem);line-height:.95}
+h2.titulo-longo{font-size:clamp(1.9rem,1.2rem + 2.4vw,3rem);line-height:1.05}
+.pagina-hero h1{font-size:clamp(2.5rem,1.2rem + 4.4vw,5rem)}
+.pagina-hero.compacta h1{font-size:clamp(2.1rem,1.3rem + 2.6vw,3.4rem)}
+.foto-card .fc-nome{font-size:clamp(1.35rem,1.1rem + .8vw,1.85rem)}
+/* botões: caixa normal (caixa alta só cabe em rótulos de até três palavras) */
+.botao{font-stretch:87.5%;font-weight:700;text-transform:none;letter-spacing:0;font-size:1rem}
+.botao-grande{font-size:1.1rem}
+/* dourado sobre branco não tem contraste: no claro ele ganha contorno azul */
+.botao-dourado{border-color:var(--rotary-royal-blue)}
+.h-hero .botao-dourado,.h-hospedar .botao-dourado,.pagina-hero .botao-dourado,.faixa-noite .botao-dourado{border-color:transparent}
+.h-hero .botao-dourado:hover,.h-hospedar .botao-dourado:hover{background:#fff;color:var(--rotary-royal-blue)}
+/* ── Estudo UX: componentes novos ──────────────────────────────────────── */
+.h-fonte{margin-top:var(--esp-5);font-size:.8rem;color:var(--rotary-silver)}
+.h-pais{margin:calc(-1 * var(--esp-3)) 0 var(--esp-5)}
+.h-pais a{color:#fff;font-weight:600;text-underline-offset:3px}
+.h-pais a:hover{color:var(--rotary-gold)}
+.h-acoes{display:flex;flex-wrap:wrap;gap:var(--esp-4) var(--esp-5);align-items:center;margin-top:var(--esp-5)}
+.h-nota-18{margin-top:var(--esp-6);font-size:.95rem;max-width:48rem}
+.faixa-noite .h-nota-18 a{color:var(--rotary-powder-blue)}
+@media(min-width:1000px){.h-modalidades{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.doc-grupo{font-weight:700;color:var(--rotary-royal-blue);margin:var(--esp-4) 0 var(--esp-2);font-size:.95rem}
+.doc-lista{font-size:var(--fs-sm);display:flex;flex-direction:column;gap:var(--esp-2);padding-left:1.1rem}
+.lista-certificados{list-style:none;padding:0;display:grid;gap:0 var(--esp-6);grid-template-columns:repeat(auto-fill,minmax(17rem,1fr))}
+.lista-certificados li{display:flex;flex-direction:column;gap:.15rem;padding:var(--esp-3) 0;border-top:1px solid var(--cor-borda);font-size:.9rem}
+.lista-certificados strong{color:var(--rotary-royal-blue)}
+/* selos informativos em forma de pin: afirmam regras que o site explica logo abaixo */
+.selos-confianca{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:var(--esp-2);margin-top:var(--esp-6)}
+.selos-confianca li{background:var(--rotary-royal-blue);color:#fff;font-size:.85rem;font-weight:600;line-height:1.3;padding:.45rem .9rem;border-radius:999px}
+.acordeao-acoes{margin-bottom:var(--esp-3)}
+@media print{.acordeao-conteudo[hidden]{display:block!important}.acordeao-acoes{display:none}}
 
 @media(prefers-reduced-motion:reduce){.foto-card img{transition:none}.foto-card:hover img{transform:none}}
 </style>
@@ -1453,6 +1493,7 @@ body:not(.revisao) .so-revisao{display:none}
             <a class="botao botao-dourado botao-grande" href="#interesse" data-rota-link>Quero ser intercambista</a>
             <a class="botao botao-secundario botao-grande" href="#quero-hospedar" data-rota-link>Quero hospedar</a>
           </div>
+          <p class="h-pais"><a href="#protecao" data-rota-link>Sou pai, mãe ou responsável: veja como o Rotary cuida de cada intercambista</a></p>
           <ul class="h-fatos" aria-label="Respostas rápidas">
             <li><a href="#quero-ir-quem-pode" data-rota-link><span>15 a 17 anos e meio no embarque, na Longa Duração. Outras modalidades a partir de 13</span><strong>Idade</strong></a></li>
             <li><a href="#quero-ir-custos" data-rota-link><span>Moradia e escola incluídas, sem mensalidade de agência</span><strong>Custos</strong></a></li>
@@ -1475,11 +1516,12 @@ body:not(.revisao) .so-revisao{display:none}
     <div class="container">
       <h2 class="titulo-condensado">Um programa mundial,<br>conduzido por voluntários</h2>
       <div class="h-numeros">
-        <div><strong>8.000<span>+</span></strong><p>estudantes por ano no mundo</p></div>
-        <div><strong>100<span>+</span></strong><p>países participantes</p></div>
-        <div><strong>75<span>+</span></strong><p>anos de Intercâmbio de Jovens</p></div>
+        <div><strong>100<span>+</span></strong><p>países com clubes que enviam e recebem jovens</p></div>
+        <div><strong>1975</strong><p>ano em que o Rotary reconheceu o Intercâmbio de Jovens como programa oficial</p></div>
+        <div><strong>29</strong><p>clubes do distrito certificados para o programa no ciclo 2025/26</p></div>
         <div><strong>2</strong><p>estados no nosso distrito: Rio de Janeiro e São Paulo</p></div>
       </div>
+      <p class="h-fonte">Fontes: rotary.org e Edital 007 do Distrito 4571 (ciclo 2025/26).</p>
     </div>
   </div>
 
@@ -1512,7 +1554,7 @@ body:not(.revisao) .so-revisao{display:none}
           <li><div><h3>Processo seletivo</h3><p>Prova, avaliação psicológica e entrevistas, com datas no edital do ciclo.</p></div></li>
           <li><div><h3>Orientação e embarque</h3><p>Encontros de preparação para você e seus responsáveis. Depois, malas prontas.</p></div></li>
         </ol>
-        <p style="margin-top:var(--esp-5)"><a class="botao botao-primario" href="#interesse" data-rota-link>Preencher o formulário</a></p>
+        <p class="h-acoes"><a class="botao botao-primario" href="#interesse" data-rota-link>Preencher o formulário</a> <a class="link-seta" href="https://wa.me/?text=Olha%20o%20Interc%C3%A2mbio%20de%20Jovens%20do%20Rotary%20no%20nosso%20distrito%3A%20https%3A%2F%2Fbragavaas.github.io%2Fd4571-pij%2F" target="_blank" rel="noopener">Mandar para meus pais no WhatsApp</a></p>
       </div>
       <figure class="foto h-passos-foto"><img src="assets/fotos/embarque.webp" alt="Viajantes com bagagem no saguão de um aeroporto" width="1200" height="675" loading="lazy"></figure>
     </div>
@@ -1522,15 +1564,15 @@ body:not(.revisao) .so-revisao{display:none}
   <div class="secao faixa-noite" id="home-modalidades">
     <div class="container">
       <div class="h-cabecalho">
-        <h2 class="titulo-condensado">Quatro jeitos<br>de ir</h2>
-        <p>Um ano letivo inteiro, umas férias inesquecíveis, um acampamento internacional ou um estágio de serviço. Todas as modalidades têm acompanhamento de voluntários no Brasil e no exterior.</p>
+        <h2 class="titulo-condensado">Três jeitos<br>de ir</h2>
+        <p>Um ano letivo inteiro, umas férias em família ou um acampamento internacional. Todas as modalidades têm acompanhamento de voluntários no Brasil e no exterior.</p>
       </div>
       <ul class="h-modalidades">
         <li><a class="foto-card" href="#programas-ltep" data-rota-link><figure class="foto"><img src="assets/fotos/campus.webp" alt="Estudantes caminhando sob um arco de pedra num campus" width="1200" height="801" loading="lazy"></figure><div class="fc-linha"><span class="fc-nome">Longa Duração</span></div><p class="fc-meta">1 ano letivo · 15 a 17 anos e meio</p><p class="fc-desc">Escola local e famílias anfitriãs durante um ano inteiro.</p></a></li>
         <li><a class="foto-card" href="#programas-step" data-rota-link><figure class="foto"><img src="assets/fotos/mesa-partilha.webp" alt="Mesa farta com várias mãos se servindo" width="1200" height="800" loading="lazy"></figure><div class="fc-linha"><span class="fc-nome">Curta Duração</span></div><p class="fc-meta">4 a 8 semanas · 15 a 18 anos</p><p class="fc-desc">Nas férias, família a família. Depois, é a sua casa que recebe.</p></a></li>
         <li><a class="foto-card" href="#programas-camps" data-rota-link><figure class="foto"><img src="assets/fotos/trilha-grupo.webp" alt="Grupo de jovens de mochila caminhando numa estrada de terra" width="1200" height="800" loading="lazy"></figure><div class="fc-linha"><span class="fc-nome">Camps</span></div><p class="fc-meta">1 a 3 semanas · 13 a 25 anos</p><p class="fc-desc">Acampamentos com jovens de vários países, em torno de um tema.</p></a></li>
-        <li><a class="foto-card" href="#programas-ngse" data-rota-link><figure class="foto"><img src="assets/fotos/voluntarios.webp" alt="Voluntários trabalhando na margem de um rio" width="1200" height="840" loading="lazy"></figure><div class="fc-linha"><span class="fc-nome">Novas Gerações</span></div><p class="fc-meta">Até 3 meses · a partir de 18 anos</p><p class="fc-desc">Estágio de serviço para universitários e recém-formados.</p></a></li>
       </ul>
+      <p class="h-nota-18">Tem 18 anos ou mais? O NGSE, Intercâmbio de Serviço das Novas Gerações, deixou de ser programa oficial do Rotary International em julho de 2024 e pode continuar como iniciativa dos distritos. <a href="#programas-ngse" data-rota-link>Veja a situação no Distrito 4571</a>.</p>
     </div>
   </div>
 
@@ -1650,7 +1692,7 @@ body:not(.revisao) .so-revisao{display:none}
           <h2 class="titulo-condensado">O que é o Rotary</h2>
           <p class="lead">O Rotary une líderes de todos os continentes, culturas e áreas de atuação para trocarem ideias e entrarem em ação em comunidades ao redor do mundo.</p>
           <p style="margin-top:var(--esp-4)">São 1,2 milhão de associados em mais de 200 países e regiões, organizados em clubes locais, como os Rotary Clubs que você encontra nas cidades do nosso distrito. Os valores que nos guiam: companheirismo, integridade, diversidade, serviços humanitários e liderança.</p>
-          <blockquote class="citacao" style="margin-top:var(--esp-5);border-left:4px solid var(--rotary-gold);padding-left:var(--esp-5)">
+          <blockquote class="citacao" style="margin-top:var(--esp-5);border-left:4px solid var(--rotary-royal-blue);padding-left:var(--esp-5)">
             <p>“Juntos, vemos um mundo onde as pessoas se unem e entram em ação para causar mudanças duradouras em si mesmas, nas suas comunidades e no mundo todo.”</p>
             <footer class="legenda" style="margin-top:var(--esp-2)">Declaração de visão do Rotary International</footer>
           </blockquote>
@@ -1665,7 +1707,7 @@ body:not(.revisao) .so-revisao{display:none}
     <div class="container">
       <div class="cabecalho-secao">
         <h2 class="titulo-condensado">O Intercâmbio de Jovens do Rotary</h2>
-        <p class="lead">O Intercâmbio de Jovens, conhecido internacionalmente como Rotary Youth Exchange e, no nosso distrito, como PIJ ou YEP D4571, leva mais de 8.000 estudantes por ano a viver, estudar e crescer em outro país.</p>
+        <p class="lead">O Intercâmbio de Jovens, conhecido internacionalmente como Rotary Youth Exchange e, no nosso distrito, como PIJ ou YEP D4571, leva milhares de estudantes por ano a viver, estudar e crescer em outro país.</p>
       </div>
       <div class="grade grade-3">
         <article class="cartao">
@@ -1760,7 +1802,7 @@ body:not(.revisao) .so-revisao{display:none}
         </article>
       </div>
       <div class="aviso aviso-info">
-        <p><strong>Quantos clubes tem o distrito?</strong> As fontes divergem: <span class="pendente">número de clubes e de rotarianos do D4571, a confirmar com a governadoria</span>. Publicaremos o número oficial junto com o diretório de clubes.</p>
+        <p><strong>Quantos clubes tem o distrito?</strong> Comunicados do distrito de novembro de 2026 falam em 87 clubes e 1.509 associados <span class="pendente">confirmar com a governadoria</span>. No ciclo 2025/26, 29 deles estavam certificados para o Intercâmbio de Jovens. Publicaremos o número oficial junto com o diretório de clubes.</p>
       </div>
     </div>
   </div>
@@ -1788,8 +1830,8 @@ body:not(.revisao) .so-revisao{display:none}
   <div class="pagina-hero com-foto" style="--foto:url(assets/fotos/trilha-vale.webp)">
     <div class="container">
       <nav class="trilha" aria-label="Você está em"><a href="#inicio" data-rota-link>Início</a> › <span aria-current="page">Programas</span></nav>
-      <h1 id="programas-titulo" class="titulo-condensado">As quatro modalidades</h1>
-      <p class="lead">Um ano letivo completo, umas férias inesquecíveis, um acampamento internacional ou um estágio vocacional. Escolha o formato: o espírito é o mesmo.</p>
+      <h1 id="programas-titulo" class="titulo-condensado">As modalidades</h1>
+      <p class="lead">Um ano letivo completo, umas férias inesquecíveis ou um acampamento internacional. Escolha o formato: o espírito é o mesmo. Para maiores de 18, veja a situação do NGSE no fim da página.</p>
     </div>
   </div>
   <nav class="subnav" aria-label="Seções desta página">
@@ -1811,8 +1853,8 @@ body:not(.revisao) .so-revisao{display:none}
           <h2 class="titulo-condensado">Longa Duração</h2>
           <p class="lead">Um ano letivo inteiro, cerca de 10 a 11 meses, morando com famílias anfitriãs e estudando em escola local. É a experiência mais profunda que o programa oferece.</p>
           <ul style="margin-top:var(--esp-4);display:flex;flex-direction:column;gap:var(--esp-3);list-style:none;padding:0">
-            <li style="display:flex;gap:var(--esp-3)"><svg width="20" height="20" style="color:var(--rotary-azure);flex:none;margin-top:.2rem" aria-hidden="true"><use href="#i-check"/></svg><span><strong>Idade:</strong> 15 a 19 anos pela regra internacional; o distrito costuma praticar 15 a 18 anos incompletos na data da viagem. A regra exata de cada ciclo está no edital.</span></li>
-            <li style="display:flex;gap:var(--esp-3)"><svg width="20" height="20" style="color:var(--rotary-azure);flex:none;margin-top:.2rem" aria-hidden="true"><use href="#i-check"/></svg><span><strong>Famílias:</strong> você mora com no mínimo duas famílias anfitriãs ao longo do ano <span class="pendente">confirmar prática do distrito: duas ou três famílias</span>. Cada mudança é um recomeço que ensina.</span></li>
+            <li style="display:flex;gap:var(--esp-3)"><svg width="20" height="20" style="color:var(--rotary-azure);flex:none;margin-top:.2rem" aria-hidden="true"><use href="#i-check"/></svg><span><strong>Idade:</strong> no edital 2025/26, de 15 anos a 17 anos e 6 meses na data do embarque, cursando o Ensino Médio. O regulamento do distrito fala em até 18 anos incompletos <span class="pendente">a comissão precisa unificar a regra</span>.</span></li>
+            <li style="display:flex;gap:var(--esp-3)"><svg width="20" height="20" style="color:var(--rotary-azure);flex:none;margin-top:.2rem" aria-hidden="true"><use href="#i-check"/></svg><span><strong>Famílias:</strong> você mora com mais de uma família anfitriã ao longo do ano, em geral três, conforme o distrito anfitrião. Cada mudança é um recomeço que ensina.</span></li>
             <li style="display:flex;gap:var(--esp-3)"><svg width="20" height="20" style="color:var(--rotary-azure);flex:none;margin-top:.2rem" aria-hidden="true"><use href="#i-check"/></svg><span><strong>Escola:</strong> matrícula em escola local, com mensalidade coberta pelo programa no destino.</span></li>
             <li style="display:flex;gap:var(--esp-3)"><svg width="20" height="20" style="color:var(--rotary-azure);flex:none;margin-top:.2rem" aria-hidden="true"><use href="#i-check"/></svg><span><strong>Mesada:</strong> o clube anfitrião paga uma mesada mensal para as suas pequenas despesas.</span></li>
             <li style="display:flex;gap:var(--esp-3)"><svg width="20" height="20" style="color:var(--rotary-azure);flex:none;margin-top:.2rem" aria-hidden="true"><use href="#i-check"/></svg><span><strong>Reciprocidade:</strong> a sua família indica famílias anfitriãs na sua cidade para receber um inbound. É assim que a roda gira.</span></li>
@@ -1877,6 +1919,7 @@ body:not(.revisao) .so-revisao{display:none}
         <figure class="foto" style="min-height:24rem"><img src="assets/fotos/voluntarios.webp" alt="Voluntários trabalhando na margem de um rio" width="1200" height="840" loading="lazy"></figure>
         <div>
           <h2 class="titulo-condensado titulo-longo">Intercâmbio de Serviço das Novas Gerações</h2>
+          <div class="aviso aviso-info" style="margin:var(--esp-2) 0 var(--esp-4)"><p><strong>Para maiores de 18.</strong> O NGSE deixou de ser programa oficial do Rotary International em julho de 2024; os distritos podem mantê-lo por conta própria. <span class="pendente">confirmar se o D4571 mantém o NGSE e com quais regras</span></p></div>
           <p class="lead">Para universitários e recém-formados: até 3 meses de estágio vocacional não remunerado ou intercâmbio de grupo, combinando experiência profissional, serviço voluntário e vivência internacional.</p>
           <ul style="margin-top:var(--esp-4);display:flex;flex-direction:column;gap:var(--esp-3);list-style:none;padding:0">
             <li style="display:flex;gap:var(--esp-3)"><svg width="20" height="20" style="color:var(--rotary-azure);flex:none;margin-top:.2rem" aria-hidden="true"><use href="#i-check"/></svg><span><strong>Idade:</strong> 18 a 30 anos <span class="pendente">fontes divergem, 18 a 25 ou 18 a 30: confirmar</span>.</span></li>
@@ -1932,7 +1975,7 @@ body:not(.revisao) .so-revisao{display:none}
     <div class="container">
       <div class="cabecalho-secao">
         <h2 class="titulo-condensado">Quem pode participar</h2>
-        <p class="lead">No último edital publicado (ciclo 2025/26), a Longa Duração exigiu idade mínima de 15 anos e máxima de 17 anos e 6 meses na data do embarque. Alguns distritos parceiros aceitam jovens com 18 anos completos, sem garantia de vaga. A regra exata de cada ciclo está sempre no edital.</p>
+        <p class="lead">No último edital publicado (ciclo 2025/26), a Longa Duração exigiu idade mínima de 15 anos e máxima de 17 anos e 6 meses na data do embarque. Alguns distritos parceiros aceitam jovens com 18 anos completos, sem garantia de vaga. O regulamento do distrito, de 2025, fala em até 18 anos incompletos <span class="pendente">a comissão precisa unificar a regra</span>.</p>
       </div>
       <div class="grade grade-2">
         <article class="cartao">
@@ -1942,28 +1985,33 @@ body:not(.revisao) .so-revisao{display:none}
             <li style="display:flex;gap:var(--esp-3)"><svg width="20" height="20" style="color:var(--rotary-grass);flex:none;margin-top:.2rem" aria-hidden="true"><use href="#i-check"/></svg><span>Desempenho escolar acima da média: vários distritos parceiros exigem média mínima, tipicamente 6,0 ou 7,0</span></li>
             <li style="display:flex;gap:var(--esp-3)"><svg width="20" height="20" style="color:var(--rotary-grass);flex:none;margin-top:.2rem" aria-hidden="true"><use href="#i-check"/></svg><span>Boa saúde física e mental</span></li>
             <li style="display:flex;gap:var(--esp-3)"><svg width="20" height="20" style="color:var(--rotary-grass);flex:none;margin-top:.2rem" aria-hidden="true"><use href="#i-check"/></svg><span>Apoio total dos pais ou responsáveis</span></li>
-            <li style="display:flex;gap:var(--esp-3)"><svg width="20" height="20" style="color:var(--rotary-grass);flex:none;margin-top:.2rem" aria-hidden="true"><use href="#i-check"/></svg><span>Ser apresentado por um Rotary Club do Distrito 4571</span></li>
+            <li style="display:flex;gap:var(--esp-3)"><svg width="20" height="20" style="color:var(--rotary-grass);flex:none;margin-top:.2rem" aria-hidden="true"><use href="#i-check"/></svg><span>Ser apresentado por um Rotary Club certificado do Distrito 4571; cada clube apresenta no máximo 2 candidatos por ciclo</span></li>
+            <li style="display:flex;gap:var(--esp-3)"><svg width="20" height="20" style="color:var(--rotary-grass);flex:none;margin-top:.2rem" aria-hidden="true"><use href="#i-check"/></svg><span>Morar e estudar na cidade do clube patrocinador ou a até 50 km dele</span></li>
+            <li style="display:flex;gap:var(--esp-3)"><svg width="20" height="20" style="color:var(--rotary-grass);flex:none;margin-top:.2rem" aria-hidden="true"><use href="#i-check"/></svg><span>Estar disposto a viajar para qualquer país: o destino não é escolhido pelo candidato</span></li>
             <li style="display:flex;gap:var(--esp-3)"><svg width="20" height="20" style="color:var(--rotary-grass);flex:none;margin-top:.2rem" aria-hidden="true"><use href="#i-check"/></svg><span>Disposição para representar o Brasil e participar da vida do clube anfitrião</span></li>
           </ul>
         </article>
         <article class="cartao">
-          <h3>Documentos usuais do processo</h3>
-          <p class="legenda" style="margin-bottom:var(--esp-3)">A lista definitiva é a do edital do ciclo.</p>
-          <ul style="columns:1;font-size:var(--fs-sm);display:flex;flex-direction:column;gap:var(--esp-2);list-style:none;padding:0">
-            <li>· Ficha de inscrição e termo de compromisso</li>
-            <li>· Autorização de uso de imagem</li>
-            <li>· Histórico escolar, boletim e ficha de avaliação escolar</li>
-            <li>· Carta do candidato e carta dos pais (em inglês)</li>
-            <li>· Fotos pessoais e da família</li>
-            <li>· Vídeo curto de autoapresentação</li>
-            <li>· Passaporte</li>
-            <li>· Relatório médico, carteira de vacinação e relatório odontológico</li>
-            <li>· Certidões negativas de antecedentes criminais de todos os maiores de 18 anos residentes no domicílio</li>
+          <h3>Documentos do processo</h3>
+          <p class="legenda" style="margin-bottom:var(--esp-3)">Conforme o edital 2025/26. A lista definitiva é a do edital do seu ciclo.</p>
+          <p class="doc-grupo">Na inscrição</p>
+          <ul class="doc-lista">
+            <li>Ficha de inscrição e carta de apresentação do clube patrocinador</li>
+            <li>Termos de compromisso do candidato e da família, do clube e das famílias anfitriãs</li>
+            <li>Certidão de antecedentes criminais de cada pessoa com 18 anos ou mais de cada família anfitriã</li>
+            <li>Comprovante da taxa de inscrição, paga só depois que o clube aprova o candidato</li>
+          </ul>
+          <p class="doc-grupo">Depois da classificação</p>
+          <ul class="doc-lista">
+            <li>Application Form do Rotary International, em inglês, com histórico médico completo</li>
+            <li>Passaporte, e o visto de estudante só depois do Guarantee Form</li>
+            <li>Apólice do seguro obrigatório, até 15 dias antes do embarque</li>
+            <li>Autorização de viagem internacional assinada pelos pais</li>
           </ul>
         </article>
       </div>
       <div class="aviso aviso-info">
-        <p><strong>Bolsas, Programa Jovem Destaque:</strong> no ciclo 2025/26, o distrito abriu 1 vaga de bolsista para estudante de escola pública com renda familiar de até 3 salários mínimos, com os custos do processo assumidos pelo clube e pelo distrito. Leia o <a href="docs/edital-008-jovem-destaque-2025-26.pdf" target="_blank" rel="noopener">Edital 008 (PDF)</a>. Situação no ciclo vigente: <span class="pendente">confirmar vigência e critérios</span>.</p>
+        <p><strong>Bolsas, Programa Jovem Destaque:</strong> no ciclo 2025/26, o distrito abriu 1 vaga de bolsista para estudante de escola pública com renda familiar de até 3 salários mínimos, ou bolsista integral de escola particular. O bolsista fica isento das taxas, e o clube e o distrito cobrem passaporte, visto, fundo de emergência, passagem e seguro, com vaga buscada na América do Sul, na América Central ou no México. Leia o <a href="docs/edital-008-jovem-destaque-2025-26.pdf" target="_blank" rel="noopener">Edital 008 (PDF)</a>. Situação no ciclo vigente: <span class="pendente">confirmar vigência e critérios</span>.</p>
       </div>
     </div>
   </div>
@@ -1995,10 +2043,11 @@ body:not(.revisao) .so-revisao{display:none}
 
       <div class="custos-colunas">
         <article class="coluna-custo coluna-rotary">
-          <h3><svg width="26" height="26" aria-hidden="true"><use href="#i-check"/></svg> Incluído pelo Rotary</h3>
+          <h3><svg width="26" height="26" aria-hidden="true"><use href="#i-check"/></svg> A rede do Rotary no exterior cobre</h3>
           <ul>
             <li><svg aria-hidden="true"><use href="#i-check"/></svg><span><strong>Hospedagem</strong> em famílias anfitriãs voluntárias durante todo o intercâmbio</span></li>
             <li><svg aria-hidden="true"><use href="#i-check"/></svg><span><strong>Mensalidade escolar</strong> no exterior</span></li>
+            <li><svg aria-hidden="true"><use href="#i-check"/></svg><span><strong>Alimentação em casa e transporte escolar</strong></span></li>
             <li><svg aria-hidden="true"><use href="#i-check"/></svg><span><strong>Mesada mensal</strong> paga pelo clube anfitrião</span></li>
             <li><svg aria-hidden="true"><use href="#i-check"/></svg><span><strong>Rede de apoio no destino:</strong> conselheiro e oficial de intercâmbio</span></li>
             <li><svg aria-hidden="true"><use href="#i-check"/></svg><span><strong>Acompanhamento distrital</strong> no Brasil e no exterior</span></li>
@@ -2007,21 +2056,22 @@ body:not(.revisao) .so-revisao{display:none}
         <article class="coluna-custo coluna-familia">
           <h3><svg width="26" height="26" style="color:var(--rotary-azure)" aria-hidden="true"><use href="#i-doc"/></svg> Por conta da família</h3>
           <ul>
-            <li><svg aria-hidden="true"><use href="#i-check"/></svg><span>Taxa de inscrição no processo seletivo</span></li>
-            <li><svg aria-hidden="true"><use href="#i-check"/></svg><span>Taxa distrital de participação (em parcelas)</span></li>
-            <li><svg aria-hidden="true"><use href="#i-check"/></svg><span>Passagem aérea de ida e volta</span></li>
-            <li><svg aria-hidden="true"><use href="#i-check"/></svg><span>Seguro de saúde e vida</span></li>
-            <li><svg aria-hidden="true"><use href="#i-check"/></svg><span>Passaporte e visto</span></li>
-            <li><svg aria-hidden="true"><use href="#i-check"/></svg><span>Uniforme escolar, blazer e flâmulas</span></li>
-            <li><svg aria-hidden="true"><use href="#i-check"/></svg><span>Aulas de idioma</span></li>
-            <li><svg aria-hidden="true"><use href="#i-check"/></svg><span>Fundo de emergência exigido pelo distrito anfitrião</span></li>
-            <li><svg aria-hidden="true"><use href="#i-check"/></svg><span>Despesas pessoais e viagens opcionais</span></li>
+            <li><svg aria-hidden="true"><use href="#i-check"/></svg><span><strong>Taxa de inscrição:</strong> R$ 1.000 em 2025/26, paga só depois que o clube aprova o candidato e não reembolsável</span></li>
+            <li><svg aria-hidden="true"><use href="#i-check"/></svg><span><strong>Custos fixos do programa:</strong> R$ 16.500 em 2025/26, em até 6 vezes no cartão, com juros e taxas por conta de quem paga, quitados até 30 dias antes do embarque. Incluem a mesada de R$ 400 por mês do jovem estrangeiro recebido</span></li>
+            <li><svg aria-hidden="true"><use href="#i-check"/></svg><span><strong>Passagem aérea</strong> de ida e volta, com validade de 1 ano</span></li>
+            <li><svg aria-hidden="true"><use href="#i-check"/></svg><span><strong>Seguro</strong> de saúde, vida e responsabilidade civil: de US$ 800 a US$ 1.600, conforme o país, contratado até 15 dias antes do embarque</span></li>
+            <li><svg aria-hidden="true"><use href="#i-check"/></svg><span><strong>Fundo de emergência:</strong> no mínimo US$ 400, devolvido no fim se não for usado</span></li>
+            <li><svg aria-hidden="true"><use href="#i-check"/></svg><span>Passaporte e visto de estudante</span></li>
+            <li><svg aria-hidden="true"><use href="#i-check"/></svg><span>Blazer do Rotary, cartões de visita, pins e presentes</span></li>
+            <li><svg aria-hidden="true"><use href="#i-check"/></svg><span>Viagem e estadia no dia da seleção e nas orientações</span></li>
+            <li><svg aria-hidden="true"><use href="#i-check"/></svg><span>Curso de idioma, quando o país anfitrião exigir</span></li>
+            <li><svg aria-hidden="true"><use href="#i-check"/></svg><span>Despesas pessoais, passeios e, se acontecer, o retorno antecipado</span></li>
           </ul>
         </article>
       </div>
 
       <div class="aviso aviso-info" style="margin-top:var(--esp-6)">
-        <p><strong>Contrapartida de hospedagem:</strong> a família do candidato normalmente precisa indicar de duas a três famílias anfitriãs, na mesma cidade e sem parentesco próximo, para receber intercambistas estrangeiros, e assumir escola, uniforme, material, transporte e mesada do inbound recebido. Os detalhes estão no edital.</p>
+        <p><strong>O que o Rotary pede em troca:</strong> a família do candidato recebe em casa um jovem estrangeiro e indica outras famílias anfitriãs (no edital 2025/26, no mínimo três contando a própria, mais uma adicional que soma pontos na seleção), todas com certidão de antecedentes de cada morador com 18 anos ou mais. Pelo regulamento, a família do candidato assume as despesas do jovem recebido durante o ano: escola, transporte escolar, material, alimentação, moradia e lazer. É essa troca, somada ao trabalho voluntário, que mantém o programa sem fins lucrativos.</p>
       </div>
 
       <h3 style="margin-top:var(--esp-7);margin-bottom:var(--esp-3)">Valores de referência</h3>
@@ -2056,7 +2106,7 @@ body:not(.revisao) .so-revisao{display:none}
           </thead>
           <tbody>
             <tr><td><label for="sim-taxa-inscricao">Taxa de inscrição</label></td><td class="valor"><input class="campo campo-sim" id="sim-taxa-inscricao" type="number" min="0" step="50" value="1000" inputmode="numeric" style="max-width:9rem;text-align:right"></td></tr>
-            <tr><td><label for="sim-taxa-distrital">Taxa distrital de participação</label></td><td class="valor"><input class="campo campo-sim" id="sim-taxa-distrital" type="number" min="0" step="100" value="17000" inputmode="numeric" style="max-width:9rem;text-align:right"></td></tr>
+            <tr><td><label for="sim-taxa-distrital">Taxa distrital de participação</label></td><td class="valor"><input class="campo campo-sim" id="sim-taxa-distrital" type="number" min="0" step="100" value="16500" inputmode="numeric" style="max-width:9rem;text-align:right"></td></tr>
             <tr><td><label for="sim-passagem">Passagem aérea ida e volta</label></td><td class="valor"><input class="campo campo-sim" id="sim-passagem" type="number" min="0" step="100" value="7000" inputmode="numeric" style="max-width:9rem;text-align:right"></td></tr>
             <tr><td><label for="sim-seguro">Seguro de saúde e vida</label></td><td class="valor"><input class="campo campo-sim" id="sim-seguro" type="number" min="0" step="100" value="4000" inputmode="numeric" style="max-width:9rem;text-align:right"></td></tr>
             <tr><td><label for="sim-docs">Passaporte e visto</label></td><td class="valor"><input class="campo campo-sim" id="sim-docs" type="number" min="0" step="50" value="1200" inputmode="numeric" style="max-width:9rem;text-align:right"></td></tr>
@@ -2069,7 +2119,7 @@ body:not(.revisao) .so-revisao{display:none}
           </tfoot>
         </table>
       </div>
-      <p class="legenda" style="margin-top:var(--esp-3)">O total não inclui despesas pessoais nem viagens opcionais. Compare: em agências privadas, um ano letivo no exterior com moradia e escola costuma custar múltiplos desse total.</p>
+      <p class="legenda" style="margin-top:var(--esp-3)">O total não inclui despesas pessoais nem viagens opcionais. Para comparar com agências comerciais, use os mesmos itens dos dois lados: muitos preços anunciados não incluem passagem, seguro ou visto.</p>
     </div>
   </div>
 
@@ -2244,7 +2294,7 @@ body:not(.revisao) .so-revisao{display:none}
         <article class="cartao">
           <div class="cartao-icone"><svg aria-hidden="true"><use href="#i-casa"/></svg></div>
           <h3>Um lugar de verdade</h3>
-          <p>O estudante precisa de <strong>cama própria</strong>. Quarto compartilhado, apenas com pessoa do mesmo gênero. Refeições em família e um ambiente seguro e acolhedor.</p>
+          <p>O estudante precisa de <strong>cama própria</strong>. Quarto compartilhado, apenas com pessoa do mesmo gênero. Refeições em família, um ambiente seguro e acolhedor, e vaga na escola: as aulas começam em até 7 dias depois da chegada. Cada família recebe o estudante por 3 a 4 meses.</p>
         </article>
         <article class="cartao">
           <div class="cartao-icone"><svg aria-hidden="true"><use href="#i-pessoas"/></svg></div>
@@ -2279,7 +2329,7 @@ body:not(.revisao) .so-revisao{display:none}
         <li class="etapa" data-status="futura">
           <span class="etapa-numero" aria-hidden="true">2</span>
           <h3>Verificação de antecedentes criminais</h3>
-          <p>Certidões negativas de <strong>todos os adultos da casa</strong>. Sem exceções: é regra internacional do programa.</p>
+          <p>Certidões negativas de <strong>todos os moradores com 18 anos ou mais, inclusive empregados</strong>, emitidas há menos de 6 meses do início da hospedagem. Sem exceções.</p>
         </li>
         <li class="etapa" data-status="futura">
           <span class="etapa-numero" aria-hidden="true">3</span>
@@ -2505,7 +2555,7 @@ body:not(.revisao) .so-revisao{display:none}
               <option value="ltep">Longa Duração (LTEP), 1 ano letivo</option>
               <option value="step">Curta Duração (STEP), Família a Família</option>
               <option value="camps">Camps: acampamentos internacionais</option>
-              <option value="ngse">NGSE: Novas Gerações (18 a 30 anos)</option>
+              <option value="ngse">NGSE, para maiores de 18 (a confirmar no distrito)</option>
               <option value="nao-sei">Ainda não sei, quero orientação</option>
             </select>
             <p class="erro-msg" id="i-modalidade-erro"></p>
@@ -2552,8 +2602,8 @@ body:not(.revisao) .so-revisao{display:none}
             <p class="erro-msg" id="i-serie-erro"></p>
           </div>
           <div class="form-grupo">
-            <label for="i-conheceu">Como conheceu o programa? <span aria-hidden="true">*</span></label>
-            <select class="campo" id="i-conheceu" name="conheceu" required aria-describedby="i-conheceu-erro">
+            <label for="i-conheceu">Como conheceu o programa? <span class="opcional">(opcional)</span></label>
+            <select class="campo" id="i-conheceu" name="conheceu" aria-describedby="i-conheceu-erro">
               <option value="">Selecione…</option>
               <option value="instagram">Instagram</option>
               <option value="facebook">Facebook</option>
@@ -2568,15 +2618,16 @@ body:not(.revisao) .so-revisao{display:none}
           </div>
         </div>
 
+        <p class="dica" style="margin-bottom:var(--esp-2)">Para o contato, informe pelo menos um: e-mail ou WhatsApp.</p>
         <div class="form-linha form-linha-2">
           <div class="form-grupo">
-            <label for="i-email">E-mail do candidato <span aria-hidden="true">*</span></label>
-            <input class="campo" id="i-email" name="email" type="email" autocomplete="email" required aria-describedby="i-email-erro">
+            <label for="i-email">E-mail</label>
+            <input class="campo" id="i-email" name="email" type="email" autocomplete="email" aria-describedby="i-email-erro">
             <p class="erro-msg" id="i-email-erro"></p>
           </div>
           <div class="form-grupo">
-            <label for="i-whatsapp">WhatsApp do candidato <span aria-hidden="true">*</span></label>
-            <input class="campo" id="i-whatsapp" name="whatsapp" type="tel" inputmode="tel" autocomplete="tel" placeholder="(DDD) 90000-0000" required aria-describedby="i-whatsapp-erro">
+            <label for="i-whatsapp">WhatsApp</label>
+            <input class="campo" id="i-whatsapp" name="whatsapp" type="tel" inputmode="tel" autocomplete="tel" placeholder="(DDD) 90000-0000" aria-describedby="i-whatsapp-erro">
             <p class="erro-msg" id="i-whatsapp-erro"></p>
           </div>
         </div>
@@ -2598,10 +2649,19 @@ body:not(.revisao) .so-revisao{display:none}
         </fieldset>
 
         <fieldset class="form-grupo" style="border:none">
-          <legend class="rotulo">Consentimentos <span aria-hidden="true">*</span></legend>
+          <legend class="rotulo">Autorizações <span aria-hidden="true">*</span></legend>
+          <p class="dica" style="margin-bottom:var(--esp-3)">Marque o que você autoriza. Cada item é separado e pode ser retirado quando quiser, conforme a <a href="#privacidade" data-rota-link>Política de Privacidade</a>.</p>
           <div class="form-check">
-            <input type="checkbox" id="i-lgpd" name="lgpd" required aria-describedby="i-consentimentos-erro">
-            <label for="i-lgpd">Autorizo o uso destes dados para contato sobre o programa, conforme a <a href="#privacidade" data-rota-link>Política de Privacidade</a> (LGPD).</label>
+            <input type="checkbox" id="i-aceite-aviso" name="aceiteAviso" aria-describedby="i-consentimentos-erro">
+            <label for="i-aceite-aviso">Quero receber um aviso quando as inscrições abrirem.</label>
+          </div>
+          <div class="form-check">
+            <input type="checkbox" id="i-aceite-contato" name="aceiteContato" aria-describedby="i-consentimentos-erro">
+            <label for="i-aceite-contato">Aceito que o Distrito 4571 e o Rotary Club indicado entrem em contato sobre o processo seletivo.</label>
+          </div>
+          <div class="form-check">
+            <input type="checkbox" id="i-aceite-whatsapp" name="aceiteWhatsapp">
+            <label for="i-aceite-whatsapp">Aceito receber mensagens no WhatsApp do Intercâmbio de Jovens do Rotary, Distrito 4571 <span class="opcional">(opcional)</span>.</label>
           </div>
           <div class="form-check" id="i-check-responsavel">
             <input type="checkbox" id="i-autorizacao-resp" name="autorizacaoResp" aria-describedby="i-consentimentos-erro">
@@ -2619,7 +2679,7 @@ body:not(.revisao) .so-revisao{display:none}
       <div class="tela-sucesso" id="interesse-sucesso" hidden tabindex="-1">
         <div class="icone-sucesso"><svg aria-hidden="true"><use href="#i-check"/></svg></div>
         <h2>Interesse registrado. Bem-vindo à jornada!</h2>
-        <p id="interesse-sucesso-msg">Um voluntário do Rotary Club da sua região entra em contato pelo WhatsApp em até <span class="pendente">N dias úteis, definir prazo de resposta</span> para orientar você e a sua família.</p>
+        <p id="interesse-sucesso-msg">Um voluntário do Rotary Club da sua região entra em contato pelo e-mail ou WhatsApp informado em até <span class="pendente">N dias úteis, definir prazo de resposta</span> para orientar você e a sua família.</p>
         <p>Enquanto isso: leia o <a href="#quero-ir-edital" data-rota-link>edital vigente</a> e confira o <a href="#calendario" data-rota-link>calendário do ciclo</a>.</p>
       </div>
     </div>
@@ -3007,7 +3067,7 @@ body:not(.revisao) .so-revisao{display:none}
         <article class="cartao" id="inbounds-rules">
           <div class="cartao-icone"><svg aria-hidden="true"><use href="#i-escudo"/></svg></div>
           <h3>Rules and youth protection</h3>
-          <p>The "4 Ds" apply as everywhere in Rotary Youth Exchange: no driving, no drugs, no drinking, no serious dating. You will receive two non-Rotarian emergency contacts (one man, one woman) available 24 hours, plus your counselor and club officers. Any concern about your safety is taken seriously and handled under Rotary's youth protection policy. See the <a href="#protecao" data-rota-link>Youth Protection page</a>.</p>
+          <p>District 4571 rules apply throughout your stay: no drinking (even if you are of legal age), no drugs, no driving, no dating, no tattoos or piercings and no debts. You will receive two non-Rotarian emergency contacts (one man, one woman) available 24 hours, plus your counselor and club officers. Any concern about your safety is taken seriously and handled under Rotary's youth protection policy. See the <a href="#protecao" data-rota-link>Youth Protection page</a>.</p>
         </article>
         <article class="cartao" id="inbounds-contacts">
           <div class="cartao-icone"><svg aria-hidden="true"><use href="#i-telefone"/></svg></div>
@@ -3049,7 +3109,7 @@ body:not(.revisao) .so-revisao{display:none}
         <article class="cartao">
           <div class="cartao-icone"><svg aria-hidden="true"><use href="#i-escudo"/></svg></div>
           <h3>Reglas y protección de la juventud</h3>
-          <p>Valen las "4 D" de todo Youth Exchange: no conducir, no drogas, no alcohol, no noviazgos serios. Recibirás dos contactos de emergencia no rotarios (un hombre y una mujer) disponibles 24 horas, además de tu consejero y los oficiales del club. Cualquier preocupación sobre tu seguridad se toma en serio, según la política de protección. Mira la <a href="#protecao" data-rota-link>página de Protección a la Juventud</a>.</p>
+          <p>Valen las reglas del Distrito 4571 durante todo el intercambio: no beber alcohol (aunque tengas la edad legal), no drogas, no conducir, no noviazgos, no tatuajes ni piercings y no contraer deudas. Recibirás dos contactos de emergencia no rotarios (un hombre y una mujer) disponibles 24 horas, además de tu consejero y los oficiales del club. Cualquier preocupación sobre tu seguridad se toma en serio, según la política de protección. Mira la <a href="#protecao" data-rota-link>página de Protección a la Juventud</a>.</p>
         </article>
         <article class="cartao">
           <div class="cartao-icone"><svg aria-hidden="true"><use href="#i-telefone"/></svg></div>
@@ -3088,7 +3148,7 @@ body:not(.revisao) .so-revisao{display:none}
         <article class="cartao">
           <div class="cartao-icone"><svg aria-hidden="true"><use href="#i-escudo"/></svg></div>
           <h3>Regras e proteção à juventude</h3>
-          <p>Valem os "4 D" de todo intercâmbio do Rotary: não dirigir, não usar drogas, não beber, não namorar sério. Você recebe dois contatos de emergência não rotarianos (um homem e uma mulher) disponíveis 24 horas, além do conselheiro e dos oficiais do clube. Preocupações com a sua segurança são levadas a sério, conforme a política de proteção. Veja a <a href="#protecao" data-rota-link>página de Proteção à Juventude</a>.</p>
+          <p>Valem as regras do Distrito 4571 durante todo o intercâmbio: não beber (mesmo com idade legal), não usar drogas, não dirigir, não namorar, não fazer tatuagens ou piercings e não contrair dívidas. Você recebe dois contatos de emergência não rotarianos (um homem e uma mulher) disponíveis 24 horas, além do conselheiro e dos oficiais do clube. Preocupações com a sua segurança são levadas a sério, conforme a política de proteção. Veja a <a href="#protecao" data-rota-link>página de Proteção à Juventude</a>.</p>
         </article>
         <article class="cartao">
           <div class="cartao-icone"><svg aria-hidden="true"><use href="#i-telefone"/></svg></div>
@@ -3133,6 +3193,8 @@ body:not(.revisao) .so-revisao{display:none}
             <li style="display:flex;gap:var(--esp-3)"><svg width="18" height="18" style="color:var(--rotary-azure);flex:none;margin-top:.2rem" aria-hidden="true"><use href="#i-check"/></svg><span>Entrevistar o candidato e a família e atestar a indicação</span></li>
             <li style="display:flex;gap:var(--esp-3)"><svg width="18" height="18" style="color:var(--rotary-azure);flex:none;margin-top:.2rem" aria-hidden="true"><use href="#i-check"/></svg><span>Acompanhar o outbound durante o ano no exterior (contato regular, apoio à família natural)</span></li>
             <li style="display:flex;gap:var(--esp-3)"><svg width="18" height="18" style="color:var(--rotary-azure);flex:none;margin-top:.2rem" aria-hidden="true"><use href="#i-check"/></svg><span>Ajudar a família do candidato a articular as famílias anfitriãs de contrapartida</span></li>
+            <li style="display:flex;gap:var(--esp-3)"><svg width="18" height="18" style="color:var(--rotary-azure);flex:none;margin-top:.2rem" aria-hidden="true"><use href="#i-check"/></svg><span>Renovar todo ano a certificação no distrito, com equipe de intercâmbio inscrita e o clube em dia com o distrito e o Rotary International</span></li>
+            <li style="display:flex;gap:var(--esp-3)"><svg width="18" height="18" style="color:var(--rotary-azure);flex:none;margin-top:.2rem" aria-hidden="true"><use href="#i-check"/></svg><span>Apresentar no máximo 2 candidatos por ciclo, que morem na cidade do clube ou a até 50 km</span></li>
           </ul>
         </article>
         <article class="cartao" id="clubes-anfitriao">
@@ -3189,6 +3251,11 @@ body:not(.revisao) .so-revisao{display:none}
           </ul>
         </article>
       </div>
+      <div class="cartao" style="margin-top:var(--esp-6)">
+        <h3>Clubes certificados no ciclo 2025/26</h3>
+        <p class="legenda" style="margin-bottom:var(--esp-4)">Fonte: Edital 007 do Distrito 4571. A certificação é anual; a lista do próximo ciclo sai com o novo edital.</p>
+        <ul class="lista-certificados" id="lista-certificados"></ul>
+      </div>
       <div class="aviso aviso-info" style="margin-top:var(--esp-6)">
         <p><strong>Proteção à Juventude é pré-requisito:</strong> clubes participantes devem cumprir integralmente a política distrital de proteção: triagem, treinamento e conduta. <a href="#protecao" data-rota-link>Leia a política completa</a>.</p>
       </div>
@@ -3212,12 +3279,13 @@ body:not(.revisao) .so-revisao{display:none}
     <div class="container">
       <div class="cabecalho-secao">
         <h2 class="titulo-condensado">A Declaração de Conduta do Rotary</h2>
-        <blockquote class="citacao" style="border-left:4px solid var(--rotary-gold);padding-left:var(--esp-5);margin-top:var(--esp-4)">
+        <blockquote class="citacao" style="border-left:4px solid var(--rotary-royal-blue);padding-left:var(--esp-5);margin-top:var(--esp-4)">
           <p>O Rotary International se empenha em criar e manter um ambiente seguro para todos os jovens que participam de suas atividades. Rotarianos, cônjuges e voluntários devem, com o máximo do seu empenho, proteger o bem-estar das crianças e jovens com quem entrem em contato, prevenindo abuso físico, sexual ou emocional.</p>
           <footer class="legenda" style="margin-top:var(--esp-2)">Declaração de Conduta para Trabalhar com Jovens, Rotary International (tradução de referência; a redação oficial consta dos documentos do RI)</footer>
         </blockquote>
       </div>
 
+      <ul class="selos-confianca" aria-label="Como o programa protege os jovens"><li>Tolerância zero a abuso e assédio</li><li>Alegações comunicadas às autoridades e ao Rotary International em até 72 horas</li><li>Antecedentes checados de todos os adultos das famílias anfitriãs</li><li>Visitas às famílias anunciadas e sem aviso</li><li>Conselheiro de fora da família anfitriã</li><li>Seguro obrigatório de saúde, vida e responsabilidade civil</li></ul>
       <div class="grade grade-2" style="margin-top:var(--esp-6)">
         <article class="cartao">
           <div class="cartao-icone"><svg aria-hidden="true"><use href="#i-escudo"/></svg></div>
@@ -3229,7 +3297,7 @@ body:not(.revisao) .so-revisao{display:none}
             <li style="display:flex;gap:var(--esp-3)"><svg width="18" height="18" style="color:var(--rotary-grass);flex:none;margin-top:.2rem" aria-hidden="true"><use href="#i-check"/></svg><span><strong>Separação de papéis:</strong> o conselheiro do estudante não pode integrar a família anfitriã que o hospeda.</span></li>
           </ul>
         </article>
-        <article class="cartao" style="border-top:5px solid var(--rotary-orange)">
+        <article class="cartao" id="protecao-canal" style="border-top:5px solid var(--rotary-orange)">
           <div class="cartao-icone"><svg aria-hidden="true"><use href="#i-alerta"/></svg></div>
           <h3>Canal de denúncia: como agimos</h3>
           <p style="font-size:var(--fs-sm)">Qualquer alegação de abuso ou assédio é tratada assim, sem exceção:</p>
@@ -3245,15 +3313,19 @@ body:not(.revisao) .so-revisao{display:none}
 
       <div class="secao-alt" style="border-radius:var(--raio-lg);padding:var(--esp-6);margin-top:var(--esp-7)">
         <h2 class="titulo-condensado titulo-longo" style="font-size:var(--fs-2xl);margin-bottom:var(--esp-3)">Regras de conduta do intercambista</h2>
-        <p style="margin-bottom:var(--esp-5)">Apresentamos aqui o espírito das regras: <strong>a formulação exata consta do regulamento do distrito</strong>, que prevalece sempre.</p>
+        <p style="margin-bottom:var(--esp-5)">Durante o intercâmbio, o regulamento do Distrito 4571 (item 3.3, em vigor desde 01/07/2025) proíbe:</p>
         <div class="grade grade-3">
-          <div class="cartao"><h3 style="font-size:var(--fs-base)">Dirigir: proibido</h3><p class="legenda">Proibição absoluta de dirigir qualquer veículo motorizado durante o intercâmbio.</p></div>
-          <div class="cartao"><h3 style="font-size:var(--fs-base)">Drogas: tolerância zero</h3><p class="legenda">Drogas ilícitas ou medicamentos não prescritos: tolerância zero, com retorno imediato.</p></div>
-          <div class="cartao"><h3 style="font-size:var(--fs-base)">Álcool: via de regra, não</h3><p class="legenda">Apenas se houver idade legal no país anfitrião e concordância expressa de família, clube e distrito.</p></div>
-          <div class="cartao"><h3 style="font-size:var(--fs-base)">Relacionamentos sérios</h3><p class="legenda">Desaconselhados: o ano é curto e é seu.</p></div>
-          <div class="cartao"><h3 style="font-size:var(--fs-base)">Escola: obrigatória</h3><p class="legenda">Frequência escolar obrigatória, com dedicação real aos estudos.</p></div>
-          <div class="cartao"><h3 style="font-size:var(--fs-base)">Leis e regras locais</h3><p class="legenda">Observância das leis do país anfitrião, das regras do clube e distrito anfitriões e das regras da família anfitriã.</p></div>
+          <div class="cartao"><h3 style="font-size:var(--fs-base)">Álcool</h3><p class="legenda">Proibido, mesmo para quem já tem a idade legal no Brasil ou no país anfitrião.</p></div>
+          <div class="cartao"><h3 style="font-size:var(--fs-base)">Drogas</h3><p class="legenda">Proibido qualquer tipo de droga ou substância ilícita.</p></div>
+          <div class="cartao"><h3 style="font-size:var(--fs-base)">Dirigir</h3><p class="legenda">Proibido dirigir qualquer veículo motorizado: carro, moto, barco, trator ou snowmobile.</p></div>
+          <div class="cartao"><h3 style="font-size:var(--fs-base)">Namoro</h3><p class="legenda">Proibido relacionamento amoroso ou sexual durante o programa.</p></div>
+          <div class="cartao"><h3 style="font-size:var(--fs-base)">Tatuagens e piercings</h3><p class="legenda">Proibido fazer modificações corporais.</p></div>
+          <div class="cartao"><h3 style="font-size:var(--fs-base)">Dívidas</h3><p class="legenda">Proibido contrair dívidas.</p></div>
+          <div class="cartao"><h3 style="font-size:var(--fs-base)">Faltar à escola</h3><p class="legenda">A frequência escolar é obrigatória durante todo o ano.</p></div>
+          <div class="cartao"><h3 style="font-size:var(--fs-base)">Faltar aos eventos do Rotary</h3><p class="legenda">Os eventos oficiais do distrito anfitrião são obrigatórios.</p></div>
+          <div class="cartao"><h3 style="font-size:var(--fs-base)">Desrespeito</h3><p class="legenda">À família anfitriã, à escola ou a qualquer rotariano.</p></div>
         </div>
+        <p class="legenda" style="margin-top:var(--esp-5)">Quem descumpre essas regras tem o intercâmbio interrompido e volta para casa, com as despesas do retorno por conta da família (regulamento, itens 4.6 e 8.6.7). Viagens no país anfitrião só com aprovação por escrito do distrito anfitrião, do clube e dos pais, e nunca sozinho (item 12.5).</p>
       </div>
 
       <div class="grade grade-2" style="margin-top:var(--esp-7)">
@@ -3450,7 +3522,7 @@ body:not(.revisao) .so-revisao{display:none}
             </li>
             <li class="doc-cartao">
               <div class="doc-icone"><svg width="22" height="22" aria-hidden="true"><use href="#i-mail"/></svg></div>
-              <div class="doc-corpo"><h3>E-mail institucional</h3><p class="legenda">No último edital (2025/26): contato.rye@intercambiod4571.org</p><div class="doc-meta"><span class="pendente">confirmar vigência: o domínio antigo do programa saiu do ar</span></div></div>
+              <div class="doc-corpo"><h3>E-mail institucional</h3><p class="legenda">No último edital (2025/26): contato.rye@intercambiod4571.org</p><div class="doc-meta"><span class="pendente">confirmar o domínio oficial: hoje aparecem intercambiod4571.org.br, .org, .com.br e um Gmail</span></div></div>
             </li>
             <li class="doc-cartao">
               <div class="doc-icone"><svg width="22" height="22" aria-hidden="true"><use href="#i-instagram"/></svg></div>
@@ -3531,6 +3603,7 @@ body:not(.revisao) .so-revisao{display:none}
           <li><a href="#sobre-comissao" data-rota-link>A Comissão Distrital</a></li>
           <li><a href="#sobre-cobertura" data-rota-link>Área de cobertura</a></li>
           <li><a href="#protecao" data-rota-link>Proteção à Juventude</a></li>
+          <li><a href="#protecao-canal" data-rota-link>Canal de proteção: como denunciar</a></li>
         </ul>
       </nav>
       <nav aria-labelledby="rodape-col-programas">
@@ -3655,7 +3728,7 @@ body:not(.revisao) .so-revisao{display:none}
 
 <style>
 /* Ajustes finais dependentes de JS */
-.nav-item>.nav-ativo{box-shadow:inset 0 -3px 0 var(--rotary-gold)}
+.nav-item>.nav-ativo{box-shadow:inset 0 -3px 0 var(--rotary-royal-blue)}
 body.sem-scroll{overflow:hidden}
 </style>
 <script>
@@ -3679,45 +3752,44 @@ const CICLO = {
    ══════════════════════════════════════════════════════════════════════════ */
 const DADOS = {};
 
-/* Cidades da área do Distrito 4571 — fonte: cobertura informada pelo distrito.
-   "clubes" lista apenas clubes citados em fontes conhecidas; o diretório
-   completo é pendência de conteúdo. */
+/* Cidades da área do Distrito 4571, conforme a cobertura informada pelo distrito.
+   "certificados" lista os clubes certificados para o Intercâmbio no ciclo
+   2025/26 (Edital 007, item 18). A certificação é anual. */
 DADOS.cidades = [
-  { nome:'Taubaté', uf:'SP', regiao:'Vale do Paraíba' },
-  { nome:'São José dos Campos', uf:'SP', regiao:'Vale do Paraíba' },
+  { nome:'Taubaté', uf:'SP', regiao:'Vale do Paraíba' , certificados:['RC de Taubaté'] },
+  { nome:'São José dos Campos', uf:'SP', regiao:'Vale do Paraíba' , certificados:['RC de São José dos Campos', 'RC de São José dos Campos-Leste', 'RC de São José dos Campos-Satélite', 'RC de São José dos Campos-Sul'] },
   { nome:'Jacareí', uf:'SP', regiao:'Vale do Paraíba' },
   { nome:'Caçapava', uf:'SP', regiao:'Vale do Paraíba' },
-  { nome:'Pindamonhangaba', uf:'SP', regiao:'Vale do Paraíba', clubes:['Rotary Club de Pindamonhangaba'] },
-  { nome:'Guaratinguetá', uf:'SP', regiao:'Vale do Paraíba' },
-  { nome:'Aparecida', uf:'SP', regiao:'Vale do Paraíba' },
+  { nome:'Pindamonhangaba', uf:'SP', regiao:'Vale do Paraíba' , certificados:['RC de Pindamonhangaba'] },
+  { nome:'Guaratinguetá', uf:'SP', regiao:'Vale do Paraíba' , certificados:['RC de Guaratinguetá-Terra das Garças'] },
+  { nome:'Aparecida', uf:'SP', regiao:'Vale do Paraíba' , certificados:['RC de Aparecida'] },
   { nome:'Lorena', uf:'SP', regiao:'Vale do Paraíba' },
-  { nome:'Cruzeiro', uf:'SP', regiao:'Vale do Paraíba' },
+  { nome:'Cruzeiro', uf:'SP', regiao:'Vale do Paraíba' , certificados:['RC de Cruzeiro', 'RC de Cruzeiro-Mantiqueira'] },
   { nome:'Cunha', uf:'SP', regiao:'Vale do Paraíba' },
   { nome:'Piquete', uf:'SP', regiao:'Vale do Paraíba' },
   { nome:'Roseira', uf:'SP', regiao:'Vale do Paraíba' },
   { nome:'Potim', uf:'SP', regiao:'Vale do Paraíba' },
-  { nome:'Campos do Jordão', uf:'SP', regiao:'Serra da Mantiqueira' },
-  { nome:'Guararema', uf:'SP', regiao:'Vale do Paraíba' },
-  { nome:'Caraguatatuba', uf:'SP', regiao:'Litoral Norte', clubes:['Rotary Club de Caraguatatuba-Poiares'] },
+  { nome:'Campos do Jordão', uf:'SP', regiao:'Serra da Mantiqueira' , certificados:['RC de Campos do Jordão'] },
+  { nome:'Guararema', uf:'SP', regiao:'Vale do Paraíba' , certificados:['RC de Guararema'] },
+  { nome:'Caraguatatuba', uf:'SP', regiao:'Litoral Norte' , certificados:['RC de Caraguatatuba-Poiares'] },
   { nome:'São Sebastião', uf:'SP', regiao:'Litoral Norte' },
-  { nome:'Ilhabela', uf:'SP', regiao:'Litoral Norte' },
-  { nome:'Ubatuba', uf:'SP', regiao:'Litoral Norte' },
-  { nome:'Rio de Janeiro', uf:'RJ', regiao:'Capital',
-    clubes:['Clubes na capital: Centro, Copacabana, Leblon-Gávea, Tijuca, Barra da Tijuca, Bangu, Rio Comprido, Rocha Miranda e Imperial'] },
+  { nome:'Ilhabela', uf:'SP', regiao:'Litoral Norte' , certificados:['RC de Ilhabela'] },
+  { nome:'Ubatuba', uf:'SP', regiao:'Litoral Norte' , certificados:['RC de Ubatuba'] },
+  { nome:'Rio de Janeiro', uf:'RJ', regiao:'Capital' , certificados:['RC do Rio de Janeiro', 'RC de Bangu', 'RC de Copacabana', 'RC do Rio de Janeiro-Dois Irmãos', 'RC do Rio de Janeiro-Lagoa', 'RC do Rio de Janeiro-Maracanã', 'RC do Rio de Janeiro-Sernambetiba', 'RC do Rio de Janeiro-Vésper'] },
   { nome:'Petrópolis', uf:'RJ', regiao:'Região Serrana' },
   { nome:'Nova Iguaçu', uf:'RJ', regiao:'Baixada Fluminense' },
   { nome:'Duque de Caxias', uf:'RJ', regiao:'Baixada Fluminense' },
-  { nome:'Belford Roxo', uf:'RJ', regiao:'Baixada Fluminense' },
+  { nome:'Belford Roxo', uf:'RJ', regiao:'Baixada Fluminense' , certificados:['RC de Belford Roxo Lote 15'] },
   { nome:'Nilópolis', uf:'RJ', regiao:'Baixada Fluminense' },
   { nome:'Mesquita', uf:'RJ', regiao:'Baixada Fluminense' },
   { nome:'Queimados', uf:'RJ', regiao:'Baixada Fluminense' },
-  { nome:'Volta Redonda', uf:'RJ', regiao:'Sul Fluminense' },
-  { nome:'Barra Mansa', uf:'RJ', regiao:'Sul Fluminense' },
-  { nome:'Barra do Piraí', uf:'RJ', regiao:'Sul Fluminense' },
+  { nome:'Volta Redonda', uf:'RJ', regiao:'Sul Fluminense' , certificados:['RC de Volta Redonda-Leste'] },
+  { nome:'Barra Mansa', uf:'RJ', regiao:'Sul Fluminense' , certificados:['RC de Barra Mansa-Alvorada'] },
+  { nome:'Barra do Piraí', uf:'RJ', regiao:'Sul Fluminense' , certificados:['RC de Barra do Piraí'] },
   { nome:'Resende', uf:'RJ', regiao:'Sul Fluminense' },
-  { nome:'Valença', uf:'RJ', regiao:'Sul Fluminense' },
+  { nome:'Valença', uf:'RJ', regiao:'Sul Fluminense' , certificados:['RC de Valença-Centenário'] },
   { nome:'Angra dos Reis', uf:'RJ', regiao:'Costa Verde' },
-  { nome:'Engenheiro Paulo de Frontin', uf:'RJ', regiao:'Centro-Sul Fluminense' }
+  { nome:'Engenheiro Paulo de Frontin', uf:'RJ', regiao:'Centro-Sul Fluminense' , certificados:['RC de Engenheiro Paulo de Frontin'] }
 ];
 
 /* Depoimentos — FICTÍCIOS, apenas para demonstrar o componente.
@@ -3763,73 +3835,81 @@ DADOS.paisesExemplo = [
 
 /* Etapas do processo seletivo (ordem oficial de referência) */
 DADOS.etapasProcesso = [
-  { titulo:'Inscrição', desc:'Ficha de inscrição, documentos e pagamento da taxa de inscrição.' },
-  { titulo:'Apresentação pelo Rotary Club patrocinador', desc:'Todo candidato precisa ser apresentado por um clube do distrito. Se você ainda não conhece um, a comissão faz a ponte.' },
-  { titulo:'Prova de conhecimentos', desc:'Conhecimentos gerais, atualidades e Rotary.' },
-  { titulo:'Avaliação psicológica', desc:'Avaliação individual e em grupo, conduzida por profissionais.' },
-  { titulo:'Entrevistas (eliminatórias)', desc:'Entrevista com o candidato e entrevista com os pais ou responsáveis.' },
-  { titulo:'Resultado e classificação', desc:'Divulgação da lista de aprovados e da ordem de classificação.' },
-  { titulo:'Application Form', desc:'Preenchimento do formulário oficial do Rotary International, em inglês.' },
-  { titulo:'Alocação de país e distrito parceiro', desc:'Condicionada às vagas oferecidas pelos distritos parceiros, considerando classificação e preferências.',
+  { titulo:'Inscrição', desc:'Ficha de inscrição, carta do clube, termos de compromisso e certidões das famílias anfitriãs. A taxa de inscrição (R$ 1.000 em 2025/26) só é paga depois que o clube aprova o candidato.' },
+  { titulo:'Apresentação pelo Rotary Club patrocinador', desc:'Só clubes certificados pelo distrito apresentam candidatos, no máximo 2 por ciclo. O clube precisa ser da sua cidade ou de uma cidade a até 50 km. Se você ainda não conhece um, a comissão faz a ponte.' },
+  { titulo:'Provas', desc:'Rotary e Manual do Intercâmbio, conhecimentos gerais e atualidades, português com redação e inglês. São presenciais, em cidade anunciada com pelo menos 30 dias de antecedência; a viagem fica por conta da família.' },
+  { titulo:'Avaliação psicológica', desc:'Feita pela equipe de saúde mental do distrito, formada por psicólogas.' },
+  { titulo:'Entrevistas', desc:'Uma com o candidato e outra com os pais ou responsáveis. Os pais não entram na prova nem na entrevista do candidato.' },
+  { titulo:'Resultado e classificação', desc:'No edital 2025/26, a nota somou 300 pontos do candidato, 100 da família e 100 do clube.' },
+  { titulo:'Application Form', desc:'Formulário oficial do Rotary International, preenchido em inglês pelo próprio candidato, com histórico médico completo. Informação falsa exclui o candidato.' },
+  { titulo:'Escolha da vaga e Guarantee Form', desc:'As vagas são oferecidas na ordem da classificação, conforme os distritos parceiros confirmam, e recusar a vaga na sua vez tira você da seleção. O Guarantee Form do distrito anfitrião confirma a vaga e libera o visto.',
     aviso:'O programa não assegura vaga no exterior: as vagas dependem da disponibilidade oferecida pelos distritos parceiros.' },
-  { titulo:'Orientações obrigatórias', desc:'Encontros preparatórios com presença de candidato e responsáveis, incluindo treinamento de prevenção a abuso e assédio.' },
-  { titulo:'Embarque', desc:'Documentos prontos, malas feitas: começa o seu ano lá fora.' }
+  { titulo:'Orientações obrigatórias', desc:'Encontros preparatórios com presença obrigatória do candidato e dos pais ou responsáveis.' },
+  { titulo:'Embarque', desc:'Em janeiro ou julho. Pagamento quitado até 30 dias antes, seguro contratado até 15 dias antes e passagem de ida e volta com validade de 1 ano.' }
 ];
 
-/* Calendário do ciclo — meses de referência histórica; datas oficiais pendentes */
+/* Calendário do ciclo: referências do edital 2025/26; datas do próximo ciclo pendentes */
 DADOS.calendarioCiclo = [
-  { titulo:'Lançamento do edital', quando:'julho/agosto (referência histórica)' },
-  { titulo:'Período de inscrições', quando:'agosto a outubro (referência histórica)' },
-  { titulo:'Prova de conhecimentos', quando:'a definir no edital' },
-  { titulo:'Avaliação psicológica e entrevistas', quando:'a definir no edital' },
-  { titulo:'Resultado e classificação', quando:'a definir no edital' },
-  { titulo:'Application Form e alocação de países', quando:'a definir no edital' },
-  { titulo:'Orientações obrigatórias (candidatos e responsáveis)', quando:'primeiro semestre do ano de embarque' },
-  { titulo:'Embarques', quando:'conforme o hemisfério do país de destino' }
+  { titulo:'Lançamento do edital', quando:'fim de junho (em 2025, 30/06)' },
+  { titulo:'Período de inscrições', quando:'em 2025, de 30/06 a 06/09, com formulários a partir de 15/07' },
+  { titulo:'Provas de seleção', quando:'data anunciada com pelo menos 30 dias de antecedência' },
+  { titulo:'Avaliação psicológica e entrevistas', quando:'no mesmo processo seletivo, presencial' },
+  { titulo:'Resultado e classificação', quando:'depois da seleção' },
+  { titulo:'Application Form e escolha das vagas', quando:'conforme os distritos parceiros confirmam as vagas' },
+  { titulo:'Orientações obrigatórias (candidatos e responsáveis)', quando:'meses antes do embarque' },
+  { titulo:'Embarques', quando:'janeiro ou julho' }
 ];
 
 /* FAQ — outbound */
 DADOS.faqOutbound = [
-  { p:'Quanto custa o intercâmbio pelo Rotary?',
-    r:'A família paga a taxa de inscrição, a taxa distrital de participação, passagem, seguro, documentos e enxoval. Os valores exatos do Distrito 4571 são definidos no edital de cada ciclo. O que não existe aqui: mensalidade de escola, aluguel ou hospedagem, que são cobertos pelo programa no destino. Para referência, veja a seção "Custos" com as faixas praticadas por outros distritos.' },
-  { p:'Que idade eu preciso ter?',
-    r:'Para a Longa Duração, a regra internacional é de 15 a 19 anos, e o distrito costuma praticar de 15 a 18 anos incompletos na data da viagem; nos últimos ciclos, a divulgação local pedia 15 a 17 anos na inscrição. Curta Duração: 15 a 18. Camps: varia de 13 a 25, conforme o camp. NGSE: a partir de 18. A palavra final é sempre a do edital.' },
-  { p:'Para quais países posso ir?',
-    r:'Depende dos acordos do distrito naquele ciclo. A lista oficial de países e vagas é publicada com o edital. Importante: o programa não assegura vaga no exterior: as vagas dependem da disponibilidade oferecida pelos distritos parceiros.' },
-  { p:'Eu escolho o país?',
-    r:'Você indica preferências, e a alocação combina a sua classificação no processo seletivo com as vagas realmente disponíveis. Flexibilidade ajuda: os melhores intercâmbios acontecem em países que não estavam no topo da lista de ninguém.' },
-  { p:'Preciso falar o idioma do país?',
-    r:'Não é exigida fluência prévia na maioria dos destinos: você fará aulas de idioma antes e durante o intercâmbio. Distritos parceiros valorizam esforço demonstrado de aprendizado.' },
-  { p:'Vou perder o ano letivo no Brasil?',
-    r:'Depende da sua escola e da legislação educacional. Muitas escolas aproveitam estudos cursados no exterior; outras pedem complementação. Converse com a sua escola antes; a comissão orienta sobre a documentação escolar do intercâmbio.' },
-  { p:'É seguro? Quem cuida de mim lá fora?',
-    r:'Você tem quatro camadas de rede: família anfitriã, conselheiro (fora da família), oficial de intercâmbio do clube e a comissão do distrito anfitrião, além de dois contatos de emergência não rotarianos disponíveis 24 horas. Toda a estrutura segue a política internacional de proteção à juventude do Rotary.' },
-  { p:'Quando abrem as inscrições?',
-    r:'Historicamente, entre julho e agosto, fechando entre setembro e outubro. As datas do ciclo vigente são publicadas no edital e na faixa de prazo no topo deste site.' },
-  { p:'Minha cidade não tem Rotary Club. Posso participar?',
-    r:'Provavelmente sim: o que você precisa é ser apresentado por um clube do distrito, ainda que de uma cidade vizinha. Preencha o formulário de interesse que fazemos a ponte com o clube mais próximo.' },
-  { p:'Existem bolsas?',
-    r:'O distrito já manteve o programa "Jovens Destaques", que concedia 2 bolsas a intercambistas, como iniciativa de inclusão. A vigência e os critérios no ciclo atual estão em confirmação pela comissão.' }
+  { p:"Quanto custa o intercâmbio pelo Rotary?",
+    r:"No ciclo 2025/26, a taxa de inscrição foi de R$ 1.000 e os custos fixos do programa, de R$ 16.500, em até 6 vezes no cartão. A família também paga passagem, seguro (de US$ 800 a US$ 1.600), fundo de emergência (no mínimo US$ 400), passaporte, visto e blazer. Escola, moradia e alimentação no exterior ficam com a rede anfitriã. Os valores do próximo ciclo saem no edital." },
+  { p:"Que idade eu preciso ter?",
+    r:"Na Longa Duração, o edital 2025/26 pediu de 15 anos a 17 anos e 6 meses na data do embarque, cursando o Ensino Médio. O regulamento do distrito fala em até 18 anos incompletos, e alguns distritos parceiros aceitam 18 anos completos, sem garantia de vaga. Curta Duração: 15 a 18. Camps: de 13 a 25, conforme o camp. Vale sempre o edital do seu ciclo." },
+  { p:"Para quais países posso ir?",
+    r:"Depende dos acordos do distrito naquele ciclo. A lista oficial de países e vagas é publicada com o edital. Importante: o programa não assegura vaga no exterior: as vagas dependem da disponibilidade oferecida pelos distritos parceiros." },
+  { p:"Eu escolho o país?",
+    r:"Não. Você pode indicar países de interesse, mas as vagas são oferecidas na ordem da classificação, conforme os distritos parceiros confirmam, e recusar a vaga na sua vez tira você da seleção. Estados Unidos, Canadá e Austrália exigem certificado de proficiência em inglês." },
+  { p:"Preciso falar o idioma do país?",
+    r:"Não é exigida fluência prévia na maioria dos destinos: você fará aulas de idioma antes e durante o intercâmbio. Alguns países pedem certificado de inglês, e alguns distritos anfitriões cobram curso de idioma local." },
+  { p:"Vou perder o ano letivo no Brasil?",
+    r:"Depende da escola e da Secretaria de Educação do seu estado. O Rotary não valida os estudos feitos no exterior: a equivalência fica com o estudante e a família, como diz o regulamento do distrito. Converse com a escola antes de embarcar e guarde os documentos escolares do ano fora." },
+  { p:"É seguro? Quem cuida de mim lá fora?",
+    r:"Você tem quatro camadas de rede: família anfitriã, conselheiro (de fora da família), oficial de intercâmbio do clube e a comissão do distrito anfitrião, além de dois contatos de emergência não rotarianos disponíveis 24 horas. Toda a estrutura segue a política internacional de proteção à juventude do Rotary." },
+  { p:"Quais são as regras durante o intercâmbio?",
+    r:"É proibido beber, mesmo com idade legal, usar drogas, dirigir, namorar, contrair dívidas e fazer tatuagens ou piercings; escola e eventos do Rotary são obrigatórios. Quem descumpre volta para casa. A lista completa está na página de Proteção à Juventude." },
+  { p:"Quando abrem as inscrições?",
+    r:"No ciclo 2025/26, de 30/06 a 06/09/2025. Em ciclos anteriores, a janela ficou entre julho e outubro. As datas do próximo ciclo saem no edital e na faixa no topo deste site; deixe seu interesse registrado para ser avisado." },
+  { p:"Preciso viajar para a seleção?",
+    r:"Sim. Provas e entrevistas são presenciais, em cidade definida pela comissão e anunciada com pelo menos 30 dias de antecedência. Transporte, estadia e alimentação ficam por conta da família." },
+  { p:"Minha cidade não tem Rotary Club. Posso participar?",
+    r:"Pode, se for apresentado por um clube certificado de uma cidade vizinha, a até 50 km da sua casa, como prevê o regulamento. Preencha o formulário de interesse e fazemos a ponte." },
+  { p:"Existem bolsas?",
+    r:"Sim. No ciclo 2025/26, o Edital 008 (Programa Jovem Destaque) abriu 1 vaga de bolsista para estudante de escola pública, ou bolsista integral de escola particular, com renda familiar de até 3 salários mínimos. O bolsista fica isento das taxas, e o clube e o distrito cobrem passaporte, visto, fundo de emergência, passagem e seguro. A vaga é buscada na América do Sul, na América Central ou no México." },
+  { p:"E se eu desistir no meio do caminho?",
+    r:"As taxas pagas não são devolvidas. Quem desiste depois de ser aceito pelo distrito anfitrião paga o programa inteiro, e a família continua responsável por receber o jovem estrangeiro que vem em contrapartida. Se o intercâmbio for interrompido, as despesas do retorno antecipado ficam com a família." }
 ];
 
 /* FAQ — famílias anfitriãs */
 DADOS.faqHospedar = [
-  { p:'Preciso ser rotariano para hospedar?',
-    r:'Não. A maioria das famílias anfitriãs não tem vínculo anterior com o Rotary. Só precisa passar pela triagem e pelo treinamento do programa.' },
-  { p:'Preciso ter filhos?',
-    r:'Não. Casais sem filhos, famílias com filhos pequenos ou adultos, famílias monoparentais: todos os arranjos são bem-vindos, desde que ofereçam um ambiente seguro e acolhedor.' },
-  { p:'Recebo algum pagamento?',
-    r:'Não. Hospedar é voluntariado. A família oferece casa, refeições e afeto; as despesas pessoais do estudante são cobertas pela mesada do clube e pelos recursos da família natural dele.' },
-  { p:'Por quanto tempo eu hospedo?',
-    r:'Em geral, um trimestre a um semestre; cada intercambista de ano completo passa por duas ou três famílias. Na Curta Duração, o período é de poucas semanas. Você indica sua disponibilidade no formulário.' },
-  { p:'Preciso falar o idioma do estudante?',
-    r:'Não. Os estudantes vêm justamente para aprender português, e a comunicação dos primeiros dias, com gestos e tradutor no celular, vira uma das melhores memórias.' },
-  { p:'O que é exigido da minha casa?',
-    r:'Cama própria para o estudante (quarto compartilhado só com pessoa do mesmo gênero), certidões de antecedentes de todos os adultos, entrevista, visita domiciliar e treinamento de prevenção a abuso e assédio.' },
-  { p:'E se a convivência não der certo?',
-    r:'Acontece, e há protocolo: o conselheiro e o oficial de intercâmbio medeiam, e o estudante pode ser realocado para outra família sem drama. Ninguém fica desamparado, nem a família, nem o jovem.' },
-  { p:'Posso escolher o estudante que vou receber?',
-    r:'A coordenação faz o pareamento pensando em compatibilidade (idade, interesses, rotina da casa) e apresenta o perfil do estudante à família antes da confirmação.' }
+  { p:"Preciso ser rotariano para hospedar?",
+    r:"Não. A maioria das famílias anfitriãs não tem vínculo anterior com o Rotary. Só precisa passar pela triagem e pelo treinamento do programa." },
+  { p:"Preciso ter filhos?",
+    r:"Não. Casais sem filhos, famílias com filhos pequenos ou adultos, famílias monoparentais: todos os arranjos são bem-vindos, desde que ofereçam um ambiente seguro e acolhedor." },
+  { p:"Recebo algum pagamento?",
+    r:"Não. Hospedar é voluntariado. A família oferece casa, refeições e afeto; as despesas pessoais do estudante saem da mesada que ele recebe do clube e dos recursos da família dele." },
+  { p:"Por quanto tempo eu hospedo?",
+    r:"Pelo regulamento do distrito, de 3 a 4 meses por família; o ano do estudante passa por pelo menos três famílias. Na Curta Duração, o período é de poucas semanas. Você indica sua disponibilidade no formulário." },
+  { p:"O estudante vai para a escola?",
+    r:"Sim. O clube e a família anfitriã garantem uma vaga escolar, e as aulas começam em até 7 dias depois da chegada, com frequência obrigatória." },
+  { p:"Preciso falar o idioma do estudante?",
+    r:"Não. Os estudantes vêm justamente para aprender português, e a comunicação dos primeiros dias, com gestos e tradutor no celular, vira uma das melhores memórias." },
+  { p:"O que é exigido da minha casa?",
+    r:"Cama própria para o estudante (quarto compartilhado só com pessoa do mesmo gênero), certidões de antecedentes de todos os moradores com 18 anos ou mais, inclusive empregados, emitidas há menos de 6 meses do início da hospedagem, entrevista, visita domiciliar e treinamento de prevenção a abuso e assédio." },
+  { p:"E se a convivência não der certo?",
+    r:"Acontece, e há protocolo: o conselheiro e o oficial de intercâmbio medeiam, e o estudante pode ser realocado para outra família sem drama. Ninguém fica desamparado, nem a família, nem o jovem." },
+  { p:"Posso escolher o estudante que vou receber?",
+    r:"A coordenação faz o pareamento pensando em compatibilidade (idade, interesses, rotina da casa) e apresenta o perfil do estudante à família antes da confirmação." }
 ];
 </script>
 
@@ -4271,6 +4351,12 @@ function renderPaises(){
     <li class="pais-item"><span class="pais-nome">${esc(p.nome)}</span><span class="pais-idioma">${esc(p.idioma)}</span></li>`).join('');
 }
 
+function renderCertificados(){
+  const ul = $('#lista-certificados');
+  if (!ul) return;
+  ul.innerHTML = DADOS.cidades.filter(c=> c.certificados).map(c=>
+    `<li><strong>${esc(c.nome)}/${c.uf}</strong><span>${esc(c.certificados.join('; '))}</span></li>`).join('');
+}
 function renderDepoimentosHome(){
   const g = $('#home-depo-grade');
   if (!g) return;
@@ -4297,6 +4383,14 @@ function renderDepoimentosPagina(){
 function montarAcordeao(idContainer, dados, prefixo){
   const cont = $('#'+idContainer);
   if (!cont) return;
+  /* abrir ou fechar todas de uma vez: útil para ler tudo e para imprimir */
+  cont.insertAdjacentHTML('beforebegin', `<p class="acordeao-acoes"><button type="button" class="link-seta" data-expandir="${idContainer}" aria-controls="${idContainer}">Abrir todas as respostas</button></p>`);
+  const botaoTodas = document.querySelector(`[data-expandir="${idContainer}"]`);
+  botaoTodas.addEventListener('click', ()=>{
+    const abrir = botaoTodas.textContent.startsWith('Abrir');
+    $$('.acordeao-botao', cont).forEach(b=>{ b.setAttribute('aria-expanded', String(abrir)); document.getElementById(b.getAttribute('aria-controls')).hidden = !abrir; });
+    botaoTodas.textContent = abrir ? 'Fechar todas as respostas' : 'Abrir todas as respostas';
+  });
   cont.innerHTML = dados.map((item,i)=>`
     <div class="acordeao-item">
       <h3 style="margin:0;font-size:inherit">
@@ -4388,9 +4482,10 @@ function initBuscaClube(){
     resultado.innerHTML = '<div class="skeleton" aria-hidden="true"></div>';
     setTimeout(()=>{
       if (!cidade){ resultado.innerHTML=''; return; }
-      const clubes = cidade.clubes
-        ? `<p style="margin-top:var(--esp-2)"><strong>${esc(cidade.clubes.join('; '))}</strong></p>`
-        : `<p style="margin-top:var(--esp-2)">Clube(s) da cidade: <span class="pendente">diretório de clubes, a confirmar</span></p>`;
+      const cert = cidade.certificados || [];
+      const clubes = cert.length
+        ? `<p style="margin-top:var(--esp-2)">${cert.length > 1 ? 'Clubes certificados' : 'Clube certificado'} para o Intercâmbio no ciclo 2025/26: <strong>${esc(cert.join('; '))}</strong></p>`
+        : `<p style="margin-top:var(--esp-2)">Nenhum clube desta cidade estava certificado no ciclo 2025/26. O regulamento permite ser apresentado por um clube certificado de cidade vizinha, a até 50 km.</p>`;
       resultado.innerHTML = `
         <div class="cartao" style="border-left:5px solid var(--rotary-grass)">
           <p><strong>Boa notícia:</strong> ${esc(cidade.nome)}/${cidade.uf} está na área do Distrito 4571 (${esc(cidade.regiao)}).</p>
@@ -4493,7 +4588,7 @@ function mostrarResumoErros(caixa, listaEl, erros){
 
 /* Faixas etárias por modalidade (referência; a regra final é a do edital) */
 const FAIXAS = {
-  ltep:{min:15,max:18,nome:'Longa Duração'},
+  ltep:{min:14,max:17,nome:'Longa Duração',nota:'de 15 anos a 17 anos e 6 meses na data do embarque, que acontece meses depois da inscrição'},
   step:{min:15,max:18,nome:'Curta Duração'},
   camps:{min:13,max:25,nome:'Camps'},
   ngse:{min:18,max:30,nome:'NGSE'}
@@ -4508,7 +4603,9 @@ function checarIdadeModalidade(nasc, modalidade){
   const alternativas = Object.entries(FAIXAS)
     .filter(([k,f])=> idade>=f.min && idade<=f.max)
     .map(([k,f])=> f.nome);
-  let msg = `Pela data informada, você tem ${idade} anos, e a faixa de referência da modalidade ${faixa.nome} é ${faixa.min} a ${faixa.max} anos (a regra final é a do edital).`;
+  let msg = faixa.nota
+    ? `Pela data informada, você tem ${idade} anos hoje. Na ${faixa.nome}, o último edital pediu ${faixa.nota} (a regra final é a do edital do seu ciclo).`
+    : `Pela data informada, você tem ${idade} anos, e a faixa de referência da modalidade ${faixa.nome} é ${faixa.min} a ${faixa.max} anos (a regra final é a do edital).`;
   msg += alternativas.length
     ? ` Boa notícia: a sua idade se encaixa em ${alternativas.join(' e ')}. Você também pode escolher "Ainda não sei" para receber orientação.`
     : ' Escolha "Ainda não sei, quero orientação" e fale conosco: pode existir um caminho para você (como aguardar o próximo ciclo).';
@@ -4581,9 +4678,14 @@ function initFormInteresse(){
     ok('i-cidade', !!$('#i-cidade').value.trim(), 'Informe a cidade onde você mora.');
     ok('i-estado', !!$('#i-estado').value, 'Selecione o estado.');
     ok('i-serie', !!$('#i-serie').value, 'Selecione a série escolar.');
-    ok('i-conheceu', !!$('#i-conheceu').value, 'Conte como conheceu o programa.');
-    ok('i-email', RE_EMAIL.test($('#i-email').value.trim()), 'Informe um e-mail válido.');
-    ok('i-whatsapp', telefoneValido($('#i-whatsapp').value), 'Informe um WhatsApp válido com DDD.');
+    /* contato: basta um dos dois, mas o que for preenchido precisa estar certo */
+    const emailTxt = $('#i-email').value.trim(), zapTxt = $('#i-whatsapp').value.trim();
+    if (!emailTxt && !zapTxt){
+      ok('i-email', false, 'Informe um e-mail ou um WhatsApp com DDD.');
+    } else {
+      ok('i-email', !emailTxt || RE_EMAIL.test(emailTxt), 'Confira o e-mail.');
+      ok('i-whatsapp', !zapTxt || telefoneValido(zapTxt), 'Confira o WhatsApp, com DDD.');
+    }
     if ($('#i-nascimento').value && $('#i-modalidade').value){
       const r = checarIdadeModalidade($('#i-nascimento').value, $('#i-modalidade').value);
       if (!r.ok){
@@ -4596,21 +4698,20 @@ function initFormInteresse(){
       ok('i-resp-nome', $('#i-resp-nome').value.trim().length>=5, 'Para menores de 18, informe o nome do responsável.');
       ok('i-resp-contato', telefoneValido($('#i-resp-contato').value), 'Para menores de 18, informe o WhatsApp do responsável.');
     }
-    const consentimentos = $('#i-lgpd').checked && (!menorDeIdade() || $('#i-autorizacao-resp').checked);
+    const algumAceite = $('#i-aceite-aviso').checked || $('#i-aceite-contato').checked;
+    const respOk = !menorDeIdade() || $('#i-autorizacao-resp').checked;
     const consErro = $('#i-consentimentos-erro');
-    if (!consentimentos){
-      consErro.textContent = menorDeIdade()
-        ? 'Marque o consentimento LGPD e a autorização do responsável.'
-        : 'Marque o consentimento LGPD para continuar.';
+    const idsAceite = ['i-aceite-aviso','i-aceite-contato','i-autorizacao-resp'];
+    idsAceite.forEach(id=> document.getElementById(id).removeAttribute('aria-invalid'));
+    if (!algumAceite || !respOk){
+      consErro.textContent = !algumAceite
+        ? 'Marque pelo menos uma autorização: o aviso de abertura ou o contato do clube.'
+        : 'Para menores de 18, marque a declaração do responsável.';
       consErro.classList.add('visivel');
-      ['i-lgpd','i-autorizacao-resp'].forEach(id=>{
-        const c = document.getElementById(id);
-        if (!c.checked) c.setAttribute('aria-invalid','true');
-      });
-      erros.push({id:'i-lgpd', msg:'Consentimentos pendentes.'});
+      (!algumAceite ? ['i-aceite-aviso','i-aceite-contato'] : ['i-autorizacao-resp']).forEach(id=> document.getElementById(id).setAttribute('aria-invalid','true'));
+      erros.push({id: !algumAceite ? 'i-aceite-aviso' : 'i-autorizacao-resp', msg:'Autorizações pendentes.'});
     } else {
       consErro.textContent=''; consErro.classList.remove('visivel');
-      ['i-lgpd','i-autorizacao-resp'].forEach(id=> document.getElementById(id).removeAttribute('aria-invalid'));
     }
 
     mostrarResumoErros($('#interesse-erros'), $('#interesse-erros-lista'), erros);
@@ -4618,14 +4719,13 @@ function initFormInteresse(){
 
     /* Sucesso (simulado): roteia a mensagem para o clube da cidade */
     const cidade = cidadeExata($('#i-cidade').value);
-    /* Rio de Janeiro guarda uma descrição de áreas (contém ":"), não um nome
-       de clube — nesses casos usa a frase genérica da cidade */
-    const clubeNominal = cidade && cidade.clubes && !cidade.clubes[0].includes(':') ? cidade.clubes[0] : null;
+    /* com um único clube certificado na cidade, a mensagem já cita o nome dele */
+    const clubeNominal = cidade && cidade.certificados && cidade.certificados.length === 1 ? cidade.certificados[0] : null;
     const destino = clubeNominal
       ? `do <strong>${esc(clubeNominal)}</strong>`
       : (cidade ? `do <strong>Rotary Club responsável por ${esc(cidade.nome)}</strong>` : 'do <strong>distrito do Rotary da sua região</strong>');
     $('#interesse-sucesso-msg').innerHTML =
-      `Recebemos o seu interesse. Um voluntário ${destino} entra em contato pelo WhatsApp em até <span class="pendente">N dias úteis, definir prazo de resposta</span> para orientar você e a sua família.`;
+      `Recebemos o seu interesse. Um voluntário ${destino} entra em contato pelo e-mail ou WhatsApp informado em até <span class="pendente">N dias úteis, definir prazo de resposta</span> para orientar você e a sua família.`;
     form.hidden = true;
     const sucesso = $('#interesse-sucesso');
     sucesso.hidden = false;
@@ -4650,7 +4750,8 @@ function initWizard(){
   DADOS.cidades.forEach(c=>{
     const opcao = document.createElement('option');
     opcao.value = c.nome;
-    opcao.textContent = c.clubes ? `${c.nome}/${c.uf} (${c.clubes[0].split(':')[0]})` : `${c.nome}/${c.uf}`;
+    const n = (c.certificados || []).length;
+    opcao.textContent = n === 1 ? `${c.nome}/${c.uf} (${c.certificados[0]})` : n > 1 ? `${c.nome}/${c.uf} (${n} clubes certificados)` : `${c.nome}/${c.uf}`;
     select.appendChild(opcao);
   });
   const opcaoSem = document.createElement('option');
@@ -5004,6 +5105,7 @@ document.addEventListener('DOMContentLoaded', ()=>{
   renderPaises();
   renderDepoimentosPagina();
   renderDepoimentosHome();
+  renderCertificados();
   montarAcordeao('faq-outbound', DADOS.faqOutbound, 'faqo');
   montarAcordeao('faq-hospedar', DADOS.faqHospedar, 'faqh');
   initBuscaClube();
