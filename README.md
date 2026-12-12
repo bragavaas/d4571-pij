@@ -24,7 +24,7 @@ portal com inscrições abertas, encerrando, encerradas ou ainda não abertas.
 - **Protótipo**: os formulários não enviam dados; validação e confirmações são
   simuladas no navegador. A inscrição formal em produção exigirá backend
   seguro e conformidade LGPD para dados de menores.
-- **Logo**: o lockup em SVG é uma aproximação — antes da publicação oficial,
-  substituir pelos arquivos oficiais do Rotary Brand Center fornecidos pela
-  Comissão.
+- **Logo**: o cabeçalho e o rodapé já usam o lockup oficial em PNG fornecido pela Comissão (`assets/logo-oficial.png`).
+- **Fontes**: Archivo (títulos) e Open Sans (texto), hospedadas em `assets/fonts/` com as licenças OFL.
+- **Fotos**: imagens ilustrativas do Unsplash em `assets/fotos/` (créditos em `assets/fotos/CREDITOS.md`), a substituir por fotos do distrito com termo de autorização de uso de imagem.
 - Site mantido por voluntários do Distrito 4571 do Rotary International.

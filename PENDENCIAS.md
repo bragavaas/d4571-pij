@@ -13,8 +13,12 @@ Distrital preencher/validar cada item.
 | Datas de abertura e encerramento das inscrições | Faixa de prazo (contador), Quero ir › Prazos, Calendário | Datas oficiais do edital — hoje o site usa datas demonstrativas (01/08–31/10/2026) |
 | E-mail institucional do programa | Contato, rodapé | Confirmar se contato.rye@intercambiod4571.org (último edital) segue ativo — o domínio saiu do ar |
 | Endereço da secretaria | Contato | Confirmar vigência do endereço do último edital (Rua Cap. Emydio Moreira, 109 — Aparecida/SP) |
-| Logo oficial | Cabeçalho, rodapé, favicon | Substituir o SVG aproximado pelos arquivos oficiais do Brand Center (lockup do distrito + "PIJ", nas versões cor, monocromática e branca já existentes em PNG) |
-| Fontes licenciadas | Todo o site | O protótipo usa Open Sans/Georgia via fontes do sistema; em produção, self-host de Open Sans (e avaliar licença de Frutiger/Sentinel) |
+| Logo oficial | Cabeçalho, rodapé | Feito: o site usa o PNG oficial. Falta só uma versão para fundo escuro, se existir |
+| Fontes | Todo o site | Feito: Archivo (títulos) e Open Sans (texto) hospedadas no próprio site, licença OFL. Avaliar se a Comissão prefere Frutiger/Sentinel licenciadas |
+
+## Fotos
+
+- As fotos atuais são ilustrativas (Unsplash, créditos em `assets/fotos/CREDITOS.md`). Substituir por fotos do distrito com termo de autorização de uso de imagem, principalmente as de pessoas.
 
 ## Home
 
