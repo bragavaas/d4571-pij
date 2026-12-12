@@ -1203,6 +1203,37 @@ h2.titulo-longo{font-size:clamp(1.9rem,1.2rem + 2.4vw,3rem);line-height:1.05}
 .acordeao-acoes{margin-bottom:var(--esp-3)}
 @media print{.acordeao-conteudo[hidden]{display:block!important}.acordeao-acoes{display:none}}
 
+/* ── Para pais e responsáveis ──────────────────────────────────────────── */
+.pais-resumo{border-left:6px solid var(--rotary-royal-blue);padding-left:var(--esp-6);max-width:54rem}
+.pais-resumo-lista{padding-left:1.4rem;display:flex;flex-direction:column;gap:var(--esp-3);font-size:1.1rem;margin:var(--esp-4) 0}
+.pais-resumo-lista li::marker{font-weight:800;color:var(--rotary-royal-blue)}
+.pais-lista{padding-left:1.2rem;display:flex;flex-direction:column;gap:var(--esp-3);max-width:52rem;font-size:1.05rem}
+/* diagrama: anéis no país anfitrião; a lista ao lado faz o mesmo papel para teclado e leitor de tela */
+.rede{display:grid;gap:var(--esp-6);align-items:start}
+@media(min-width:960px){.rede{grid-template-columns:minmax(0,1.05fr) minmax(0,1fr)}}
+.rede-visual{margin:0}
+.rede-visual svg{width:100%;max-width:500px;height:auto;display:block;margin-inline:auto}
+.rede-visual figcaption{font-size:.875rem;color:var(--cor-texto-suave);margin:var(--esp-3) auto 0;text-align:center;max-width:30rem}
+.rede-anel{cursor:pointer}
+.rede-anel circle{fill:var(--cor);stroke:#fff;stroke-width:2;transition:fill .15s ease}
+.rede-anel text{fill:var(--txt);font-family:var(--fonte-display);font-stretch:75%;font-weight:800;letter-spacing:.02em;pointer-events:none}
+.rede-anel.sel circle{fill:var(--rotary-gold)}
+.rede-anel.sel text{fill:#000}
+@media(max-width:600px){.rede-anel .rotulo-arco{display:none}}
+.rede-detalhe{background:#fff;border-top:4px solid var(--rotary-royal-blue);padding:var(--esp-5)}
+.rede-detalhe h3{font-size:1.35rem;margin-bottom:var(--esp-2)}
+.rede-detalhe ul{margin-top:var(--esp-3);padding-left:1.2rem;display:flex;flex-direction:column;gap:var(--esp-2)}
+.rede-fonte{font-size:.8rem;color:var(--cor-texto-suave);margin-top:var(--esp-4)}
+.rede-lista{margin-top:var(--esp-5)}
+.rede-grupo{font-weight:700;color:var(--rotary-royal-blue);margin:var(--esp-4) 0 var(--esp-2);font-size:.95rem}
+.rede-grupo:first-child{margin-top:0}
+.rede-botoes{list-style:none;padding:0;display:grid;gap:var(--esp-2);grid-template-columns:repeat(auto-fill,minmax(13rem,1fr))}
+.rede-item{display:flex;align-items:center;gap:var(--esp-3);width:100%;min-height:44px;text-align:left;padding:.55rem .75rem;border:1px solid var(--cor-borda);border-radius:var(--raio-sm);background:#fff;font-weight:600;color:var(--rotary-royal-blue);font-size:.95rem}
+.rede-item:hover{border-color:var(--rotary-royal-blue)}
+.rede-item[aria-pressed="true"]{background:var(--rotary-royal-blue);border-color:var(--rotary-royal-blue);color:#fff}
+.rede-badge{flex:none;display:inline-flex;align-items:center;justify-content:center;width:1.75rem;height:1.75rem;border-radius:50%;background:var(--rotary-powder-blue);color:var(--rotary-royal-blue);font-weight:800;font-size:.85rem}
+.rede-item[aria-pressed="true"] .rede-badge{background:var(--rotary-gold);color:#000}
+
 @media(prefers-reduced-motion:reduce){.foto-card img{transition:none}.foto-card:hover img{transform:none}}
 </style>
 
@@ -1294,6 +1325,7 @@ h2.titulo-longo{font-size:clamp(1.9rem,1.2rem + 2.4vw,3rem);line-height:1.05}
     <p class="slogan">Rotary International · Distrito 4571 · Rio de Janeiro e São Paulo</p>
     <nav aria-label="Links utilitários">
       <ul>
+        <li><a href="#pais" data-rota-link><strong>Para pais e responsáveis</strong></a></li>
         <li><a href="#documentos" data-rota-link>Documentos</a></li>
         <li><a href="#calendario" data-rota-link>Calendário</a></li>
         <li><a href="#depoimentos" data-rota-link>Depoimentos</a></li>
@@ -1394,6 +1426,7 @@ h2.titulo-longo{font-size:clamp(1.9rem,1.2rem + 2.4vw,3rem);line-height:1.05}
     <nav aria-label="Navegação principal móvel">
       <ul>
         <li class="drawer-grupo"><a href="#inicio" data-rota-link>Início</a></li>
+        <li class="drawer-grupo"><a href="#pais" data-rota-link>Para pais e responsáveis</a></li>
         <li class="drawer-grupo">
           <button type="button" aria-expanded="false" aria-controls="drawer-sub-sobre" data-menu-drawer>Sobre <span class="seta-menu" aria-hidden="true">▾</span></button>
           <ul class="drawer-sub" id="drawer-sub-sobre">
@@ -1493,7 +1526,7 @@ h2.titulo-longo{font-size:clamp(1.9rem,1.2rem + 2.4vw,3rem);line-height:1.05}
             <a class="botao botao-dourado botao-grande" href="#interesse" data-rota-link>Quero ser intercambista</a>
             <a class="botao botao-secundario botao-grande" href="#quero-hospedar" data-rota-link>Quero hospedar</a>
           </div>
-          <p class="h-pais"><a href="#protecao" data-rota-link>Sou pai, mãe ou responsável: veja como o Rotary cuida de cada intercambista</a></p>
+          <p class="h-pais"><a href="#pais" data-rota-link>Sou pai, mãe ou responsável: veja quem cuida do seu filho em cada etapa</a></p>
           <ul class="h-fatos" aria-label="Respostas rápidas">
             <li><a href="#quero-ir-quem-pode" data-rota-link><span>15 a 17 anos e meio no embarque, na Longa Duração. Outras modalidades a partir de 13</span><strong>Idade</strong></a></li>
             <li><a href="#quero-ir-custos" data-rota-link><span>Moradia e escola incluídas, sem mensalidade de agência</span><strong>Custos</strong></a></li>
@@ -1554,7 +1587,7 @@ h2.titulo-longo{font-size:clamp(1.9rem,1.2rem + 2.4vw,3rem);line-height:1.05}
           <li><div><h3>Processo seletivo</h3><p>Prova, avaliação psicológica e entrevistas, com datas no edital do ciclo.</p></div></li>
           <li><div><h3>Orientação e embarque</h3><p>Encontros de preparação para você e seus responsáveis. Depois, malas prontas.</p></div></li>
         </ol>
-        <p class="h-acoes"><a class="botao botao-primario" href="#interesse" data-rota-link>Preencher o formulário</a> <a class="link-seta" href="https://wa.me/?text=Olha%20o%20Interc%C3%A2mbio%20de%20Jovens%20do%20Rotary%20no%20nosso%20distrito%3A%20https%3A%2F%2Fbragavaas.github.io%2Fd4571-pij%2F" target="_blank" rel="noopener">Mandar para meus pais no WhatsApp</a></p>
+        <p class="h-acoes"><a class="botao botao-primario" href="#interesse" data-rota-link>Preencher o formulário</a> <a class="link-seta" href="https://wa.me/?text=Olha%20o%20guia%20do%20Interc%C3%A2mbio%20de%20Jovens%20do%20Rotary%20para%20pais%20e%20respons%C3%A1veis%3A%20https%3A%2F%2Fbragavaas.github.io%2Fd4571-pij%2F%23pais" target="_blank" rel="noopener">Mandar para meus pais no WhatsApp</a></p>
       </div>
       <figure class="foto h-passos-foto"><img src="assets/fotos/embarque.webp" alt="Viajantes com bagagem no saguão de um aeroporto" width="1200" height="675" loading="lazy"></figure>
     </div>
@@ -3347,6 +3380,212 @@ h2.titulo-longo{font-size:clamp(1.9rem,1.2rem + 2.4vw,3rem);line-height:1.05}
       </div>
     </div>
   </div>
+  <div class="container" style="padding-bottom:var(--esp-8)">
+    <p><a class="link-seta" href="#pais" data-rota-link>Guia para pais e responsáveis: quem cuida do seu filho em cada etapa</a></p>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════════════════════════════════════
+     PÁGINA: PARA PAIS E RESPONSÁVEIS
+     Conteúdo conferido no Edital 007 (2025/26) e no Regulamento do D4571
+     (em vigor desde 01/07/2025); cada camada do diagrama cita a regra.
+     ══════════════════════════════════════════════════════════════════════════ -->
+<section class="rota-view" data-rota="pais" aria-labelledby="pais-titulo">
+  <div class="pagina-hero com-foto" style="--foto:url(assets/fotos/aeroporto.webp)">
+    <div class="container">
+      <nav class="trilha" aria-label="Você está em"><a href="#inicio" data-rota-link>Início</a> › <span aria-current="page">Para pais e responsáveis</span></nav>
+      <h1 id="pais-titulo" class="titulo-condensado">Para pais e responsáveis</h1>
+      <p class="lead">Quem cuida do seu filho lá fora, o que a família faz aqui e o que acontece em cada etapa. Tudo com base no edital e no regulamento do Distrito 4571.</p>
+    </div>
+  </div>
+  <nav class="subnav" aria-label="Seções desta página">
+    <div class="container">
+      <ul>
+        <li><a href="#pais-rede">Quem cuida</a></li>
+        <li><a href="#pais-regras">Regras</a></li>
+        <li><a href="#pais-antes">Antes do embarque</a></li>
+        <li><a href="#pais-durante">Durante o ano</a></li>
+        <li><a href="#pais-custos">Custos</a></li>
+        <li><a href="#pais-escola">Escola</a></li>
+        <li><a href="#pais-problemas">Se algo der errado</a></li>
+        <li><a href="#pais-perguntas">Perguntas</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- PAIS · RESUMO -->
+  <div class="secao" id="pais-resumo">
+    <div class="container">
+      <div class="pais-resumo">
+        <h2 class="titulo-condensado">Em resumo</h2>
+        <ol class="pais-resumo-lista">
+          <li>Seu filho mora com famílias anfitriãs triadas e tem uma rede de adultos treinados em volta, no país anfitrião e aqui.</li>
+          <li>A família paga as taxas do programa, a passagem, o seguro e o fundo de emergência. Escola, moradia e comida lá fora ficam com a rede anfitriã.</li>
+          <li>Em troca, vocês recebem em casa um jovem estrangeiro e indicam outras famílias anfitriãs. É isso que mantém o programa sem fins lucrativos.</li>
+          <li>As regras são rígidas: álcool, drogas, dirigir e namoro são proibidos, e quem descumpre volta para casa.</li>
+          <li>Vocês participam das orientações obrigatórias e podem tirar dúvidas a qualquer momento com o oficial de intercâmbio do clube.</li>
+        </ol>
+        <p class="legenda">O programa quer formar jovens mais maduros, com compreensão do mundo, que voltem como embaixadores da paz (Edital 007, item B.2).</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- PAIS · QUEM CUIDA (diagrama) -->
+  <div class="secao secao-alt" id="pais-rede">
+    <div class="container">
+      <div class="h-cabecalho">
+        <h2 class="titulo-condensado">Quem cuida<br>do seu filho</h2>
+        <p>Uma rede em camadas, com seu filho no centro. Toque em cada anel ou escolha na lista para ver quem é, o que faz e a regra que sustenta cada camada.</p>
+      </div>
+      <div class="rede">
+        <figure class="rede-visual">
+          <svg viewBox="0 0 460 460" role="presentation" aria-hidden="true" focusable="false">
+            <defs><path id="arco-ri" d="M 18.7 230 A 211.3 211.3 0 0 1 441.3 230"/><path id="arco-contatos" d="M 48.0 230 A 182.0 182.0 0 0 1 412.0 230"/><path id="arco-anfitrioes" d="M 84.4 230 A 145.6 145.6 0 0 1 375.6 230"/><path id="arco-conselheiro" d="M 123.4 230 A 106.6 106.6 0 0 1 336.6 230"/><path id="arco-familia" d="M 164.4 230 A 65.6 65.6 0 0 1 295.6 230"/></defs>
+            <g class="rede-anel" data-camada="ri" style="--cor:#17458F;--txt:#FFFFFF"><circle cx="230" cy="230" r="228"/><text class="rotulo-arco" font-size="13"><textPath href="#arco-ri" startOffset="50%" text-anchor="middle">ROTARY INTERNATIONAL</textPath></text><text class="rotulo-num" x="14.0" y="234.7" font-size="15" text-anchor="middle">5</text></g>
+            <g class="rede-anel" data-camada="contatos" style="--cor:#0067C8;--txt:#FFFFFF"><circle cx="230" cy="230" r="204"/><text class="rotulo-arco" font-size="14"><textPath href="#arco-contatos" startOffset="50%" text-anchor="middle">CONTATOS DE FORA DO ROTARY</textPath></text><text class="rotulo-num" x="43.0" y="235.0" font-size="16" text-anchor="middle">4</text></g>
+            <g class="rede-anel" data-camada="anfitrioes" style="--cor:#00A2E0;--txt:#000000"><circle cx="230" cy="230" r="170"/><text class="rotulo-arco" font-size="15"><textPath href="#arco-anfitrioes" startOffset="50%" text-anchor="middle">CLUBE E DISTRITO ANFITRIÕES</textPath></text><text class="rotulo-num" x="79.0" y="235.4" font-size="17" text-anchor="middle">3</text></g>
+            <g class="rede-anel" data-camada="conselheiro" style="--cor:#B9D9EB;--txt:#17458F"><circle cx="230" cy="230" r="132"/><text class="rotulo-arco" font-size="15"><textPath href="#arco-conselheiro" startOffset="50%" text-anchor="middle">CONSELHEIRO</textPath></text><text class="rotulo-num" x="118.0" y="235.4" font-size="17" text-anchor="middle">2</text></g>
+            <g class="rede-anel" data-camada="familia" style="--cor:#FFFFFF;--txt:#17458F"><circle cx="230" cy="230" r="92"/><text class="rotulo-arco" font-size="15"><textPath href="#arco-familia" startOffset="50%" text-anchor="middle">FAMÍLIA ANFITRIÃ</textPath></text><text class="rotulo-num" x="159.0" y="235.4" font-size="17" text-anchor="middle">1</text></g>
+            <g class="rede-anel" data-camada="jovem" style="--cor:#000000;--txt:#FFFFFF"><circle cx="230" cy="230" r="50"/><text x="230" y="236" font-size="17" text-anchor="middle">SEU FILHO</text></g>
+          </svg>
+          <figcaption>Os anéis mostram a rede no país anfitrião. Do lado de cá, o clube patrocinador, a comissão e vocês acompanham tudo (6 a 8).</figcaption>
+        </figure>
+        <div class="rede-painel">
+          <div class="rede-detalhe" id="rede-detalhe" aria-live="polite"></div>
+          <div id="rede-lista" class="rede-lista"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- PAIS · REGRAS -->
+  <div class="secao" id="pais-regras">
+    <div class="container">
+      <div class="h-cabecalho">
+        <h2 class="titulo-condensado">As regras<br>que protegem</h2>
+        <p>Valem para o jovem do primeiro ao último dia, e os adultos em volta dele também seguem regras de triagem e conduta.</p>
+      </div>
+      <div class="grade grade-2">
+        <article class="cartao">
+          <h3>O que é proibido ao intercambista</h3>
+          <p>Beber, mesmo com a idade legal; usar drogas; dirigir qualquer veículo; namorar; contrair dívidas; fazer tatuagens ou piercings. Faltar à escola e aos eventos do Rotary também é quebra de regra. Quem descumpre tem o intercâmbio interrompido e volta para casa.</p>
+          <p class="legenda" style="margin-top:var(--esp-3)">Regulamento do D4571, itens 3.3 e 4.6.</p>
+        </article>
+        <article class="cartao">
+          <h3>O que protege o intercambista</h3>
+          <p>Famílias e voluntários passam por triagem e treinamento; o conselheiro é de fora da família anfitriã; há dois contatos não rotarianos disponíveis 24 horas. Qualquer alegação de abuso ou assédio é comunicada às autoridades e ao Rotary International em até 72 horas.</p>
+          <p class="legenda" style="margin-top:var(--esp-3)">Política de proteção à juventude do Rotary International.</p>
+        </article>
+      </div>
+      <p style="margin-top:var(--esp-5)"><a class="link-seta" href="#protecao" data-rota-link>Ver a política de Proteção à Juventude completa</a></p>
+    </div>
+  </div>
+
+  <!-- PAIS · ANTES DO EMBARQUE -->
+  <div class="secao secao-alt" id="pais-antes">
+    <div class="container">
+      <div class="h-cabecalho">
+        <h2 class="titulo-condensado">Antes do<br>embarque</h2>
+        <p>O que a família faz em cada etapa, na ordem em que acontece. Os prazos são os do edital e do regulamento de 2025/26.</p>
+      </div>
+      <ol class="linha-tempo">
+        <li class="etapa" data-status="futura"><span class="etapa-numero" aria-hidden="true">1</span><h3>Inscrição com o clube</h3><p>Ficha de inscrição, termos de compromisso e certidões de antecedentes de cada pessoa com 18 anos ou mais das famílias anfitriãs indicadas. A taxa de inscrição só é paga depois que o clube aprova o candidato.</p></li>
+        <li class="etapa" data-status="futura"><span class="etapa-numero" aria-hidden="true">2</span><h3>Dia da seleção</h3><p>Provas do jovem e entrevista dos pais, presenciais, em cidade anunciada com pelo menos 30 dias de antecedência. Os pais não entram na prova nem na entrevista do filho. Viagem e estadia ficam por conta da família.</p></li>
+        <li class="etapa" data-status="futura"><span class="etapa-numero" aria-hidden="true">3</span><h3>Orientações obrigatórias</h3><p>A presença dos pais ou responsáveis é obrigatória. Ausência só com justificativa formal, que a comissão analisa caso a caso.</p></li>
+        <li class="etapa" data-status="futura"><span class="etapa-numero" aria-hidden="true">4</span><h3>Passaporte e Application Form</h3><p>O passaporte sai logo depois da classificação, porque a cópia vai junto com o Application Form. O histórico médico precisa ser completo e verdadeiro, e qualquer mudança de saúde até a viagem é comunicada à comissão com relatório médico.</p></li>
+        <li class="etapa" data-status="futura"><span class="etapa-numero" aria-hidden="true">5</span><h3>Guarantee Form e visto</h3><p>O visto de estudante só é pedido depois que chega o Guarantee Form, o documento do distrito anfitrião que confirma a vaga.</p></li>
+        <li class="etapa" data-status="futura"><span class="etapa-numero" aria-hidden="true">6</span><h3>Pagamento e seguro</h3><p>Os custos do programa são quitados até 30 dias antes do embarque, sob pena de cancelamento da vaga. O seguro de saúde, vida e responsabilidade civil, na seguradora indicada pelo distrito anfitrião, é contratado até 15 dias antes, e a apólice vai para a comissão.</p></li>
+        <li class="etapa" data-status="futura"><span class="etapa-numero" aria-hidden="true">7</span><h3>Passagem e autorização de viagem</h3><p>A família compra a passagem de ida e volta, com validade de 1 ano, nas datas e aeroportos definidos pelo distrito anfitrião; o Rotary não participa da compra. Para viajar sem os pais, o menor de idade precisa de autorização de viagem internacional assinada pelos responsáveis: confira as regras com o cartório.</p></li>
+      </ol>
+      <p class="legenda" style="margin-top:var(--esp-5)">Edital 007, itens A.7, A.8 e B.4; Regulamento do D4571, itens 5.1, 8.2 a 8.6.</p>
+    </div>
+  </div>
+
+  <!-- PAIS · DURANTE O ANO -->
+  <div class="secao" id="pais-durante">
+    <div class="container">
+      <div class="h-cabecalho">
+        <h2 class="titulo-condensado">Durante<br>o ano</h2>
+        <p>O que esperar e o que a família pode fazer enquanto seu filho está fora.</p>
+      </div>
+      <div class="grade grade-3">
+        <article class="cartao"><h3>Saudade é normal</h3><p>Ela costuma aparecer nos primeiros meses e nas datas especiais. Ouça, acolha e incentive seu filho a procurar o conselheiro, que está lá para isso.</p></article>
+        <article class="cartao"><h3>Contato com moderação</h3><p>Falar todo dia com a família no Brasil pode atrasar a adaptação. Combinem uma rotina de contato que deixe espaço para a vida nova.</p></article>
+        <article class="cartao"><h3>Relatórios</h3><p>O intercambista manda relatórios a cada dois meses para a coordenação de outbounds do distrito.</p><p class="legenda">Regulamento, item 4.8.</p></article>
+        <article class="cartao"><h3>Viagens</h3><p>Só com aprovação por escrito do distrito anfitrião, do clube e dos pais, com o roteiro completo, e nunca sozinho. Viagens extras são pagas pela família.</p><p class="legenda">Regulamento, itens 10.7 e 12.5.</p></article>
+        <article class="cartao"><h3>Parentes no país</h3><p>Parentes ou amigos que morem no país anfitrião não têm autoridade sobre o estudante: durante o intercâmbio, ele fica sob a tutela do programa.</p><p class="legenda">Regulamento, item 12.2.</p></article>
+        <article class="cartao"><h3>Visitas</h3><p>Combine qualquer visita antes com a comissão, porque ela depende das regras do distrito anfitrião. <span class="pendente">confirmar a orientação oficial sobre visitas</span></p></article>
+      </div>
+    </div>
+  </div>
+
+  <!-- PAIS · CUSTOS -->
+  <div class="secao secao-alt" id="pais-custos">
+    <div class="container">
+      <div class="grade grade-2" style="align-items:start">
+        <div>
+          <h2 class="titulo-condensado">Quanto custa</h2>
+          <p class="lead">No ciclo 2025/26: taxa de inscrição de R$ 1.000 e custos fixos de R$ 16.500, em até 6 vezes no cartão. A família também paga passagem, seguro (de US$ 800 a US$ 1.600), fundo de emergência (no mínimo US$ 400), passaporte, visto e blazer.</p>
+          <p style="margin-top:var(--esp-4)"><a class="link-seta" href="#quero-ir-custos" data-rota-link>Ver a tabela completa de custos</a></p>
+        </div>
+        <article class="cartao">
+          <h3>O que o Rotary pede em troca</h3>
+          <p>A família recebe em casa um jovem estrangeiro e indica outras famílias anfitriãs. Enquanto ele estiver com vocês, a escola, o transporte escolar, o material, a alimentação, a moradia e o lazer dele ficam por conta da família; a mesada dele já está nos R$ 16.500.</p>
+          <p class="legenda" style="margin-top:var(--esp-3)">Edital 007, itens D.2 e E.2; Regulamento, itens 2.2.6 e 4.9.</p>
+        </article>
+      </div>
+    </div>
+  </div>
+
+  <!-- PAIS · ESCOLA -->
+  <div class="secao" id="pais-escola">
+    <div class="container">
+      <div class="h-cabecalho">
+        <h2 class="titulo-condensado">Escola e<br>ano letivo</h2>
+        <p>O intercâmbio é um programa de ensino médio: lá fora, a escola é obrigatória. Aqui, a validação dos estudos é com a família.</p>
+      </div>
+      <ul class="pais-lista">
+        <li>O Rotary não valida os estudos feitos no exterior. A equivalência e a transferência de créditos ficam com o estudante e a família, junto à escola e à Secretaria de Educação.</li>
+        <li>Converse com a escola antes de embarcar e guarde os documentos escolares do ano fora.</li>
+        <li>Alguns distritos não aceitam quem já terminou o ensino médio, e Estados Unidos, Canadá e Austrália exigem certificado de proficiência em inglês.</li>
+      </ul>
+      <p class="legenda" style="margin-top:var(--esp-4)">Edital 007, itens B.6 e F.2; Regulamento, item 4.4.</p>
+    </div>
+  </div>
+
+  <!-- PAIS · SE ALGO DER ERRADO -->
+  <div class="secao secao-alt" id="pais-problemas">
+    <div class="container">
+      <div class="h-cabecalho">
+        <h2 class="titulo-condensado">Se algo<br>der errado</h2>
+        <p>Cada situação tem um caminho definido. Ninguém fica sem saber a quem recorrer.</p>
+      </div>
+      <div class="grade grade-3">
+        <article class="cartao"><h3>Uma dificuldade do dia a dia</h3><p>O jovem procura primeiro o conselheiro ou o oficial de intercâmbio do clube anfitrião. Se for preciso, recorre ao coordenador ou ao chair do distrito.</p><p class="legenda">Regulamento, item 3.5.</p></article>
+        <article class="cartao"><h3>Suspeita de abuso ou assédio</h3><p>A segurança do jovem vem primeiro. A alegação é comunicada às autoridades e ao Rotary International em até 72 horas, e a investigação cabe à polícia.</p><p><a href="#protecao-canal" data-rota-link>Canal de proteção</a></p></article>
+        <article class="cartao"><h3>Retorno antecipado</h3><p>Se uma regra for quebrada, a decisão cabe ao Rotary Club anfitrião. As despesas da volta ficam com a família, e os valores pagos não são devolvidos.</p><p class="legenda">Edital 007, item B.4; Regulamento, item 8.6.7.</p></article>
+      </div>
+    </div>
+  </div>
+
+  <!-- PAIS · PERGUNTAS -->
+  <div class="secao" id="pais-perguntas">
+    <div class="container">
+      <div class="h-cabecalho">
+        <h2 class="titulo-condensado">Perguntas<br>de pais</h2>
+        <p>As dúvidas que mais aparecem nas conversas com as famílias.</p>
+      </div>
+      <div class="acordeao" id="faq-pais" data-acordeao></div>
+      <div class="cta-final" style="margin-top:var(--esp-7)">
+        <h2 class="titulo-condensado">Querem conversar?</h2>
+        <p>Fale com a comissão ou deixe o interesse registrado para receber o aviso quando as inscrições abrirem.</p>
+        <div class="hero-ctas">
+          <a class="botao botao-dourado botao-grande" href="#interesse" data-rota-link>Receber o aviso do próximo ciclo</a>
+          <a class="botao botao-secundario botao-grande" href="https://wa.me/5512981552955" target="_blank" rel="noopener">Falar no WhatsApp</a>
+        </div>
+      </div>
+    </div>
+  </div>
 </section>
 
 <!-- ══════════════════════════════════════════════════════════════════════════
@@ -3638,6 +3877,7 @@ h2.titulo-longo{font-size:clamp(1.9rem,1.2rem + 2.4vw,3rem);line-height:1.05}
           <li><a href="#inbounds" data-rota-link>Inbounds (EN/ES)</a></li>
           <li><a href="#quero-ir" data-rota-link>Outbounds: quero ir</a></li>
           <li><a href="#quero-hospedar" data-rota-link>Famílias anfitriãs</a></li>
+          <li><a href="#pais" data-rota-link>Pais e responsáveis</a></li>
           <li><a href="#sobre-rotex" data-rota-link>ROTEX: ex-intercambistas</a></li>
         </ul>
       </nav>
@@ -3911,6 +4151,160 @@ DADOS.faqHospedar = [
   { p:"Posso escolher o estudante que vou receber?",
     r:"A coordenação faz o pareamento pensando em compatibilidade (idade, interesses, rotina da casa) e apresenta o perfil do estudante à família antes da confirmação." }
 ];
+
+/* Rede de cuidado da página para pais (regulamento e edital 2025/26) */
+DADOS.rede = [
+ {
+  "id": "jovem",
+  "num": "",
+  "lado": "anfitriao",
+  "nome": "Seu filho",
+  "titulo": "Seu filho, o intercambista",
+  "resumo": "No centro de tudo está um estudante de ensino médio, com escola, casa e uma rede de adultos em volta. Ele também tem deveres.",
+  "itens": [
+   "Frequenta a escola durante todo o ano.",
+   "Segue as regras do programa: nada de álcool, drogas, direção, namoro, dívidas, tatuagens ou piercings.",
+   "Manda relatórios a cada dois meses para a coordenação de outbounds do Distrito 4571.",
+   "Procura o conselheiro ou o oficial de intercâmbio sempre que tiver uma dificuldade."
+  ],
+  "fonte": "Regulamento do D4571, itens 3.3, 3.5, 4.4 e 4.8."
+ },
+ {
+  "id": "familia",
+  "num": "1",
+  "lado": "anfitriao",
+  "nome": "Família anfitriã",
+  "titulo": "1. Família anfitriã",
+  "resumo": "Casa, comida, rotina e o cuidado do dia a dia. Ao longo do ano, seu filho costuma passar por mais de uma família.",
+  "itens": [
+   "Cuida da moradia, da alimentação em casa, da escola e do transporte escolar, sem custo para vocês.",
+   "É triada antes de receber: entrevista, visita à casa e antecedentes criminais de todos os adultos.",
+   "Recebe visitas da coordenação, anunciadas antes da hospedagem e também sem aviso durante.",
+   "Faz o treinamento de prevenção a abuso e assédio."
+  ],
+  "fonte": "Regulamento do D4571, item 10.6; política de proteção à juventude do Rotary International."
+ },
+ {
+  "id": "conselheiro",
+  "num": "2",
+  "lado": "anfitriao",
+  "nome": "Conselheiro",
+  "titulo": "2. Conselheiro",
+  "resumo": "Um rotariano designado para acompanhar seu filho de perto, de fora da família anfitriã.",
+  "itens": [
+   "Não pode ser da família anfitriã nem ter parentesco com ela: é um adulto neutro a quem o jovem pode recorrer.",
+   "É o primeiro a quem o jovem leva dúvidas e dificuldades.",
+   "Acompanha a adaptação com conversas regulares."
+  ],
+  "fonte": "Regulamento do D4571, itens 2.2.3 e 3.5; política de proteção à juventude do Rotary International."
+ },
+ {
+  "id": "anfitrioes",
+  "num": "3",
+  "lado": "anfitriao",
+  "nome": "Clube e distrito anfitriões",
+  "titulo": "3. Clube e distrito anfitriões",
+  "resumo": "O Rotary Club da cidade onde seu filho mora e o distrito daquela região.",
+  "itens": [
+   "O clube garante a vaga na escola, paga a mesada mensal e tem um oficial de intercâmbio.",
+   "O distrito tem um chair do programa e aprova por escrito qualquer viagem.",
+   "Se uma regra for quebrada, a decisão sobre o retorno antecipado cabe ao Rotary Club anfitrião.",
+   "Só distritos certificados pelo Rotary International recebem intercambistas."
+  ],
+  "fonte": "Edital 007, item B.4; Regulamento do D4571, itens 9.3 e 12.5."
+ },
+ {
+  "id": "contatos",
+  "num": "4",
+  "lado": "anfitriao",
+  "nome": "Contatos de fora do Rotary",
+  "titulo": "4. Contatos de fora do Rotary, 24 horas",
+  "resumo": "Pessoas de fora do Rotary para o jovem procurar quando não quiser falar com a família ou com o clube.",
+  "itens": [
+   "Seu filho recebe o contato de duas pessoas não rotarianas, um homem e uma mulher, disponíveis 24 horas.",
+   "Também recebe os contatos de emergência do país anfitrião."
+  ],
+  "fonte": "Política de proteção à juventude do Rotary International."
+ },
+ {
+  "id": "ri",
+  "num": "5",
+  "lado": "anfitriao",
+  "nome": "Rotary International",
+  "titulo": "5. Rotary International",
+  "resumo": "A organização que certifica os distritos e define as regras de proteção que valem no mundo todo.",
+  "itens": [
+   "Certifica os distritos que podem enviar e receber intercambistas.",
+   "Define a política de proteção à juventude: triagem, treinamento e conduta de todos os adultos.",
+   "Toda alegação de abuso ou assédio é comunicada às autoridades e ao Rotary International em até 72 horas."
+  ],
+  "fonte": "Regulamento do D4571, item 9.3; política de proteção à juventude do Rotary International."
+ },
+ {
+  "id": "patrocinador",
+  "num": "6",
+  "lado": "brasil",
+  "nome": "Clube patrocinador",
+  "titulo": "6. Clube patrocinador",
+  "resumo": "O Rotary Club que apresentou seu filho continua responsável por ele durante todo o ano.",
+  "itens": [
+   "O oficial de intercâmbio do clube é o canal oficial para as dúvidas da família sobre o programa.",
+   "O clube acompanha o intercambista durante o ano e apoia a família aqui.",
+   "O clube também recebe o jovem estrangeiro que vem para a sua cidade em contrapartida."
+  ],
+  "fonte": "Regulamento do D4571, itens 2.2.4 e 11.1."
+ },
+ {
+  "id": "comissao",
+  "num": "7",
+  "lado": "brasil",
+  "nome": "Comissão Distrital",
+  "titulo": "7. Comissão Distrital de Intercâmbio",
+  "resumo": "A equipe de voluntários do Distrito 4571 que coordena o programa.",
+  "itens": [
+   "Seleciona os candidatos e faz os treinamentos obrigatórios dos jovens e das famílias.",
+   "Recebe os relatórios do intercambista a cada dois meses, pela coordenação de outbounds.",
+   "Negocia as vagas com os distritos parceiros e é o elo com o distrito anfitrião."
+  ],
+  "fonte": "Regulamento do D4571, itens 2.1, 4.8 e 9.3."
+ },
+ {
+  "id": "familia-brasil",
+  "num": "8",
+  "lado": "brasil",
+  "nome": "Vocês, a família",
+  "titulo": "8. Vocês, a família",
+  "resumo": "Do Brasil, a família também faz parte da rede.",
+  "itens": [
+   "Participa das orientações obrigatórias para pais e responsáveis.",
+   "Autoriza por escrito as viagens do filho e qualquer mudança no voo de volta.",
+   "Mantém o fundo de emergência com o saldo mínimo: o que for usado é reposto em até 5 dias.",
+   "Recebe em casa o jovem estrangeiro da contrapartida e cuida dele como gostaria que cuidassem do seu filho."
+  ],
+  "fonte": "Regulamento do D4571, itens 5.1, 8.6.6, 8.7 e 12.5."
+ }
+];
+
+/* FAQ — pais e responsáveis */
+DADOS.faqPais = [
+  { p:"Quem decide se meu filho volta antes do tempo?",
+    r:"Se uma regra for quebrada, a decisão sobre o retorno antecipado cabe ao Rotary Club anfitrião, sem interferência da comissão do D4571. As despesas da volta ficam com a família, e nenhum valor pago é devolvido." },
+  { p:"Podemos escolher o país ou a família anfitriã?",
+    r:"Não. Vocês podem indicar países de interesse, mas as vagas são oferecidas na ordem da classificação, conforme os distritos parceiros confirmam. As famílias anfitriãs são definidas pelo clube e pelo distrito anfitriões, e a cidade só é conhecida quando chega o Guarantee Form." },
+  { p:"Temos parentes no país de destino. Ele pode ficar com eles?",
+    r:"Não. Parentes ou amigos no país anfitrião não têm autoridade sobre o estudante: durante o intercâmbio, ele fica sob a tutela do programa e mora com as famílias anfitriãs aprovadas." },
+  { p:"Quem paga se meu filho ficar doente?",
+    r:"O seguro obrigatório, com cobertura de saúde, vida e responsabilidade civil. Se for preciso pagar na hora, o fundo de emergência cobre a despesa, com nota fiscal ou recibo no nome do estudante para o reembolso pelo seguro, e a família repõe o valor usado em até 5 dias." },
+  { p:"Precisamos mesmo receber um estudante estrangeiro?",
+    r:"Sim. O intercâmbio do Rotary é uma troca: a família do candidato recebe em casa o jovem estrangeiro que vem em contrapartida e indica outras famílias anfitriãs. Sem isso, o candidato não participa do programa." },
+  { p:"E se a gente desistir depois da seleção?",
+    r:"Os valores pagos não são devolvidos. Quem desiste depois de ser aceito pelo distrito anfitrião paga o programa inteiro, e a família continua responsável por receber o jovem estrangeiro da contrapartida." },
+  { p:"Os pais podem acompanhar a prova e a entrevista?",
+    r:"Não. Os pais fazem a própria entrevista, mas não entram nas salas de prova nem na entrevista do filho." },
+  { p:"Com quem tiramos dúvidas durante o processo?",
+    r:"Com o oficial de intercâmbio do seu Rotary Club patrocinador, o canal oficial de dúvidas sobre o programa. A comissão fala com as famílias por e-mail, telefone, WhatsApp ou videochamada, de preferência em horário comercial." }
+];
+
 </script>
 
 <style>
@@ -3964,7 +4358,8 @@ const TITULOS = {
   'depoimentos':'Depoimentos e galeria | Intercâmbio de Jovens D4571',
   'noticias':'Notícias | Intercâmbio de Jovens D4571',
   'contato':'Contato | Intercâmbio de Jovens D4571',
-  'privacidade':'Política de Privacidade | Intercâmbio de Jovens D4571'
+  'privacidade':'Política de Privacidade | Intercâmbio de Jovens D4571',
+  'pais':'Para pais e responsáveis | Intercâmbio de Jovens D4571'
 };
 let rotaAtual = { rota:'home', sub:null };
 let primeiraNavegacao = true; /* na abertura da página o foco fica onde o navegador puser */
@@ -4351,6 +4746,28 @@ function renderPaises(){
     <li class="pais-item"><span class="pais-nome">${esc(p.nome)}</span><span class="pais-idioma">${esc(p.idioma)}</span></li>`).join('');
 }
 
+function initRede(){
+  const lista = $('#rede-lista'), det = $('#rede-detalhe');
+  if (!lista || !det) return;
+  const botao = c => `<li><button type="button" class="rede-item" data-camada="${c.id}" aria-pressed="false" aria-controls="rede-detalhe"><span class="rede-badge" aria-hidden="true">${c.num || '★'}</span>${esc(c.nome)}</button></li>`;
+  lista.innerHTML =
+    `<p class="rede-grupo">No país anfitrião</p><ul class="rede-botoes">${DADOS.rede.filter(c=>c.lado==='anfitriao').map(botao).join('')}</ul>` +
+    `<p class="rede-grupo">No Brasil</p><ul class="rede-botoes">${DADOS.rede.filter(c=>c.lado==='brasil').map(botao).join('')}</ul>`;
+  function seleciona(id, rolar){
+    const c = DADOS.rede.find(x=> x.id===id);
+    if (!c) return;
+    $$('.rede-item', lista).forEach(b=> b.setAttribute('aria-pressed', String(b.dataset.camada===id)));
+    $$('.rede-anel').forEach(g=> g.classList.toggle('sel', g.dataset.camada===id));
+    det.innerHTML = `<h3>${esc(c.titulo)}</h3><p>${esc(c.resumo)}</p><ul>${c.itens.map(i=>`<li>${esc(i)}</li>`).join('')}</ul><p class="rede-fonte">Base: ${esc(c.fonte)}</p>`;
+    if (rolar){
+      const r = det.getBoundingClientRect();
+      if (r.top < 80 || r.bottom > window.innerHeight) det.scrollIntoView({block:'nearest'});
+    }
+  }
+  lista.addEventListener('click', e=>{ const b = e.target.closest('.rede-item'); if (b) seleciona(b.dataset.camada, true); });
+  $$('.rede-anel').forEach(g=> g.addEventListener('click', ()=> seleciona(g.dataset.camada, true)));
+  seleciona('familia', false);
+}
 function renderCertificados(){
   const ul = $('#lista-certificados');
   if (!ul) return;
@@ -5106,8 +5523,10 @@ document.addEventListener('DOMContentLoaded', ()=>{
   renderDepoimentosPagina();
   renderDepoimentosHome();
   renderCertificados();
+  initRede();
   montarAcordeao('faq-outbound', DADOS.faqOutbound, 'faqo');
   montarAcordeao('faq-hospedar', DADOS.faqHospedar, 'faqh');
+  montarAcordeao('faq-pais', DADOS.faqPais, 'faqp');
   initBuscaClube();
   initSimulador();
   initFormInteresse();

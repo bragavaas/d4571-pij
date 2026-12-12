@@ -108,6 +108,12 @@ A avaliação do estudo de UX e a lista do que já foi aplicado estão em
 - Agenda de treinamentos de oficiais e conselheiros.
 - Kit de materiais de divulgação.
 
+## Para pais e responsáveis
+
+- Orientação oficial sobre visitas dos pais durante o intercâmbio (o site pede
+  para combinar antes com a comissão).
+- Gravação da sessão para famílias, quando houver.
+
 ## Proteção à Juventude
 
 - Nome e contato direto do Representante Distrital de Proteção aos Jovens (o

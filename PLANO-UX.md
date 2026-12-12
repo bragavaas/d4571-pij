@@ -112,9 +112,12 @@ foram conferidos nos documentos oficiais em `docs/` antes de entrar no site.
 
 ## 5. Próximos passos sugeridos, em ordem
 
-1. Página "Para pais e responsáveis" com o diagrama "quem cuida do seu filho"
-   (família anfitriã, conselheiro, clube e distrito anfitriões, contatos não
-   rotarianos, clube patrocinador, comissão e Rotary International).
+1. Feito: página "Para pais e responsáveis" (`#pais`) com resumo, diagrama
+   interativo "quem cuida do seu filho" (cinco anéis no país anfitrião e três
+   camadas no Brasil, cada uma com a regra que a sustenta), regras, antes do
+   embarque, durante o ano, custos, escola, se algo der errado e perguntas de
+   pais. Atalhos no topo da Home, na barra superior, no menu do celular e no
+   rodapé.
 2. Trocar o assistente de inscrição por uma pré-inscrição de três etapas
    ("Sobre você", "Seus responsáveis", "Seu clube"), com a primeira pergunta
    "Quem está preenchendo?".
