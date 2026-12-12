@@ -1128,6 +1128,41 @@ h2.titulo-condensado{margin-bottom:var(--esp-4)}
 .h-cta .botao-secundario:hover{background:var(--preto);color:#fff}
 .rodape-legal>span{align-self:flex-start}
 @media(min-width:900px){.h-regiao .foto,.h-regiao figure:first-child .foto{aspect-ratio:auto;height:26rem}}
+/* ── Elevação: contraste, celular, pendências, títulos longos ───────────── */
+:root{--cor-fundo-alt:#F8F7F5}
+::selection{background:var(--rotary-gold);color:var(--preto)}
+.h-hero :focus-visible,.faixa-noite :focus-visible,.h-hospedar :focus-visible,.rodape :focus-visible,.pagina-hero :focus-visible{outline-color:var(--rotary-gold)}
+h2.titulo-longo{text-transform:none;font-stretch:74%;font-weight:820;letter-spacing:-.012em;line-height:1;font-size:clamp(2rem,1.3rem + 2.6vw,3.25rem)}
+.pagina-hero.compacta{padding-block:clamp(2rem,1.5rem + 2vw,3.25rem)}
+.pagina-hero.compacta h1{font-size:clamp(2.25rem,1.4rem + 3vw,3.75rem)}
+.pagina-hero.compacta .lead{margin-top:var(--esp-2)}
+/* pendências: discretas por padrão, destacadas no modo revisão */
+body:not(.revisao) .pendente{background:none;color:inherit;font-weight:inherit;padding:0;border-radius:0;border-bottom:1px dashed currentColor}
+body:not(.revisao) .pendente::before,body:not(.revisao) .pendente::after{content:none}
+body:not(.revisao) .so-revisao{display:none}
+/* países: lista tipográfica */
+.grade-paises{grid-template-columns:repeat(auto-fill,minmax(15rem,1fr));gap:0 var(--esp-6)}
+.pais-item{display:flex;justify-content:space-between;align-items:baseline;gap:var(--esp-4);padding:var(--esp-4) 0;border-top:1px solid var(--cor-borda)}
+.pais-item .pais-nome{font-family:var(--fonte-display);font-stretch:70%;font-weight:840;text-transform:uppercase;font-size:1.6rem;line-height:1;color:var(--rotary-royal-blue)}
+.pais-idioma{font-size:.875rem;color:var(--cor-texto-suave);text-align:right}
+/* depoimentos da Home */
+.h-depo{list-style:none;padding:0;display:grid;gap:var(--esp-6);grid-template-columns:repeat(auto-fit,minmax(16rem,1fr))}
+.h-depo li{border-top:3px solid var(--rotary-gold);padding-top:var(--esp-5)}
+.h-depo blockquote p{font-size:1.15rem;line-height:1.55;font-style:italic;color:var(--rotary-royal-blue);max-width:none}
+.h-depo-autor{margin-top:var(--esp-4);display:flex;flex-direction:column;gap:.15rem;font-size:.9rem}
+.h-depo-autor span{color:var(--cor-texto-suave)}
+.h-numeros strong{font-variant-numeric:lining-nums tabular-nums}
+/* celular: primeira tela com conteúdo */
+@media(max-width:1023px){.barra-utilitaria{display:none}}
+@media(max-width:959px){.h-hero-fotos{order:-1}.h-hero-mini{display:none}}
+@media(max-width:600px){
+  .faixa-prazo{font-size:.85rem}
+  .faixa-prazo .container{gap:.25rem .75rem;padding-block:.55rem;min-height:0}
+  .faixa-prazo .container>svg,.faixa-prazo .legenda{display:none}
+  .h-hero{padding-top:var(--esp-5)}
+  .h-hero .hero-ctas .botao{flex:1 1 100%}
+}
+
 @media(prefers-reduced-motion:reduce){.foto-card img{transition:none}.foto-card:hover img{transform:none}}
 </style>
 
@@ -1294,7 +1329,6 @@ h2.titulo-condensado{margin-bottom:var(--esp-4)}
             <li><a href="#clubes-oficiais" data-rota-link>Oficial de Intercâmbio e Conselheiro</a></li>
             <li><a href="#clubes-acordo" data-rota-link>Acordo do clube do ciclo</a></li>
             <li><a href="#clubes-materiais" data-rota-link>Materiais de divulgação</a></li>
-            <li><a href="#protecao" data-rota-link>Proteção à Juventude</a></li>
           </ul>
         </li>
         <li class="nav-item"><a href="#protecao" data-rota-link>Proteção à Juventude</a></li>
@@ -1420,7 +1454,7 @@ h2.titulo-condensado{margin-bottom:var(--esp-4)}
             <a class="botao botao-secundario botao-grande" href="#quero-hospedar" data-rota-link>Quero hospedar</a>
           </div>
           <ul class="h-fatos" aria-label="Respostas rápidas">
-            <li><a href="#quero-ir-quem-pode" data-rota-link><span>15 a 17 anos na Longa Duração; de 13 a 30 nas outras modalidades</span><strong>Idade</strong></a></li>
+            <li><a href="#quero-ir-quem-pode" data-rota-link><span>15 a 17 anos e meio no embarque, na Longa Duração. Outras modalidades a partir de 13</span><strong>Idade</strong></a></li>
             <li><a href="#quero-ir-custos" data-rota-link><span>Moradia e escola incluídas, sem mensalidade de agência</span><strong>Custos</strong></a></li>
             <li><a href="#quero-ir-paises" data-rota-link><span>Dezenas de destinos por ciclo, na Europa, nas Américas e na Ásia</span><strong>Países</strong></a></li>
           </ul>
@@ -1492,10 +1526,10 @@ h2.titulo-condensado{margin-bottom:var(--esp-4)}
         <p>Um ano letivo inteiro, umas férias inesquecíveis, um acampamento internacional ou um estágio de serviço. Todas as modalidades têm acompanhamento de voluntários no Brasil e no exterior.</p>
       </div>
       <ul class="h-modalidades">
-        <li><a class="foto-card" href="#programas-ltep" data-rota-link><figure class="foto"><img src="assets/fotos/campus.webp" alt="Estudantes caminhando sob um arco de pedra num campus" width="1200" height="801" loading="lazy"></figure><div class="fc-linha"><span class="fc-nome">Longa Duração</span></div><p class="fc-meta">1 ano letivo · 15 a 18 anos</p><p class="fc-desc">Escola local e famílias anfitriãs durante um ano inteiro.</p></a></li>
+        <li><a class="foto-card" href="#programas-ltep" data-rota-link><figure class="foto"><img src="assets/fotos/campus.webp" alt="Estudantes caminhando sob um arco de pedra num campus" width="1200" height="801" loading="lazy"></figure><div class="fc-linha"><span class="fc-nome">Longa Duração</span></div><p class="fc-meta">1 ano letivo · 15 a 17 anos e meio</p><p class="fc-desc">Escola local e famílias anfitriãs durante um ano inteiro.</p></a></li>
         <li><a class="foto-card" href="#programas-step" data-rota-link><figure class="foto"><img src="assets/fotos/mesa-partilha.webp" alt="Mesa farta com várias mãos se servindo" width="1200" height="800" loading="lazy"></figure><div class="fc-linha"><span class="fc-nome">Curta Duração</span></div><p class="fc-meta">4 a 8 semanas · 15 a 18 anos</p><p class="fc-desc">Nas férias, família a família. Depois, é a sua casa que recebe.</p></a></li>
         <li><a class="foto-card" href="#programas-camps" data-rota-link><figure class="foto"><img src="assets/fotos/trilha-grupo.webp" alt="Grupo de jovens de mochila caminhando numa estrada de terra" width="1200" height="800" loading="lazy"></figure><div class="fc-linha"><span class="fc-nome">Camps</span></div><p class="fc-meta">1 a 3 semanas · 13 a 25 anos</p><p class="fc-desc">Acampamentos com jovens de vários países, em torno de um tema.</p></a></li>
-        <li><a class="foto-card" href="#programas-ngse" data-rota-link><figure class="foto"><img src="assets/fotos/voluntarios.webp" alt="Voluntários trabalhando na margem de um rio" width="1200" height="840" loading="lazy"></figure><div class="fc-linha"><span class="fc-nome">Novas Gerações</span></div><p class="fc-meta">Até 3 meses · 18 a 30 anos <span class="pendente">confirmar idade</span></p><p class="fc-desc">Estágio de serviço para universitários e recém-formados.</p></a></li>
+        <li><a class="foto-card" href="#programas-ngse" data-rota-link><figure class="foto"><img src="assets/fotos/voluntarios.webp" alt="Voluntários trabalhando na margem de um rio" width="1200" height="840" loading="lazy"></figure><div class="fc-linha"><span class="fc-nome">Novas Gerações</span></div><p class="fc-meta">Até 3 meses · a partir de 18 anos</p><p class="fc-desc">Estágio de serviço para universitários e recém-formados.</p></a></li>
       </ul>
     </div>
   </div>
@@ -1564,18 +1598,8 @@ h2.titulo-condensado{margin-bottom:var(--esp-4)}
         <h2 class="titulo-condensado">Quem foi,<br>conta</h2>
         <p>Depoimentos com nome, cidade, destino e ano. <span class="rotulo-ilustrativo">Exemplos ilustrativos, a substituir por depoimentos reais autorizados</span></p>
       </div>
-      <div class="carrossel" id="carrossel-depoimentos">
-        <div class="carrossel-janela">
-          <div class="carrossel-trilho" id="carrossel-trilho"></div>
-        </div>
-        <div class="carrossel-controles">
-          <button type="button" class="carrossel-seta" data-carrossel-prev aria-label="Depoimento anterior">←</button>
-          <ul class="carrossel-pontos" id="carrossel-pontos" aria-label="Escolher depoimento"></ul>
-          <button type="button" class="carrossel-seta" data-carrossel-next aria-label="Próximo depoimento">→</button>
-          <button type="button" class="carrossel-seta" data-carrossel-pausa aria-pressed="false" aria-label="Pausar avanço automático">❚❚</button>
-        </div>
-      </div>
-      <p style="text-align:center;margin-top:var(--esp-5)"><a class="link-seta" href="#depoimentos" data-rota-link>Ver todos os depoimentos</a></p>
+      <ul class="h-depo" id="home-depo-grade"></ul>
+      <p style="margin-top:var(--esp-6)"><a class="link-seta" href="#depoimentos" data-rota-link>Ver todos os depoimentos</a></p>
     </div>
   </div>
 
@@ -1670,7 +1694,7 @@ h2.titulo-condensado{margin-bottom:var(--esp-4)}
   <div class="secao" id="sobre-comissao">
     <div class="container">
       <div class="cabecalho-secao">
-        <h2 class="titulo-condensado">A Comissão Distrital de Intercâmbio de Jovens</h2>
+        <h2 class="titulo-condensado titulo-longo">A Comissão Distrital de Intercâmbio de Jovens</h2>
       </div>
 
       <!-- Destaque editorial: a presidente da comissão foi intercambista -->
@@ -1852,7 +1876,7 @@ h2.titulo-condensado{margin-bottom:var(--esp-4)}
       <div class="grade grade-2" style="align-items:start">
         <figure class="foto" style="min-height:24rem"><img src="assets/fotos/voluntarios.webp" alt="Voluntários trabalhando na margem de um rio" width="1200" height="840" loading="lazy"></figure>
         <div>
-          <h2 class="titulo-condensado">Intercâmbio de Serviço das Novas Gerações</h2>
+          <h2 class="titulo-condensado titulo-longo">Intercâmbio de Serviço das Novas Gerações</h2>
           <p class="lead">Para universitários e recém-formados: até 3 meses de estágio vocacional não remunerado ou intercâmbio de grupo, combinando experiência profissional, serviço voluntário e vivência internacional.</p>
           <ul style="margin-top:var(--esp-4);display:flex;flex-direction:column;gap:var(--esp-3);list-style:none;padding:0">
             <li style="display:flex;gap:var(--esp-3)"><svg width="20" height="20" style="color:var(--rotary-azure);flex:none;margin-top:.2rem" aria-hidden="true"><use href="#i-check"/></svg><span><strong>Idade:</strong> 18 a 30 anos <span class="pendente">fontes divergem, 18 a 25 ou 18 a 30: confirmar</span>.</span></li>
@@ -1965,7 +1989,7 @@ h2.titulo-condensado{margin-bottom:var(--esp-4)}
   <div class="secao" id="quero-ir-custos">
     <div class="container">
       <div class="cabecalho-secao">
-        <h2 class="titulo-condensado">Custos: o que o Rotary cobre e o que a família paga</h2>
+        <h2 class="titulo-condensado titulo-longo">Custos: o que o Rotary cobre e o que a família paga</h2>
         <p class="lead">Este é o principal motivo para escolher o Rotary: os maiores custos de um ano fora, moradia e escola, não existem aqui, porque são cobertos por voluntariado e reciprocidade.</p>
       </div>
 
@@ -2053,7 +2077,7 @@ h2.titulo-condensado{margin-bottom:var(--esp-4)}
   <div class="secao secao-alt" id="quero-ir-passo-a-passo">
     <div class="container">
       <div class="cabecalho-secao">
-        <h2 class="titulo-condensado">Passo a passo do processo seletivo</h2>
+        <h2 class="titulo-condensado titulo-longo">Passo a passo do processo seletivo</h2>
         <p class="lead">As dez etapas da jornada. As datas exatas de cada etapa são publicadas no edital do ciclo. Aqui elas aparecem com status conforme o calendário vigente.</p>
       </div>
       <ol class="linha-tempo" id="linha-tempo-processo">
@@ -2243,7 +2267,7 @@ h2.titulo-condensado{margin-bottom:var(--esp-4)}
   <div class="secao" id="quero-hospedar-triagem">
     <div class="container">
       <div class="cabecalho-secao">
-        <h2 class="titulo-condensado">Triagem, antecedentes e treinamento</h2>
+        <h2 class="titulo-condensado titulo-longo">Triagem, antecedentes e treinamento</h2>
         <p class="lead">A seleção de famílias é criteriosa porque cuidamos de filhos dos outros. Estas etapas são obrigatórias e são um selo de seriedade, não uma burocracia.</p>
       </div>
       <ol class="linha-tempo">
@@ -2301,7 +2325,7 @@ h2.titulo-condensado{margin-bottom:var(--esp-4)}
      PÁGINA: FORMULÁRIO QUERO HOSPEDAR (Porta 3)
      ══════════════════════════════════════════════════════════════════════════ -->
 <section class="rota-view" data-rota="hospedar-formulario" aria-labelledby="hospedarform-titulo">
-  <div class="pagina-hero">
+  <div class="pagina-hero compacta">
     <div class="container">
       <nav class="trilha" aria-label="Você está em"><a href="#inicio" data-rota-link>Início</a> › <a href="#quero-hospedar" data-rota-link>Quero hospedar</a> › <span aria-current="page">Formulário</span></nav>
       <h1 id="hospedarform-titulo" class="titulo-condensado">Formulário: quero hospedar</h1>
@@ -2443,7 +2467,7 @@ h2.titulo-condensado{margin-bottom:var(--esp-4)}
      PÁGINA: FORMULÁRIO DE INTERESSE (Porta 1 — curto, sem fricção)
      ══════════════════════════════════════════════════════════════════════════ -->
 <section class="rota-view" data-rota="interesse" aria-labelledby="interesse-titulo">
-  <div class="pagina-hero">
+  <div class="pagina-hero compacta">
     <div class="container">
       <nav class="trilha" aria-label="Você está em"><a href="#inicio" data-rota-link>Início</a> › <a href="#quero-ir" data-rota-link>Quero ir</a> › <span aria-current="page">Formulário de interesse</span></nav>
       <h1 id="interesse-titulo" class="titulo-condensado">Formulário de interesse</h1>
@@ -2606,7 +2630,7 @@ h2.titulo-condensado{margin-bottom:var(--esp-4)}
      PÁGINA: INSCRIÇÃO FORMAL (Porta 2 — wizard de 5 etapas + revisão)
      ══════════════════════════════════════════════════════════════════════════ -->
 <section class="rota-view" data-rota="inscricao" aria-labelledby="inscricao-titulo">
-  <div class="pagina-hero">
+  <div class="pagina-hero compacta">
     <div class="container">
       <nav class="trilha" aria-label="Você está em"><a href="#inicio" data-rota-link>Início</a> › <a href="#quero-ir" data-rota-link>Quero ir</a> › <span aria-current="page">Inscrição formal</span></nav>
       <h1 id="inscricao-titulo" class="titulo-condensado">Inscrição no processo seletivo</h1>
@@ -2616,7 +2640,8 @@ h2.titulo-condensado{margin-bottom:var(--esp-4)}
   <div class="secao">
     <div class="container">
       <div class="aviso" id="inscricao-aviso-encerrado" hidden>
-        <p><strong>As inscrições deste ciclo estão encerradas.</strong> A inscrição formal reabre no próximo ciclo. Registre seu <a href="#interesse" data-rota-link>interesse</a> para ser avisado.</p>
+        <p><strong>As inscrições deste ciclo estão encerradas.</strong> A inscrição formal reabre no próximo ciclo. Deixe seu interesse registrado e avisamos quando abrir.</p>
+        <p style="margin-top:var(--esp-4)"><a class="botao botao-primario" href="#interesse" data-rota-link>Quero ser avisado</a></p>
       </div>
 
       <ol class="wizard-progresso" id="wizard-progresso" aria-label="Progresso da inscrição">
@@ -3126,7 +3151,7 @@ h2.titulo-condensado{margin-bottom:var(--esp-4)}
   <div class="secao secao-alt" id="clubes-oficiais">
     <div class="container">
       <div class="cabecalho-secao">
-        <h2 class="titulo-condensado">Oficial de Intercâmbio e Conselheiro</h2>
+        <h2 class="titulo-condensado titulo-longo">Oficial de Intercâmbio e Conselheiro</h2>
       </div>
       <div class="grade grade-2">
         <article class="cartao">
@@ -3219,7 +3244,7 @@ h2.titulo-condensado{margin-bottom:var(--esp-4)}
       </div>
 
       <div class="secao-alt" style="border-radius:var(--raio-lg);padding:var(--esp-6);margin-top:var(--esp-7)">
-        <h2 class="titulo-condensado" style="font-size:var(--fs-2xl);margin-bottom:var(--esp-3)">Regras de conduta do intercambista</h2>
+        <h2 class="titulo-condensado titulo-longo" style="font-size:var(--fs-2xl);margin-bottom:var(--esp-3)">Regras de conduta do intercambista</h2>
         <p style="margin-bottom:var(--esp-5)">Apresentamos aqui o espírito das regras: <strong>a formulação exata consta do regulamento do distrito</strong>, que prevalece sempre.</p>
         <div class="grade grade-3">
           <div class="cartao"><h3 style="font-size:var(--fs-base)">Dirigir: proibido</h3><p class="legenda">Proibição absoluta de dirigir qualquer veículo motorizado durante o intercâmbio.</p></div>
@@ -3460,7 +3485,7 @@ h2.titulo-condensado{margin-bottom:var(--esp-4)}
      PÁGINA: POLÍTICA DE PRIVACIDADE (LGPD)
      ══════════════════════════════════════════════════════════════════════════ -->
 <section class="rota-view" data-rota="privacidade" aria-labelledby="privacidade-titulo">
-  <div class="pagina-hero">
+  <div class="pagina-hero compacta">
     <div class="container">
       <nav class="trilha" aria-label="Você está em"><a href="#inicio" data-rota-link>Início</a> › <span aria-current="page">Política de Privacidade</span></nav>
       <h1 id="privacidade-titulo" class="titulo-condensado">Política de Privacidade e LGPD</h1>
@@ -3484,7 +3509,7 @@ h2.titulo-condensado{margin-bottom:var(--esp-4)}
       <h2 style="font-size:var(--fs-xl);margin:var(--esp-6) 0 var(--esp-3)">Seus direitos</h2>
       <p>Você (ou o responsável legal) pode solicitar acesso, correção, portabilidade e eliminação dos dados, além de revogar consentimentos, pelo canal: <span class="pendente">E-MAIL DO ENCARREGADO (DPO), a definir</span>.</p>
       <h2 style="font-size:var(--fs-xl);margin:var(--esp-6) 0 var(--esp-3)">Cookies</h2>
-      <p>Este protótipo não usa cookies nem qualquer armazenamento do navegador: as escolhas do banner de consentimento vivem apenas em memória e são descartadas ao fechar a página. Em produção, o banner refletirá os cookies efetivamente usados.</p>
+      <p>Este protótipo não usa cookies nem qualquer armazenamento do navegador: por isso não exibe banner de consentimento. Em produção, se houver cookies, o banner vai listar os que forem de fato usados.</p>
       <p class="legenda" style="margin-top:var(--esp-6)">Versão desta política: protótipo, <span class="pendente">revisão jurídica pendente antes da publicação</span>.</p>
     </div>
   </div>
@@ -3567,7 +3592,7 @@ h2.titulo-condensado{margin-bottom:var(--esp-4)}
         <img src="assets/logo-oficial.png" alt="Rotary Distrito 4571, Intercâmbio Rotário da Amizade" width="723" height="183" style="height:3.2rem;width:auto;display:block">
       </span>
       <p class="rodape-roda"><span><strong>Intercâmbio de Jovens do Distrito 4571</strong> · YEP D4571<br>Criando Impacto Duradouro. Rio de Janeiro e São Paulo.</span></p>
-      <p>Este site é mantido por voluntários do Distrito 4571 do Rotary International. · <a href="#privacidade" data-rota-link>Política de Privacidade e LGPD</a> · <button type="button" id="abrir-demo" style="color:var(--rotary-powder-blue);text-decoration:underline;font-size:inherit">Demonstração de estados do ciclo (protótipo)</button></p>
+      <p>Este site é mantido por voluntários do Distrito 4571 do Rotary International. · <a href="#privacidade" data-rota-link>Política de Privacidade e LGPD</a> · <button type="button" id="abrir-demo" style="color:var(--rotary-powder-blue);text-decoration:underline;font-size:inherit">Painel do protótipo: ciclo e pendências</button></p>
       <p>Contato: (12) 3621-9440 · WhatsApp (12) 98155-2955 · <span class="pendente">e-mail institucional a confirmar</span></p>
       <details class="creditos-fotos" style="font-size:var(--fs-xs)">
         <summary style="cursor:pointer">Créditos das fotos</summary>
@@ -3617,8 +3642,9 @@ h2.titulo-condensado{margin-bottom:var(--esp-4)}
      PAINEL DEMO (apenas protótipo): alterna estados do ciclo de inscrições
      ══════════════════════════════════════════════════════════════════════════ -->
 <div class="painel-demo" id="painel-demo" role="region" aria-label="Demonstração de estados do ciclo" hidden>
-  <h2>Demonstração: estados do ciclo <button type="button" class="modal-fechar" id="fechar-demo" aria-label="Fechar painel" style="float:right;width:1.8rem;height:1.8rem;font-size:1rem">×</button></h2>
-  <p class="legenda" style="margin-bottom:var(--esp-3)">Recurso do protótipo para a Comissão visualizar como o portal se comporta em cada fase.</p>
+  <h2>Painel do protótipo <button type="button" class="modal-fechar" id="fechar-demo" aria-label="Fechar painel" style="float:right;width:1.8rem;height:1.8rem;font-size:1rem">×</button></h2>
+  <p class="legenda" style="margin-bottom:var(--esp-3)">Recurso do protótipo para a Comissão ver o portal em cada fase do ciclo e conferir o que ainda falta.</p>
+  <div class="form-check" style="margin-bottom:var(--esp-3)"><input type="checkbox" id="demo-revisao"><label for="demo-revisao">Destacar conteúdo pendente</label></div>
   <div class="opcoes" role="group" aria-label="Escolher estado">
     <button type="button" class="opcao" data-demo-estado="nao-abertas">Inscrições ainda não abertas</button>
     <button type="button" class="opcao" data-demo-estado="abertas" aria-pressed="true">Inscrições abertas</button>
@@ -3727,12 +3753,12 @@ DADOS.noticias = [
 /* Grade de países — ILUSTRATIVA. A lista oficial de parceiros do D4571 é
    pendência de conteúdo (não publicar esta grade como fato). */
 DADOS.paisesExemplo = [
-  { nome:'Alemanha', bandeira:'🇩🇪' }, { nome:'França', bandeira:'🇫🇷' },
-  { nome:'Itália', bandeira:'🇮🇹' }, { nome:'Bélgica', bandeira:'🇧🇪' },
-  { nome:'Dinamarca', bandeira:'🇩🇰' }, { nome:'Finlândia', bandeira:'🇫🇮' },
-  { nome:'Estados Unidos', bandeira:'🇺🇸' }, { nome:'Canadá', bandeira:'🇨🇦' },
-  { nome:'México', bandeira:'🇲🇽' }, { nome:'Taiwan', bandeira:'🇹🇼' },
-  { nome:'Japão', bandeira:'🇯🇵' }, { nome:'Índia', bandeira:'🇮🇳' }
+  { nome:'Alemanha', idioma:'alemão' }, { nome:'França', idioma:'francês' },
+  { nome:'Itália', idioma:'italiano' }, { nome:'Bélgica', idioma:'francês, neerlandês ou alemão' },
+  { nome:'Dinamarca', idioma:'dinamarquês' }, { nome:'Finlândia', idioma:'finlandês e sueco' },
+  { nome:'Estados Unidos', idioma:'inglês' }, { nome:'Canadá', idioma:'inglês e francês' },
+  { nome:'México', idioma:'espanhol' }, { nome:'Taiwan', idioma:'mandarim' },
+  { nome:'Japão', idioma:'japonês' }, { nome:'Índia', idioma:'hindi, inglês e línguas locais' }
 ];
 
 /* Etapas do processo seletivo (ordem oficial de referência) */
@@ -4001,7 +4027,7 @@ function estadoCiclo(){
   return dias<=15 ? 'encerrando' : 'abertas';
 }
 const rotuloCicloHTML = ()=> CICLO.rotuloPendente
-  ? `<span class="pendente">${esc(CICLO.rotulo)}, confirmar ciclo</span>`
+  ? `<span class="pendente">${esc(CICLO.rotulo)}<span class="so-revisao">, confirmar ciclo</span></span>`
   : esc(CICLO.rotulo);
 
 function renderFaixa(){
@@ -4012,7 +4038,7 @@ function renderFaixa(){
   const contador = $('#faixa-contador');
   const link = $('#faixa-link');
   faixa.dataset.estado = estado;
-  const notaDemo = ' <span class="legenda" style="color:inherit">· datas demonstrativas, a confirmar no edital</span>';
+  const notaDemo = ' <span class="legenda" style="color:inherit">· datas de demonstração</span>';
   if (estado==='abertas' || estado==='encerrando'){
     const dias = Math.max(0, Math.round((fim-hojeZero())/DIA_MS));
     msg.innerHTML = `Inscrições para o intercâmbio ${rotuloCicloHTML()} <strong>abertas até ${fmtData(fim)}</strong>.`+notaDemo;
@@ -4113,6 +4139,8 @@ function aplicarEstadoCiclo(){
   renderCalendario();
   const encerradas = (estado==='encerradas');
   const naoAbertas = (estado==='nao-abertas');
+  const cta = $('.header-cta');
+  if (cta) cta.textContent = (encerradas||naoAbertas) ? 'Avise-me' : 'Inscreva-se';
   const avisoQueroIr = $('#aviso-ciclo-encerrado');
   if (avisoQueroIr) avisoQueroIr.hidden = !encerradas;
   const avisoInteresse = $('#interesse-aviso-encerrado');
@@ -4129,6 +4157,9 @@ function aplicarEstadoCiclo(){
     /* Estado bloqueado por troca de cor sólida (classe), nunca por opacity
        sobre cores de marca — regra de pureza do Brand Center */
     formInscricao.classList.toggle('form-bloqueada', bloqueada);
+    /* fora da janela, o formulário some e o aviso assume o lugar */
+    if (!$('#inscricao-sucesso') || $('#inscricao-sucesso').hidden) formInscricao.hidden = bloqueada;
+    const prog = $('#wizard-progresso'); if (prog) prog.hidden = bloqueada;
   }
   /* CTA "ir direto à inscrição" some fora da janela */
   $$('[data-cta-outbound]').forEach(a=>{
@@ -4143,6 +4174,7 @@ function aplicarEstadoCiclo(){
 /* Painel de demonstração de estados (recurso do protótipo) */
 $('#abrir-demo').addEventListener('click', ()=>{ $('#painel-demo').hidden=false; });
 $('#fechar-demo').addEventListener('click', ()=>{ $('#painel-demo').hidden=true; });
+$('#demo-revisao').addEventListener('change', e=>{ document.body.classList.toggle('revisao', e.target.checked); });
 $$('#painel-demo .opcao').forEach(b=>{
   b.addEventListener('click', ()=>{
     CICLO.estadoForcado = b.dataset.demoEstado;
@@ -4236,13 +4268,16 @@ function renderPaises(){
   const grade = $('#grade-paises');
   if (!grade) return;
   grade.innerHTML = DADOS.paisesExemplo.map(p=>`
-    <li class="pais-cartao">
-      <span class="pais-bandeira" aria-hidden="true">${p.bandeira}</span>
-      <span class="pais-nome">${esc(p.nome)}</span>
-      <span class="pais-status pais-status-consulta">vagas: <span class="pendente">confirmar</span></span>
-    </li>`).join('');
+    <li class="pais-item"><span class="pais-nome">${esc(p.nome)}</span><span class="pais-idioma">${esc(p.idioma)}</span></li>`).join('');
 }
 
+function renderDepoimentosHome(){
+  const g = $('#home-depo-grade');
+  if (!g) return;
+  g.innerHTML = DADOS.depoimentos.slice(0,3).map(d=>`
+    <li><blockquote><p>“${esc(d.texto)}”</p></blockquote>
+      <p class="h-depo-autor"><strong>${esc(d.nome)}</strong><span>${esc(d.origem)} → ${esc(d.destino)} · ${esc(d.ano)}</span></p></li>`).join('');
+}
 function renderDepoimentosPagina(){
   const grade = $('#depoimentos-grade');
   if (!grade) return;
@@ -4915,7 +4950,7 @@ function initFormHospedar(){
 function initCookies(){
   const banner = $('#banner-cookies');
   if (consentimentoCookies===null){
-    setTimeout(()=>{ banner.hidden = false; }, 700);
+    /* protótipo sem cookies: o banner não abre sozinho */
   }
   $('#cookies-aceitar').addEventListener('click', ()=>{ consentimentoCookies='todos'; banner.hidden = true; });
   $('#cookies-essenciais').addEventListener('click', ()=>{ consentimentoCookies='essenciais'; banner.hidden = true; });
@@ -4968,6 +5003,7 @@ document.addEventListener('DOMContentLoaded', ()=>{
   renderNoticias();
   renderPaises();
   renderDepoimentosPagina();
+  renderDepoimentosHome();
   montarAcordeao('faq-outbound', DADOS.faqOutbound, 'faqo');
   montarAcordeao('faq-hospedar', DADOS.faqHospedar, 'faqh');
   initBuscaClube();
