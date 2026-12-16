@@ -1087,6 +1087,27 @@ h2.titulo-condensado{font-size:clamp(2.5rem,1.4rem + 4vw,4.5rem)}
 .fc-bloco-texto{font-size:.95rem;line-height:1.4}
 .fc-bloco-link{font-weight:700;text-decoration:underline;text-underline-offset:3px}
 .fc-bloco-link::after{content:" →"}
+.h-docs{display:grid;gap:var(--esp-4);grid-template-columns:minmax(0,1fr);list-style:none;padding:0;margin-bottom:var(--esp-6)}
+@media(min-width:640px){.h-docs{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(min-width:1024px){.h-docs{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.h-docs a{display:flex;flex-direction:column;gap:var(--esp-2);height:100%;padding:var(--esp-5);border-top:6px solid var(--rotary-royal-blue);background:var(--cor-fundo-alt);color:var(--cor-texto);text-decoration:none;transition:border-color var(--transicao)}
+.h-docs a:hover{border-top-color:var(--rotary-azure)}
+.h-docs a::after{content:"→";margin-top:auto;padding-top:var(--esp-2);font-weight:700;color:var(--rotary-royal-blue)}
+.h-docs-titulo{font-family:var(--fonte-display);font-stretch:75%;font-weight:800;text-transform:uppercase;font-size:1.6rem;line-height:1;color:var(--rotary-royal-blue)}
+.h-docs-texto{font-size:.95rem}
+.equipe-grade{display:grid;gap:var(--esp-7) var(--esp-5);grid-template-columns:repeat(auto-fill,minmax(14rem,1fr));list-style:none;padding:0}
+.equipe-cartao{display:flex;flex-direction:column;gap:var(--esp-2)}
+.equipe-foto{aspect-ratio:4/5;background:var(--cor-fundo-alt);border:1px solid var(--cor-borda);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:var(--esp-2);color:var(--rotary-royal-blue);margin-bottom:var(--esp-2)}
+.secao-alt .equipe-foto{background:var(--branco)}
+.equipe-foto svg{width:2.75rem;height:2.75rem}
+.equipe-foto span{font-size:.85rem;color:var(--cor-texto-suave)}
+.equipe-funcao{font-family:var(--fonte-display);font-stretch:75%;font-weight:800;text-transform:uppercase;font-size:1.3rem;line-height:1.05;color:var(--rotary-royal-blue);margin:0}
+.equipe-nome{font-weight:var(--peso-semi);font-size:1.05rem;margin:0}
+.equipe-info{list-style:none;padding:0;margin:0;font-size:.9rem}
+.equipe-info li{padding:.1rem 0}
+/* Menu principal com Documentos: itens mais justos; abaixo de 1180px, "Proteção" sem "à Juventude" (o nome completo fica no aria-label) */
+@media (min-width:1024px){.nav-principal>ul{gap:0}.nav-item>a,.nav-item>button{padding:.55rem .5rem}.nav-principal .legenda{display:none}}
+@media (min-width:1024px) and (max-width:1179px){.nav-extra{display:none}}
 
 .h-passos-grade{display:grid;gap:var(--esp-7);align-items:center}
 @media(min-width:960px){.h-passos-grade{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
@@ -1362,6 +1383,7 @@ h2.titulo-longo{font-size:clamp(1.9rem,1.2rem + 2.4vw,3rem);line-height:1.05}
             <li><a href="#sobre-rotary" data-rota-link>O que é o Rotary</a></li>
             <li><a href="#sobre-pij" data-rota-link>O Intercâmbio de Jovens</a></li>
             <li><a href="#sobre-comissao" data-rota-link>A Comissão Distrital 4571</a></li>
+            <li><a href="#equipe" data-rota-link>Equipe</a></li>
             <li><a href="#sobre-cobertura" data-rota-link>Nossa área de cobertura</a></li>
             <li><a href="#sobre-rotex" data-rota-link>ROTEX: ex-intercambistas</a></li>
           </ul>
@@ -1409,7 +1431,8 @@ h2.titulo-longo{font-size:clamp(1.9rem,1.2rem + 2.4vw,3rem);line-height:1.05}
             <li><a href="#clubes-materiais" data-rota-link>Materiais de divulgação</a></li>
           </ul>
         </li>
-        <li class="nav-item"><a href="#protecao" data-rota-link>Proteção à Juventude</a></li>
+        <li class="nav-item"><a href="#documentos" data-rota-link>Documentos</a></li>
+        <li class="nav-item"><a href="#protecao" data-rota-link aria-label="Proteção à Juventude">Proteção<span class="nav-extra" aria-hidden="true"> à Juventude</span></a></li>
       </ul>
     </nav>
 
@@ -1439,6 +1462,7 @@ h2.titulo-longo{font-size:clamp(1.9rem,1.2rem + 2.4vw,3rem);line-height:1.05}
             <li><a href="#sobre-rotary" data-rota-link>O que é o Rotary</a></li>
             <li><a href="#sobre-pij" data-rota-link>O Intercâmbio de Jovens</a></li>
             <li><a href="#sobre-comissao" data-rota-link>A Comissão Distrital 4571</a></li>
+            <li><a href="#equipe" data-rota-link>Equipe</a></li>
             <li><a href="#sobre-cobertura" data-rota-link>Nossa área de cobertura</a></li>
             <li><a href="#sobre-rotex" data-rota-link>ROTEX: ex-intercambistas</a></li>
           </ul>
@@ -1614,6 +1638,23 @@ h2.titulo-longo{font-size:clamp(1.9rem,1.2rem + 2.4vw,3rem);line-height:1.05}
         <li><a class="foto-card" href="#programas-camps" data-rota-link><figure class="foto"><img src="assets/fotos/trilha-grupo.webp" alt="Grupo de jovens de mochila caminhando numa estrada de terra" width="1200" height="800" loading="lazy"></figure><div class="fc-linha"><span class="fc-nome">Camps</span></div><p class="fc-meta">1 a 3 semanas · 13 a 25 anos</p><p class="fc-desc">Acampamentos com jovens de vários países, em torno de um tema.</p></a></li>
       </ul>
       <p class="h-nota-18">Tem 18 anos ou mais? O NGSE, Intercâmbio de Serviço das Novas Gerações, deixou de ser programa oficial do Rotary International em julho de 2024 e pode continuar como iniciativa dos distritos. <a href="#programas-ngse" data-rota-link>Veja a situação no Distrito 4571</a>.</p>
+    </div>
+  </div>
+
+  <!-- HOME · DOCUMENTOS -->
+  <div class="secao" id="home-documentos">
+    <div class="container">
+      <div class="h-cabecalho">
+        <h2 class="titulo-condensado">Documentos<br>e formulários</h2>
+        <p>A application de cada modalidade, o edital, o regulamento e os manuais do Rotary em português, num só lugar.</p>
+      </div>
+      <ul class="h-docs">
+        <li><a href="#documentos-applications" data-rota-link><span class="h-docs-titulo">Applications</span><span class="h-docs-texto">Longa Duração, Curta Duração, Camps e NGSE, modelos 2026.</span></a></li>
+        <li><a href="#documentos-edital" data-rota-link><span class="h-docs-titulo">Edital e regulamento</span><span class="h-docs-texto">Regras, idades, custos e prazos do processo seletivo.</span></a></li>
+        <li><a href="#documentos-manuais" data-rota-link><span class="h-docs-titulo">Manuais do Rotary</span><span class="h-docs-texto">Guias para o estudante, as famílias anfitriãs e a proteção a jovens.</span></a></li>
+        <li><a href="#documentos-fichas" data-rota-link><span class="h-docs-titulo">Fichas do distrito</span><span class="h-docs-texto">Ficha de inscrição e termos de compromisso.</span></a></li>
+      </ul>
+      <p class="h-acoes"><a class="botao botao-primario" href="#documentos" data-rota-link>Ver todos os documentos</a></p>
     </div>
   </div>
 
@@ -1808,7 +1849,7 @@ h2.titulo-longo{font-size:clamp(1.9rem,1.2rem + 2.4vw,3rem);line-height:1.05}
       </div>
 
       <h3 style="margin-bottom:var(--esp-4)">Estrutura da comissão</h3>
-      <p style="margin-bottom:var(--esp-5)">O programa é conduzido por uma equipe de voluntários com papéis definidos. Os nomes dos titulares de cada função serão publicados aqui: <span class="pendente">NOMES DOS COORDENADORES ATUAIS: a confirmar com a Comissão Distrital</span></p>
+      <p style="margin-bottom:var(--esp-5)">O programa é conduzido por uma equipe de voluntários com papéis definidos. Nomes e fotos de quem ocupa cada função ficam na página <a href="#equipe" data-rota-link>Equipe</a>.</p>
       <ul class="grade grade-3" style="list-style:none;padding:0">
         <li class="cartao"><h4 style="font-size:var(--fs-base)">Presidência da Comissão</h4><p class="legenda">Coordena o programa no distrito e responde pela certificação junto ao Rotary International.</p></li>
         <li class="cartao"><h4 style="font-size:var(--fs-base)">Proteção aos Jovens</h4><p class="legenda">Representante distrital responsável pela política de prevenção a abuso e assédio.</p></li>
@@ -1865,6 +1906,133 @@ h2.titulo-longo{font-size:clamp(1.9rem,1.2rem + 2.4vw,3rem);line-height:1.05}
 </section>
 
 <!-- ══════════════════════════════════════════════════════════════════════════
+     PÁGINA: EQUIPE (modelo da página de equipe do D4760; nomes e fotos a confirmar)
+     ══════════════════════════════════════════════════════════════════════════ -->
+<section class="rota-view" data-rota="equipe" aria-labelledby="equipe-titulo">
+  <div class="pagina-hero">
+    <div class="container">
+      <nav class="trilha" aria-label="Você está em"><a href="#inicio" data-rota-link>Início</a> › <a href="#sobre" data-rota-link>Sobre</a> › <span aria-current="page">Equipe</span></nav>
+      <h1 id="equipe-titulo" class="titulo-condensado">Equipe</h1>
+      <p class="lead">Os voluntários do Rotary que conduzem o Intercâmbio de Jovens no Distrito 4571, por função e por modalidade. Nomes e fotos da gestão 2026-27: <span class="pendente">a confirmar com a Comissão Distrital</span>.</p>
+    </div>
+  </div>
+  <nav class="subnav" aria-label="Seções desta página">
+    <div class="container">
+      <ul>
+        <li><a href="#equipe-comissao">Comissão de Intercâmbio</a></li>
+        <li><a href="#equipe-modalidades">Outras modalidades</a></li>
+        <li><a href="#equipe-contato">Fale com a equipe</a></li>
+      </ul>
+    </div>
+  </nav>
+  <div class="secao" id="equipe-comissao">
+    <div class="container">
+      <div class="cabecalho-secao">
+        <h2 class="titulo-condensado titulo-longo">Comissão de Intercâmbio de Jovens</h2>
+        <p class="lead">Longa Duração e coordenação geral do programa no distrito.</p>
+      </div>
+      <ul class="equipe-grade">
+        <li class="equipe-cartao">
+          <div class="equipe-foto" role="img" aria-label="Foto a confirmar"><svg aria-hidden="true"><use href="#i-pessoas"/></svg><span>Foto a confirmar</span></div>
+          <h3 class="equipe-funcao">Presidência da Comissão</h3>
+          <p class="equipe-nome"><span class="pendente">Nome a confirmar</span></p>
+          <ul class="equipe-info"><li>Rotary Club <span class="pendente">a confirmar</span></li><li>Profissão e intercâmbio <span class="pendente">a confirmar</span></li></ul>
+          <p class="legenda">Coordena o programa no distrito e responde pela certificação junto ao Rotary International.</p>
+        </li>
+        <li class="equipe-cartao">
+          <div class="equipe-foto" role="img" aria-label="Foto a confirmar"><svg aria-hidden="true"><use href="#i-pessoas"/></svg><span>Foto a confirmar</span></div>
+          <h3 class="equipe-funcao">Proteção aos Jovens</h3>
+          <p class="equipe-nome"><span class="pendente">Nome a confirmar</span></p>
+          <ul class="equipe-info"><li>Rotary Club <span class="pendente">a confirmar</span></li><li>Profissão e intercâmbio <span class="pendente">a confirmar</span></li></ul>
+          <p class="legenda">Representante distrital responsável pela política de prevenção a abuso e assédio.</p>
+        </li>
+        <li class="equipe-cartao">
+          <div class="equipe-foto" role="img" aria-label="Foto a confirmar"><svg aria-hidden="true"><use href="#i-pessoas"/></svg><span>Foto a confirmar</span></div>
+          <h3 class="equipe-funcao">Coordenação de Inbounds</h3>
+          <p class="equipe-nome"><span class="pendente">Nome a confirmar</span></p>
+          <ul class="equipe-info"><li>Rotary Club <span class="pendente">a confirmar</span></li><li>Profissão e intercâmbio <span class="pendente">a confirmar</span></li></ul>
+          <p class="legenda">Acompanha os estudantes estrangeiros recebidos pelo distrito.</p>
+        </li>
+        <li class="equipe-cartao">
+          <div class="equipe-foto" role="img" aria-label="Foto a confirmar"><svg aria-hidden="true"><use href="#i-pessoas"/></svg><span>Foto a confirmar</span></div>
+          <h3 class="equipe-funcao">Coordenação de Outbounds</h3>
+          <p class="equipe-nome"><span class="pendente">Nome a confirmar</span></p>
+          <ul class="equipe-info"><li>Rotary Club <span class="pendente">a confirmar</span></li><li>Profissão e intercâmbio <span class="pendente">a confirmar</span></li></ul>
+          <p class="legenda">Prepara e acompanha os brasileiros enviados ao exterior.</p>
+        </li>
+        <li class="equipe-cartao">
+          <div class="equipe-foto" role="img" aria-label="Foto a confirmar"><svg aria-hidden="true"><use href="#i-pessoas"/></svg><span>Foto a confirmar</span></div>
+          <h3 class="equipe-funcao">Coordenação de Famílias Anfitriãs</h3>
+          <p class="equipe-nome"><span class="pendente">Nome a confirmar</span></p>
+          <ul class="equipe-info"><li>Rotary Club <span class="pendente">a confirmar</span></li><li>Profissão e intercâmbio <span class="pendente">a confirmar</span></li></ul>
+          <p class="legenda">Recruta, orienta e apoia as famílias que hospedam.</p>
+        </li>
+        <li class="equipe-cartao">
+          <div class="equipe-foto" role="img" aria-label="Foto a confirmar"><svg aria-hidden="true"><use href="#i-pessoas"/></svg><span>Foto a confirmar</span></div>
+          <h3 class="equipe-funcao">Coordenação Médica</h3>
+          <p class="equipe-nome"><span class="pendente">Nome a confirmar</span></p>
+          <ul class="equipe-info"><li>Rotary Club <span class="pendente">a confirmar</span></li><li>Profissão e intercâmbio <span class="pendente">a confirmar</span></li></ul>
+          <p class="legenda">Avalia relatórios de saúde e orienta casos médicos durante o intercâmbio.</p>
+        </li>
+        <li class="equipe-cartao">
+          <div class="equipe-foto" role="img" aria-label="Foto a confirmar"><svg aria-hidden="true"><use href="#i-pessoas"/></svg><span>Foto a confirmar</span></div>
+          <h3 class="equipe-funcao">Coordenação de Oficiais de Intercâmbio</h3>
+          <p class="equipe-nome"><span class="pendente">Nome a confirmar</span></p>
+          <ul class="equipe-info"><li>Rotary Club <span class="pendente">a confirmar</span></li><li>Profissão e intercâmbio <span class="pendente">a confirmar</span></li></ul>
+          <p class="legenda">Treina e articula os oficiais de intercâmbio dos clubes.</p>
+        </li>
+        <li class="equipe-cartao">
+          <div class="equipe-foto" role="img" aria-label="Foto a confirmar"><svg aria-hidden="true"><use href="#i-pessoas"/></svg><span>Foto a confirmar</span></div>
+          <h3 class="equipe-funcao">Assessoria Jurídica</h3>
+          <p class="equipe-nome"><span class="pendente">Nome a confirmar</span></p>
+          <ul class="equipe-info"><li>Rotary Club <span class="pendente">a confirmar</span></li><li>Profissão e intercâmbio <span class="pendente">a confirmar</span></li></ul>
+          <p class="legenda">Cuida de termos, autorizações, vistos e conformidade legal.</p>
+        </li>
+        <li class="equipe-cartao">
+          <div class="equipe-foto" role="img" aria-label="Foto a confirmar"><svg aria-hidden="true"><use href="#i-pessoas"/></svg><span>Foto a confirmar</span></div>
+          <h3 class="equipe-funcao">Secretaria e Tesouraria</h3>
+          <p class="equipe-nome"><span class="pendente">Nome a confirmar</span></p>
+          <ul class="equipe-info"><li>Rotary Club <span class="pendente">a confirmar</span></li><li>Profissão e intercâmbio <span class="pendente">a confirmar</span></li></ul>
+          <p class="legenda">Documentação, inscrições e gestão financeira do programa.</p>
+        </li>
+      </ul>
+    </div>
+  </div>
+  <div class="secao secao-alt" id="equipe-modalidades">
+    <div class="container">
+      <div class="cabecalho-secao">
+        <h2 class="titulo-condensado">Outras modalidades</h2>
+        <p class="lead">Curta Duração, Camps e Novas Gerações têm coordenação própria.</p>
+      </div>
+      <ul class="equipe-grade">
+        <li class="equipe-cartao">
+          <div class="equipe-foto" role="img" aria-label="Foto a confirmar"><svg aria-hidden="true"><use href="#i-pessoas"/></svg><span>Foto a confirmar</span></div>
+          <h3 class="equipe-funcao">Curta Duração e Camps</h3>
+          <p class="equipe-nome"><span class="pendente">Nome a confirmar</span></p>
+          <ul class="equipe-info"><li>Rotary Club <span class="pendente">a confirmar</span></li><li>Profissão e intercâmbio <span class="pendente">a confirmar</span></li></ul>
+          <p class="legenda">Coordena o intercâmbio Família a Família e as inscrições em camps.</p>
+        </li>
+        <li class="equipe-cartao">
+          <div class="equipe-foto" role="img" aria-label="Foto a confirmar"><svg aria-hidden="true"><use href="#i-pessoas"/></svg><span>Foto a confirmar</span></div>
+          <h3 class="equipe-funcao">Novas Gerações (NGSE)</h3>
+          <p class="equipe-nome"><span class="pendente">Nome a confirmar</span></p>
+          <ul class="equipe-info"><li>Rotary Club <span class="pendente">a confirmar</span></li><li>Profissão e intercâmbio <span class="pendente">a confirmar</span></li></ul>
+          <p class="legenda">Coordena o Intercâmbio de Serviço das Novas Gerações no distrito.</p>
+        </li>
+      </ul>
+    </div>
+  </div>
+  <div class="secao" id="equipe-contato">
+    <div class="container">
+      <div class="cabecalho-secao">
+        <h2 class="titulo-condensado">Fale com a equipe</h2>
+        <p class="lead">WhatsApp <a href="https://wa.me/5512981552955" target="_blank" rel="noopener">(12) 98155-2955</a> e telefone <a href="tel:+551236219440">(12) 3621-9440</a>. E-mail e endereço da secretaria estão na página de <a href="#contato" data-rota-link>Contato</a>.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════════════════════════════════════
      PÁGINA: PROGRAMAS
      ══════════════════════════════════════════════════════════════════════════ -->
 <section class="rota-view" data-rota="programas" aria-labelledby="programas-titulo">
@@ -1900,6 +2068,16 @@ h2.titulo-longo{font-size:clamp(1.9rem,1.2rem + 2.4vw,3rem);line-height:1.05}
             <li style="display:flex;gap:var(--esp-3)"><svg width="20" height="20" style="color:var(--rotary-azure);flex:none;margin-top:.2rem" aria-hidden="true"><use href="#i-check"/></svg><span><strong>Mesada:</strong> o clube anfitrião paga uma mesada mensal para as suas pequenas despesas.</span></li>
             <li style="display:flex;gap:var(--esp-3)"><svg width="20" height="20" style="color:var(--rotary-azure);flex:none;margin-top:.2rem" aria-hidden="true"><use href="#i-check"/></svg><span><strong>Reciprocidade:</strong> a sua família indica famílias anfitriãs na sua cidade para receber um inbound. É assim que a roda gira.</span></li>
           </ul>
+          <div style="margin-top:var(--esp-5)">
+            <div class="doc-cartao">
+              <div class="doc-icone"><svg width="22" height="22" aria-hidden="true"><use href="#i-doc"/></svg></div>
+              <div class="doc-corpo">
+                <h3>Application Form 2026, Longa Duração</h3>
+                <p class="legenda">Preenchida em inglês pelos aprovados, quando a Comissão orientar: é ela que define assinaturas e para onde enviar.</p>
+                <div class="doc-meta"><span class="selo selo-vigente">Modelo 2026</span><a href="docs/application-longa-duracao-2026-pt.pdf" target="_blank" rel="noopener">Com instruções em português (PDF, 2,0 MB)</a><a href="docs/application-longa-duracao-2026-en.pdf" target="_blank" rel="noopener">Em inglês (PDF, 1,8 MB)</a><a href="docs/application-dicas-student-tips-2026.pdf" target="_blank" rel="noopener">Dicas de preenchimento (PDF, 343 KB)</a></div>
+              </div>
+            </div>
+          </div>
           <div class="hero-ctas" style="margin-top:var(--esp-5);margin-bottom:0">
             <a class="botao botao-primario" href="#quero-ir" data-rota-link>Quero ir de Longa Duração</a>
             <a class="botao botao-secundario" href="#quero-ir-custos" data-rota-link>Ver custos</a>
@@ -1988,13 +2166,23 @@ h2.titulo-longo{font-size:clamp(1.9rem,1.2rem + 2.4vw,3rem);line-height:1.05}
         <figure class="foto" style="min-height:24rem"><img src="assets/fotos/voluntarios.webp" alt="Voluntários trabalhando na margem de um rio" width="1200" height="840" loading="lazy"></figure>
         <div>
           <h2 class="titulo-condensado titulo-longo">Intercâmbio de Serviço das Novas Gerações</h2>
-          <div class="aviso aviso-info" style="margin:var(--esp-2) 0 var(--esp-4)"><p><strong>Para maiores de 18.</strong> O NGSE deixou de ser programa oficial do Rotary International em julho de 2024; os distritos podem mantê-lo por conta própria. <span class="pendente">confirmar se o D4571 mantém o NGSE e com quais regras</span></p></div>
+          <div class="aviso aviso-info" style="margin:var(--esp-2) 0 var(--esp-4)"><p><strong>Para maiores de 18.</strong> O NGSE deixou de ser programa oficial do Rotary International em julho de 2024; os distritos podem mantê-lo por conta própria. <span class="pendente">confirmar as regras do D4571 para o NGSE</span></p></div>
           <p class="lead">Para universitários e recém-formados: até 3 meses de estágio vocacional não remunerado ou intercâmbio de grupo, combinando experiência profissional, serviço voluntário e vivência internacional.</p>
           <ul style="margin-top:var(--esp-4);display:flex;flex-direction:column;gap:var(--esp-3);list-style:none;padding:0">
             <li style="display:flex;gap:var(--esp-3)"><svg width="20" height="20" style="color:var(--rotary-azure);flex:none;margin-top:.2rem" aria-hidden="true"><use href="#i-check"/></svg><span><strong>Idade:</strong> 18 a 30 anos <span class="pendente">fontes divergem, 18 a 25 ou 18 a 30: confirmar</span>.</span></li>
             <li style="display:flex;gap:var(--esp-3)"><svg width="20" height="20" style="color:var(--rotary-azure);flex:none;margin-top:.2rem" aria-hidden="true"><use href="#i-check"/></svg><span><strong>Foco vocacional:</strong> a experiência é desenhada em torno da sua área de estudo ou profissão.</span></li>
             <li style="display:flex;gap:var(--esp-3)"><svg width="20" height="20" style="color:var(--rotary-azure);flex:none;margin-top:.2rem" aria-hidden="true"><use href="#i-check"/></svg><span><strong>Não remunerado:</strong> é intercâmbio de serviço e aprendizado, não contrato de trabalho.</span></li>
           </ul>
+          <div style="margin-top:var(--esp-5)">
+            <div class="doc-cartao">
+              <div class="doc-icone"><svg width="22" height="22" aria-hidden="true"><use href="#i-doc"/></svg></div>
+              <div class="doc-corpo">
+                <h3>Application NGSE 2026</h3>
+                <p class="legenda">Formulário do Intercâmbio de Serviço das Novas Gerações, da rede NGSE.NET, em inglês.</p>
+                <div class="doc-meta"><span class="selo selo-vigente">Modelo 2026</span><span>PDF · 994 KB · 16 páginas</span><a href="docs/ngse-application-2026.pdf" target="_blank" rel="noopener">Baixar</a></div>
+              </div>
+            </div>
+          </div>
           <div class="hero-ctas" style="margin-top:var(--esp-5);margin-bottom:0">
             <a class="botao botao-primario" href="#interesse" data-rota-link>Tenho interesse no NGSE</a>
           </div>
@@ -3669,12 +3857,24 @@ h2.titulo-longo{font-size:clamp(1.9rem,1.2rem + 2.4vw,3rem);line-height:1.05}
     <div class="container">
       <nav class="trilha" aria-label="Você está em"><a href="#inicio" data-rota-link>Início</a> › <span aria-current="page">Documentos</span></nav>
       <h1 id="documentos-titulo" class="titulo-condensado">Documentos</h1>
-      <p class="lead">Fonte única: editais, formulários, manuais e o histórico de versões, cada documento com data e selo de vigência.</p>
+      <p class="lead">Tudo o que o programa publica, num só lugar: edital, applications de cada modalidade, fichas do distrito, manuais do Rotary e o histórico de versões, cada documento com data e selo de vigência.</p>
     </div>
   </div>
+  <nav class="subnav" aria-label="Seções desta página">
+    <div class="container">
+      <ul>
+        <li><a href="#documentos-edital">Edital e regulamento</a></li>
+        <li><a href="#documentos-applications">Applications</a></li>
+        <li><a href="#documentos-fichas">Fichas do distrito</a></li>
+        <li><a href="#documentos-manuais">Manuais e guias</a></li>
+        <li><a href="#documentos-historico">Histórico</a></li>
+        <li><a href="#documentos-biblioteca">Biblioteca</a></li>
+      </ul>
+    </div>
+  </nav>
   <div class="secao">
     <div class="container">
-      <h2 style="font-size:var(--fs-xl);margin-bottom:var(--esp-4)">Edital vigente</h2>
+      <h2 id="documentos-edital" style="font-size:var(--fs-xl);margin-bottom:var(--esp-4)">Edital e regulamento</h2>
       <div class="grade grade-2" style="margin-bottom:var(--esp-7)">
         <div class="doc-cartao">
           <div class="doc-icone"><svg width="22" height="22" aria-hidden="true"><use href="#i-doc"/></svg></div>
@@ -3683,16 +3883,12 @@ h2.titulo-longo{font-size:clamp(1.9rem,1.2rem + 2.4vw,3rem);line-height:1.05}
             <div class="doc-meta"><span class="selo selo-vigente">Vigente</span><span>Versão de <span class="pendente">DD/MM/AAAA</span></span></div>
           </div>
         </div>
+        <div class="doc-cartao"><div class="doc-icone"><svg width="22" height="22" aria-hidden="true"><use href="#i-doc"/></svg></div><div class="doc-corpo"><h3>Regulamento P.I.I.J. Longa Duração (assinado, set/2025)</h3><div class="doc-meta"><span class="selo selo-historico">Confirmar vigência</span><span>PDF · 565 KB</span><a href="docs/regulamento-piij-longa-duracao.pdf" target="_blank" rel="noopener">Baixar</a></div></div></div>
       </div>
 
-      <h2 style="font-size:var(--fs-xl);margin-bottom:var(--esp-4)">Formulários e anexos</h2>
+      <h2 id="documentos-applications" style="font-size:var(--fs-xl);margin-bottom:var(--esp-4)">Applications por modalidade</h2>
+      <p style="margin-bottom:var(--esp-5)">Cada modalidade tem a sua application, e todas são preenchidas em inglês. A Comissão orienta as assinaturas e o envio.</p>
       <div class="grade grade-2" style="margin-bottom:var(--esp-7)">
-        <div class="doc-cartao"><div class="doc-icone"><svg width="22" height="22" aria-hidden="true"><use href="#i-doc"/></svg></div><div class="doc-corpo"><h3>Ficha de Inscrição do Candidato</h3><p class="legenda">Formulário oficial de inscrição ao intercâmbio do D4571.</p><div class="doc-meta"><span class="selo selo-historico">Ciclo 2025/26</span><span>DOCX · 42 KB</span><a href="docs/3-ficha-inscricao-candidato.docx" target="_blank" rel="noopener">Baixar</a></div></div></div>
-        <div class="doc-cartao"><div class="doc-icone"><svg width="22" height="22" aria-hidden="true"><use href="#i-doc"/></svg></div><div class="doc-corpo"><h3>Termo de compromisso da família</h3><p class="legenda">Compromissos da família do candidato outbound.</p><div class="doc-meta"><span class="selo selo-historico">Ciclo 2025/26</span><span>DOCX · 36 KB</span><a href="docs/4-termo-compromisso-familia.docx" target="_blank" rel="noopener">Baixar</a></div></div></div>
-        <div class="doc-cartao"><div class="doc-icone"><svg width="22" height="22" aria-hidden="true"><use href="#i-doc"/></svg></div><div class="doc-corpo"><h3>Ficha de apresentação e aprovação do candidato</h3><p class="legenda">Preenchida pelo Rotary Club patrocinador.</p><div class="doc-meta"><span class="selo selo-historico">Ciclo 2025/26</span><span>DOCX · 33 KB</span><a href="docs/2-ficha-apresentacao-aprovacao-candidato.docx" target="_blank" rel="noopener">Baixar</a></div></div></div>
-        <div class="doc-cartao"><div class="doc-icone"><svg width="22" height="22" aria-hidden="true"><use href="#i-doc"/></svg></div><div class="doc-corpo"><h3>Termo de compromisso do clube patrocinador</h3><p class="legenda">Compromissos do Rotary Club que apresenta o candidato.</p><div class="doc-meta"><span class="selo selo-historico">Ciclo 2025/26</span><span>DOCX · 37 KB</span><a href="docs/5-termo-compromisso-clube-patrocinador.docx" target="_blank" rel="noopener">Baixar</a></div></div></div>
-        <div class="doc-cartao"><div class="doc-icone"><svg width="22" height="22" aria-hidden="true"><use href="#i-doc"/></svg></div><div class="doc-corpo"><h3>Instruções do processo de seleção</h3><p class="legenda">Passo a passo operacional do processo seletivo do PIJ.</p><div class="doc-meta"><span class="selo selo-historico">Ciclo 2025/26</span><span>DOCX · 35 KB</span><a href="docs/1-instrucoes-processo-selecao.docx" target="_blank" rel="noopener">Baixar</a></div></div></div>
-        <div class="doc-cartao"><div class="doc-icone"><svg width="22" height="22" aria-hidden="true"><use href="#i-doc"/></svg></div><div class="doc-corpo"><h3>Autorização de uso de imagem</h3><div class="doc-meta"><span class="selo selo-contorno">A publicar</span><span><span class="pendente">arquivo do ciclo, a confirmar</span></span></div></div></div>
         <div class="doc-cartao">
           <div class="doc-icone"><svg width="22" height="22" aria-hidden="true"><use href="#i-doc"/></svg></div>
           <div class="doc-corpo">
@@ -3733,9 +3929,27 @@ h2.titulo-longo{font-size:clamp(1.9rem,1.2rem + 2.4vw,3rem);line-height:1.05}
             <div class="doc-meta"><span class="selo selo-vigente">Modelo 2026</span><span>PDF · 706 KB · 9 páginas</span><a href="docs/step-camp-2026.pdf" target="_blank" rel="noopener">Baixar</a></div>
           </div>
         </div>
+        <div class="doc-cartao">
+          <div class="doc-icone"><svg width="22" height="22" aria-hidden="true"><use href="#i-doc"/></svg></div>
+          <div class="doc-corpo">
+            <h3>Application NGSE 2026</h3>
+            <p class="legenda">Formulário do Intercâmbio de Serviço das Novas Gerações, da rede NGSE.NET, em inglês.</p>
+            <div class="doc-meta"><span class="selo selo-vigente">Modelo 2026</span><span>PDF · 994 KB · 16 páginas</span><a href="docs/ngse-application-2026.pdf" target="_blank" rel="noopener">Baixar</a></div>
+          </div>
+        </div>
       </div>
 
-      <h2 style="font-size:var(--fs-xl);margin-bottom:var(--esp-4)">Manuais, guias e relatórios</h2>
+      <h2 id="documentos-fichas" style="font-size:var(--fs-xl);margin-bottom:var(--esp-4)">Fichas e termos do distrito</h2>
+      <div class="grade grade-2" style="margin-bottom:var(--esp-7)">
+        <div class="doc-cartao"><div class="doc-icone"><svg width="22" height="22" aria-hidden="true"><use href="#i-doc"/></svg></div><div class="doc-corpo"><h3>Ficha de Inscrição do Candidato</h3><p class="legenda">Formulário oficial de inscrição ao intercâmbio do D4571.</p><div class="doc-meta"><span class="selo selo-historico">Ciclo 2025/26</span><span>DOCX · 42 KB</span><a href="docs/3-ficha-inscricao-candidato.docx" target="_blank" rel="noopener">Baixar</a></div></div></div>
+        <div class="doc-cartao"><div class="doc-icone"><svg width="22" height="22" aria-hidden="true"><use href="#i-doc"/></svg></div><div class="doc-corpo"><h3>Termo de compromisso da família</h3><p class="legenda">Compromissos da família do candidato outbound.</p><div class="doc-meta"><span class="selo selo-historico">Ciclo 2025/26</span><span>DOCX · 36 KB</span><a href="docs/4-termo-compromisso-familia.docx" target="_blank" rel="noopener">Baixar</a></div></div></div>
+        <div class="doc-cartao"><div class="doc-icone"><svg width="22" height="22" aria-hidden="true"><use href="#i-doc"/></svg></div><div class="doc-corpo"><h3>Ficha de apresentação e aprovação do candidato</h3><p class="legenda">Preenchida pelo Rotary Club patrocinador.</p><div class="doc-meta"><span class="selo selo-historico">Ciclo 2025/26</span><span>DOCX · 33 KB</span><a href="docs/2-ficha-apresentacao-aprovacao-candidato.docx" target="_blank" rel="noopener">Baixar</a></div></div></div>
+        <div class="doc-cartao"><div class="doc-icone"><svg width="22" height="22" aria-hidden="true"><use href="#i-doc"/></svg></div><div class="doc-corpo"><h3>Termo de compromisso do clube patrocinador</h3><p class="legenda">Compromissos do Rotary Club que apresenta o candidato.</p><div class="doc-meta"><span class="selo selo-historico">Ciclo 2025/26</span><span>DOCX · 37 KB</span><a href="docs/5-termo-compromisso-clube-patrocinador.docx" target="_blank" rel="noopener">Baixar</a></div></div></div>
+        <div class="doc-cartao"><div class="doc-icone"><svg width="22" height="22" aria-hidden="true"><use href="#i-doc"/></svg></div><div class="doc-corpo"><h3>Instruções do processo de seleção</h3><p class="legenda">Passo a passo operacional do processo seletivo do PIJ.</p><div class="doc-meta"><span class="selo selo-historico">Ciclo 2025/26</span><span>DOCX · 35 KB</span><a href="docs/1-instrucoes-processo-selecao.docx" target="_blank" rel="noopener">Baixar</a></div></div></div>
+        <div class="doc-cartao"><div class="doc-icone"><svg width="22" height="22" aria-hidden="true"><use href="#i-doc"/></svg></div><div class="doc-corpo"><h3>Autorização de uso de imagem</h3><div class="doc-meta"><span class="selo selo-contorno">A publicar</span><span><span class="pendente">arquivo do ciclo, a confirmar</span></span></div></div></div>
+      </div>
+
+      <h2 id="documentos-manuais" style="font-size:var(--fs-xl);margin-bottom:var(--esp-4)">Manuais, guias e relatórios</h2>
       <div class="grade grade-2" style="margin-bottom:var(--esp-7)">
         <div class="doc-cartao">
           <div class="doc-icone"><svg width="22" height="22" aria-hidden="true"><use href="#i-livro"/></svg></div>
@@ -3811,16 +4025,15 @@ h2.titulo-longo{font-size:clamp(1.9rem,1.2rem + 2.4vw,3rem);line-height:1.05}
         </div>
       </div>
 
-      <h2 style="font-size:var(--fs-xl);margin-bottom:var(--esp-4)">Histórico e retificações</h2>
+      <h2 id="documentos-historico" style="font-size:var(--fs-xl);margin-bottom:var(--esp-4)">Histórico e retificações</h2>
       <p style="margin-bottom:var(--esp-5)">Editais e comunicados de ciclos anteriores ficam disponíveis aqui, marcados como históricos, para consulta e transparência. Acervo recuperado do site anterior do programa:</p>
       <div class="grade grade-2" style="margin-bottom:var(--esp-7)">
         <div class="doc-cartao"><div class="doc-icone"><svg width="22" height="22" aria-hidden="true"><use href="#i-doc"/></svg></div><div class="doc-corpo"><h3>Edital 007: LTEP 2026 (ano rotário 2025/26)</h3><div class="doc-meta"><span class="selo selo-historico">Histórico</span><span>PDF · 850 KB</span><a href="docs/edital-007-ltep-2025-26.pdf" target="_blank" rel="noopener">Baixar</a></div></div></div>
         <div class="doc-cartao"><div class="doc-icone"><svg width="22" height="22" aria-hidden="true"><use href="#i-doc"/></svg></div><div class="doc-corpo"><h3>Edital 008: Bolsista Jovem Destaque 2025/26</h3><div class="doc-meta"><span class="selo selo-historico">Histórico</span><span>PDF · 236 KB</span><a href="docs/edital-008-jovem-destaque-2025-26.pdf" target="_blank" rel="noopener">Baixar</a></div></div></div>
         <div class="doc-cartao"><div class="doc-icone"><svg width="22" height="22" aria-hidden="true"><use href="#i-doc"/></svg></div><div class="doc-corpo"><h3>Comunicado de Errata do Edital 007 (17/08/2025)</h3><div class="doc-meta"><span class="selo selo-historico">Histórico</span><span>PDF · 246 KB</span><a href="docs/errata-edital-007.pdf" target="_blank" rel="noopener">Baixar</a></div></div></div>
-        <div class="doc-cartao"><div class="doc-icone"><svg width="22" height="22" aria-hidden="true"><use href="#i-doc"/></svg></div><div class="doc-corpo"><h3>Regulamento P.I.I.J. Longa Duração (assinado, set/2025)</h3><div class="doc-meta"><span class="selo selo-historico">Confirmar vigência</span><span>PDF · 565 KB</span><a href="docs/regulamento-piij-longa-duracao.pdf" target="_blank" rel="noopener">Baixar</a></div></div></div>
       </div>
 
-      <h2 style="font-size:var(--fs-xl);margin-bottom:var(--esp-4)">Biblioteca externa</h2>
+      <h2 id="documentos-biblioteca" style="font-size:var(--fs-xl);margin-bottom:var(--esp-4)">Biblioteca externa</h2>
       <div class="doc-cartao" style="max-width:36rem">
         <div class="doc-icone"><svg width="22" height="22" aria-hidden="true"><use href="#i-globo"/></svg></div>
         <div class="doc-corpo">
@@ -4020,6 +4233,7 @@ h2.titulo-longo{font-size:clamp(1.9rem,1.2rem + 2.4vw,3rem);line-height:1.05}
           <li><a href="#sobre-rotary" data-rota-link>O que é o Rotary</a></li>
           <li><a href="#sobre-pij" data-rota-link>O Intercâmbio de Jovens</a></li>
           <li><a href="#sobre-comissao" data-rota-link>A Comissão Distrital</a></li>
+          <li><a href="#equipe" data-rota-link>Equipe</a></li>
           <li><a href="#sobre-cobertura" data-rota-link>Área de cobertura</a></li>
           <li><a href="#protecao" data-rota-link>Proteção à Juventude</a></li>
           <li><a href="#protecao-canal" data-rota-link>Canal de proteção: como denunciar</a></li>
@@ -4046,8 +4260,9 @@ h2.titulo-longo{font-size:clamp(1.9rem,1.2rem + 2.4vw,3rem);line-height:1.05}
         <h2 id="rodape-col-documentos">Documentos</h2>
         <ul>
           <li><a href="#quero-ir-edital" data-rota-link>Edital vigente</a></li>
-          <li><a href="#documentos" data-rota-link>Formulários e anexos</a></li>
-          <li><a href="#documentos" data-rota-link>Manuais e guias</a></li>
+          <li><a href="#documentos-applications" data-rota-link>Applications por modalidade</a></li>
+          <li><a href="#documentos-fichas" data-rota-link>Fichas e termos do distrito</a></li>
+          <li><a href="#documentos-manuais" data-rota-link>Manuais e guias</a></li>
           <li><a href="#privacidade" data-rota-link>Política de Privacidade</a></li>
         </ul>
       </nav>
@@ -4537,7 +4752,8 @@ const TITULOS = {
   'noticias':'Notícias | Intercâmbio de Jovens D4571',
   'contato':'Contato | Intercâmbio de Jovens D4571',
   'privacidade':'Política de Privacidade | Intercâmbio de Jovens D4571',
-  'pais':'Para pais e responsáveis | Intercâmbio de Jovens D4571'
+  'pais':'Para pais e responsáveis | Intercâmbio de Jovens D4571',
+  'equipe':'Equipe | Intercâmbio de Jovens D4571'
 };
 let rotaAtual = { rota:'home', sub:null };
 let primeiraNavegacao = true; /* na abertura da página o foco fica onde o navegador puser */
@@ -4570,7 +4786,7 @@ function navegar(){
     el.classList.remove('nav-ativo');
     if (el.tagName==='A') el.removeAttribute('aria-current');
   });
-  const mapaNav = {'sobre':'menu-sobre','programas':'menu-programas','quero-ir':'menu-queroir','interesse':'menu-queroir','inscricao':'menu-queroir','quero-hospedar':'menu-hospedar','hospedar-formulario':'menu-hospedar','clubes':'menu-clubes'};
+  const mapaNav = {'sobre':'menu-sobre','equipe':'menu-sobre','programas':'menu-programas','quero-ir':'menu-queroir','interesse':'menu-queroir','inscricao':'menu-queroir','quero-hospedar':'menu-hospedar','hospedar-formulario':'menu-hospedar','clubes':'menu-clubes'};
   if (mapaNav[alvo.rota]){
     const botao = $(`[aria-controls="${mapaNav[alvo.rota]}"]`);
     if (botao) botao.classList.add('nav-ativo');

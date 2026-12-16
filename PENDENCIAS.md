@@ -47,8 +47,8 @@ A avaliação do estudo de UX e a lista do que já foi aplicado estão em
 - Status de certificação do distrito no ano rotário vigente.
 - Lista de clubes certificados do próximo ciclo. A de 2025/26 (29 clubes,
   Edital 007, item 18) já está no site, na busca de clube e na página de Clubes.
-- Se o distrito mantém o NGSE, que deixou de ser programa oficial do Rotary
-  International em julho de 2024, e com quais regras.
+- Regras do D4571 para o NGSE (idade, duração e custos). A application 2026
+  publicada é a da rede NGSE.NET, enviada pela coordenação em 24/08/2026.
 - Número oficial de clubes e associados. Comunicados do distrito de novembro
   de 2026 falam em 87 clubes e 1.509 associados; confirmar com a governadoria.
 
@@ -72,9 +72,13 @@ A avaliação do estudo de UX e a lista do que já foi aplicado estão em
   atuais são fictícios e rotulados.
 - Três notícias reais com data (as atuais são ilustrativas).
 
-## Sobre
+## Sobre e Equipe
 
-- Nomes dos titulares das 9 funções da comissão (estrutura já montada).
+- Página Equipe montada no modelo da página de equipe do Distrito 4760: falta
+  nome, foto, Rotary Club e profissão de quem ocupa cada uma das 9 funções da
+  comissão e as coordenações de Curta Duração e Camps e do NGSE (gestão
+  2026-27). A página Sobre ainda mostra a Alcione como presidente da comissão:
+  confirmar para 2026-27.
 - Foto documental da Alcione com intercambistas.
 
 ## Quero ir
@@ -160,8 +164,6 @@ A avaliação do estudo de UX e a lista do que já foi aplicado estão em
   completa (hoje: só a completa).
 - Publicar o Mental Health Handbook do RYE (em inglês, feito para oficiais de
   intercâmbio).
-- Página da equipe com nome e foto de cada função, no modelo do site do
-  Distrito 4760.
 - Página do Intercâmbio Rotário da Amizade com os editais da Austrália e da
   Croácia (inscrições até 20/01/2027). O edital da Croácia escreve "14 (doze)
   pessoas, ou 7 (seis) casais": confirmar o número de vagas.

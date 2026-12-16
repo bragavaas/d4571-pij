@@ -10,7 +10,7 @@ Distrito 4571 (Rio de Janeiro e São Paulo).
 - **`docs/`**: documentos oficiais do ciclo 2025/26 recuperados do site
   anterior (Edital 007 LTEP, Edital 008 Jovem Destaque, errata, Regulamento
   P.I.I.J. assinado e fichas e termos em DOCX), as applications 2026
-  (Longa Duração, STEP Família a Família e Camp), os manuais e guias do RI em
+  (Longa Duração, STEP Família a Família, Camp e NGSE), os manuais e guias do RI em
   português (prefixo `ri-`), as diretrizes de camps da EEMA e o kit de
   documentos do inbound da ABIJ.
 - **`PENDENCIAS.md`**: conteúdo a preencher ou validar pela Comissão Distrital
