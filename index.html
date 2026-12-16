@@ -1070,7 +1070,7 @@ h2.titulo-condensado{font-size:clamp(2.5rem,1.4rem + 4vw,4.5rem)}
 @media(min-width:900px){.h-cabecalho{grid-template-columns:minmax(0,1.2fr) minmax(0,1fr)}}
 .h-cabecalho p{font-size:1.05rem}
 .h-destinos{display:grid;gap:var(--esp-7) var(--esp-4);grid-template-columns:repeat(2,minmax(0,1fr));list-style:none;padding:0}
-@media(min-width:900px){.h-destinos{grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--esp-8) var(--esp-6)}.h-destinos li:nth-child(3n+2){margin-top:var(--esp-8)}}
+@media(min-width:900px){.h-destinos{grid-template-columns:repeat(4,minmax(0,1fr));gap:var(--esp-8) var(--esp-5)}.h-destinos li:nth-child(even){margin-top:var(--esp-8)}}
 .foto-card{display:block;color:inherit;text-decoration:none}
 .foto-card .foto{aspect-ratio:4/5}
 .foto-card img{transition:transform .5s ease}
@@ -1081,6 +1081,12 @@ h2.titulo-condensado{font-size:clamp(2.5rem,1.4rem + 4vw,4.5rem)}
 .faixa-noite .foto-card .fc-nome{color:#fff}
 .faixa-noite .foto-card .fc-meta{color:var(--rotary-smoke)}
 .foto-card .fc-desc{font-size:.95rem;margin-top:.35rem}
+.fc-bloco{aspect-ratio:4/5;background:var(--rotary-royal-blue);color:#fff;display:flex;flex-direction:column;justify-content:flex-end;gap:var(--esp-3);padding:var(--esp-5);transition:background var(--transicao)}
+.foto-card:hover .fc-bloco{background:var(--rotary-azure)}
+.fc-bloco-titulo{font-family:var(--fonte-display);font-stretch:75%;font-weight:800;text-transform:uppercase;font-size:clamp(1.6rem,1.2rem + 1.2vw,2.3rem);line-height:1}
+.fc-bloco-texto{font-size:.95rem;line-height:1.4}
+.fc-bloco-link{font-weight:700;text-decoration:underline;text-underline-offset:3px}
+.fc-bloco-link::after{content:" →"}
 
 .h-passos-grade{display:grid;gap:var(--esp-7);align-items:center}
 @media(min-width:960px){.h-passos-grade{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
@@ -1518,7 +1524,7 @@ h2.titulo-longo{font-size:clamp(1.9rem,1.2rem + 2.4vw,3rem);line-height:1.05}
   <!-- HOME · HERO -->
   <div class="h-hero">
     <div class="container">
-      <h1 id="home-titulo">Seu ano lá fora<br>começa <span class="destaque-dourado">aqui</span>.</h1>
+      <h1 id="home-titulo">Seu intercâmbio<br>começa <span class="destaque-dourado">aqui</span></h1>
       <div class="h-hero-corpo">
         <div>
           <p class="lead">Intercâmbio de jovens feito por voluntários do Rotary, sem fins lucrativos. Você mora com famílias anfitriãs, estuda numa escola local e volta com o mundo na bagagem.</p>
@@ -1563,15 +1569,17 @@ h2.titulo-longo{font-size:clamp(1.9rem,1.2rem + 2.4vw,3rem);line-height:1.05}
     <div class="container">
       <div class="h-cabecalho">
         <h2 class="titulo-condensado">Para onde<br>dá para ir</h2>
-        <p>As vagas mudam a cada ciclo, conforme os acordos com distritos parceiros, e a lista oficial sai com o edital. <span class="rotulo-ilustrativo">Grade ilustrativa</span></p>
+        <p>Alguns dos países parceiros do distrito hoje. As vagas mudam a cada ciclo, conforme os acordos com os distritos parceiros, e a lista oficial sai com o edital.</p>
       </div>
       <ul class="h-destinos">
         <li><a class="foto-card" href="#quero-ir-paises" data-rota-link><figure class="foto"><img src="assets/fotos/alemanha.webp" alt="Vista de Heidelberg, Alemanha, com o rio e os telhados da cidade antiga" width="1000" height="667" loading="lazy"></figure><div class="fc-linha"><span class="fc-nome">Alemanha</span><span class="fc-meta">alemão</span></div></a></li>
-        <li><a class="foto-card" href="#quero-ir-paises" data-rota-link><figure class="foto"><img src="assets/fotos/japao.webp" alt="Pagode japonês ao entardecer sobre a cidade" width="1000" height="667" loading="lazy"></figure><div class="fc-linha"><span class="fc-nome">Japão</span><span class="fc-meta">japonês</span></div></a></li>
-        <li><a class="foto-card" href="#quero-ir-paises" data-rota-link><figure class="foto"><img src="assets/fotos/canada.webp" alt="Château Frontenac e o centro histórico de Quebec, Canadá, no inverno" width="1000" height="667" loading="lazy"></figure><div class="fc-linha"><span class="fc-nome">Canadá</span><span class="fc-meta">inglês e francês</span></div></a></li>
         <li><a class="foto-card" href="#quero-ir-paises" data-rota-link><figure class="foto"><img src="assets/fotos/italia.webp" alt="Rua de Florença, Itália, com a cúpula do Duomo ao fundo" width="1000" height="1500" loading="lazy"></figure><div class="fc-linha"><span class="fc-nome">Itália</span><span class="fc-meta">italiano</span></div></a></li>
-        <li><a class="foto-card" href="#quero-ir-paises" data-rota-link><figure class="foto"><img src="assets/fotos/finlandia.webp" alt="Bonde verde e amarelo numa rua movimentada de Helsinque, Finlândia" width="1000" height="750" loading="lazy"></figure><div class="fc-linha"><span class="fc-nome">Finlândia</span><span class="fc-meta">finlandês e sueco</span></div></a></li>
+        <li><a class="foto-card" href="#quero-ir-paises" data-rota-link><figure class="foto"><img src="assets/fotos/mexico.webp" alt="Anjo da Independência numa avenida arborizada da Cidade do México" width="800" height="1000" loading="lazy"></figure><div class="fc-linha"><span class="fc-nome">México</span><span class="fc-meta">espanhol</span></div></a></li>
+        <li><a class="foto-card" href="#quero-ir-paises" data-rota-link><figure class="foto"><img src="assets/fotos/taiwan.webp" alt="Taipei 101 acima do horizonte de Taipé, Taiwan, ao entardecer" width="800" height="1000" loading="lazy"></figure><div class="fc-linha"><span class="fc-nome">Taiwan</span><span class="fc-meta">mandarim</span></div></a></li>
         <li><a class="foto-card" href="#quero-ir-paises" data-rota-link><figure class="foto"><img src="assets/fotos/franca.webp" alt="Canal e casario de Annecy, França" width="1000" height="563" loading="lazy"></figure><div class="fc-linha"><span class="fc-nome">França</span><span class="fc-meta">francês</span></div></a></li>
+        <li><a class="foto-card" href="#quero-ir-paises" data-rota-link><figure class="foto"><img src="assets/fotos/republica-tcheca.webp" alt="Ponte Carlos e o Castelo de Praga ao entardecer, República Tcheca" width="800" height="1000" loading="lazy"></figure><div class="fc-linha"><span class="fc-nome">República Tcheca</span><span class="fc-meta">tcheco</span></div></a></li>
+        <li><a class="foto-card" href="#quero-ir-paises" data-rota-link><figure class="foto"><img src="assets/fotos/romenia.webp" alt="Telhados do centro histórico de Brașov, Romênia, com o letreiro da cidade no morro" width="800" height="1000" loading="lazy"></figure><div class="fc-linha"><span class="fc-nome">Romênia</span><span class="fc-meta">romeno</span></div></a></li>
+        <li><a class="foto-card" href="#quero-ir-paises" data-rota-link><div class="fc-bloco"><span class="fc-bloco-titulo">E outros países</span><span class="fc-bloco-texto">A lista oficial de cada ciclo sai com o edital.</span><span class="fc-bloco-link">Ver países e vagas</span></div></a></li>
       </ul>
     </div>
   </div>
@@ -1916,6 +1924,16 @@ h2.titulo-longo{font-size:clamp(1.9rem,1.2rem + 2.4vw,3rem);line-height:1.05}
             <li style="display:flex;gap:var(--esp-3)"><svg width="20" height="20" style="color:var(--rotary-azure);flex:none;margin-top:.2rem" aria-hidden="true"><use href="#i-check"/></svg><span><strong>Reciprocidade direta:</strong> a sua casa vira casa anfitriã na sequência (ou antes), e as duas famílias vivem o intercâmbio.</span></li>
             <li style="display:flex;gap:var(--esp-3)"><svg width="20" height="20" style="color:var(--rotary-azure);flex:none;margin-top:.2rem" aria-hidden="true"><use href="#i-check"/></svg><span><strong>Ótima porta de entrada</strong> para quem quer testar a experiência antes de um ano inteiro.</span></li>
           </ul>
+          <div style="margin-top:var(--esp-5)">
+            <div class="doc-cartao">
+              <div class="doc-icone"><svg width="22" height="22" aria-hidden="true"><use href="#i-doc"/></svg></div>
+              <div class="doc-corpo">
+                <h3>Formulário STEP Família a Família 2026</h3>
+                <p class="legenda">Application da Curta Duração, em inglês. O oficial de intercâmbio do clube ou do distrito completa o campo do distrito de envio antes de você preencher.</p>
+                <div class="doc-meta"><span class="selo selo-vigente">Modelo 2026</span><span>PDF · 1,0 MB · 15 páginas</span><a href="docs/step-familia-a-familia-2026.pdf" target="_blank" rel="noopener">Baixar</a></div>
+              </div>
+            </div>
+          </div>
           <div class="hero-ctas" style="margin-top:var(--esp-5);margin-bottom:0">
             <a class="botao botao-primario" href="#interesse" data-rota-link>Tenho interesse no STEP</a>
           </div>
@@ -1932,10 +1950,28 @@ h2.titulo-longo{font-size:clamp(1.9rem,1.2rem + 2.4vw,3rem);line-height:1.05}
           <h2 class="titulo-condensado">Camps</h2>
           <p class="lead">Acampamentos de 1 a 3 semanas que reúnem jovens de vários países em torno de um tema: trilha nos Alpes, vela no Báltico, música, idioma, cultura local. Cada edição é única.</p>
           <ul style="margin-top:var(--esp-4);display:flex;flex-direction:column;gap:var(--esp-3);list-style:none;padding:0">
-            <li style="display:flex;gap:var(--esp-3)"><svg width="20" height="20" style="color:var(--rotary-azure);flex:none;margin-top:.2rem" aria-hidden="true"><use href="#i-check"/></svg><span><strong>Idade:</strong> varia por camp, de 13 a 25 anos, conforme o distrito anfitrião define no convite.</span></li>
-            <li style="display:flex;gap:var(--esp-3)"><svg width="20" height="20" style="color:var(--rotary-azure);flex:none;margin-top:.2rem" aria-hidden="true"><use href="#i-check"/></svg><span><strong>Grupo multinacional:</strong> em um mesmo camp você convive com jovens de 10, 15 nacionalidades diferentes.</span></li>
-            <li style="display:flex;gap:var(--esp-3)"><svg width="20" height="20" style="color:var(--rotary-azure);flex:none;margin-top:.2rem" aria-hidden="true"><use href="#i-check"/></svg><span><strong>Oferta variável:</strong> os camps disponíveis mudam a cada ano, conforme os convites recebidos pelo distrito.</span></li>
+            <li style="display:flex;gap:var(--esp-3)"><svg width="20" height="20" style="color:var(--rotary-azure);flex:none;margin-top:.2rem" aria-hidden="true"><use href="#i-check"/></svg><span><strong>Idade:</strong> varia por camp, de 13 a 25 anos, conforme o distrito anfitrião define no convite. As diretrizes recomendam não misturar menores de 18 anos com maiores.</span></li>
+            <li style="display:flex;gap:var(--esp-3)"><svg width="20" height="20" style="color:var(--rotary-azure);flex:none;margin-top:.2rem" aria-hidden="true"><use href="#i-check"/></svg><span><strong>Grupo multinacional:</strong> de 10 a 25 participantes por camp, em geral 1 ou 2 de cada país, segundo as diretrizes de camps da EEMA (dezembro de 2023).</span></li>
+            <li style="display:flex;gap:var(--esp-3)"><svg width="20" height="20" style="color:var(--rotary-azure);flex:none;margin-top:.2rem" aria-hidden="true"><use href="#i-check"/></svg><span><strong>Inscrição só pelo distrito:</strong> os convites chegam aos distritos, não aos clubes, e a inscrição é enviada pela Comissão Distrital. Os camps disponíveis mudam a cada ano.</span></li>
           </ul>
+          <div style="margin-top:var(--esp-5);display:grid;gap:var(--esp-4)">
+            <div class="doc-cartao">
+              <div class="doc-icone"><svg width="22" height="22" aria-hidden="true"><use href="#i-doc"/></svg></div>
+              <div class="doc-corpo">
+                <h3>Formulário STEP Camp 2026</h3>
+                <p class="legenda">Application para camps, em inglês. A inscrição é enviada pelo distrito ao organizador do camp.</p>
+                <div class="doc-meta"><span class="selo selo-vigente">Modelo 2026</span><span>PDF · 706 KB · 9 páginas</span><a href="docs/step-camp-2026.pdf" target="_blank" rel="noopener">Baixar</a></div>
+              </div>
+            </div>
+            <div class="doc-cartao">
+              <div class="doc-icone"><svg width="22" height="22" aria-hidden="true"><use href="#i-doc"/></svg></div>
+              <div class="doc-corpo">
+                <h3>Diretrizes de camps da EEMA</h3>
+                <p class="legenda">Regras para camps organizados na Europa, no Mediterrâneo Oriental e na África: participantes, idades, hospedagem, custos e inscrição. Dezembro de 2023, em inglês.</p>
+                <div class="doc-meta"><span class="selo selo-historico">Dez/2023</span><span>PDF · 427 KB · 3 páginas</span><a href="docs/eema-diretrizes-camps-2023.pdf" target="_blank" rel="noopener">Baixar</a></div>
+              </div>
+            </div>
+          </div>
           <div class="hero-ctas" style="margin-top:var(--esp-5);margin-bottom:0">
             <a class="botao botao-primario" href="#interesse" data-rota-link>Tenho interesse em Camps</a>
           </div>
@@ -2036,7 +2072,7 @@ h2.titulo-longo{font-size:clamp(1.9rem,1.2rem + 2.4vw,3rem);line-height:1.05}
           </ul>
           <p class="doc-grupo">Depois da classificação</p>
           <ul class="doc-lista">
-            <li>Application Form do Rotary International, em inglês, com histórico médico completo</li>
+            <li>Application Form do Rotary International, em inglês, com histórico médico completo. Modelo 2026 <a href="docs/application-longa-duracao-2026-pt.pdf" target="_blank" rel="noopener">com instruções em português</a> ou <a href="docs/application-longa-duracao-2026-en.pdf" target="_blank" rel="noopener">todo em inglês</a>, e as <a href="docs/application-dicas-student-tips-2026.pdf" target="_blank" rel="noopener">dicas de preenchimento</a> (em inglês). Preencha quando a Comissão orientar: é ela que define assinaturas e para onde enviar.</li>
             <li>Passaporte, e o visto de estudante só depois do Guarantee Form</li>
             <li>Apólice do seguro obrigatório, até 15 dias antes do embarque</li>
             <li>Autorização de viagem internacional assinada pelos pais</li>
@@ -2054,11 +2090,11 @@ h2.titulo-longo{font-size:clamp(1.9rem,1.2rem + 2.4vw,3rem);line-height:1.05}
     <div class="container">
       <div class="cabecalho-secao">
         <h2 class="titulo-condensado">Países e vagas do ciclo</h2>
-        <p class="lead">As vagas dependem dos acordos firmados com distritos parceiros a cada ciclo. A lista oficial do ciclo vigente será publicada aqui: <span class="pendente">LISTA DE PAÍSES PARCEIROS DO D4571: a confirmar com a Comissão Distrital</span></p>
-        <p style="margin-top:var(--esp-3)"><span class="rotulo-ilustrativo">Grade ilustrativa, não é a lista oficial do distrito</span></p>
+        <p class="lead">Hoje o distrito tem parceria com Alemanha, Itália, México, Taiwan, França, República Tcheca e Romênia, entre outros. As vagas de cada país dependem dos acordos firmados a cada ciclo, e a lista oficial sai com o edital.</p>
+        <p style="margin-top:var(--esp-3)">Número de vagas por país: <span class="pendente">a confirmar no edital do ciclo</span></p>
       </div>
       <ul class="grade-paises" id="grade-paises">
-        <!-- Cartões de país gerados por JS a partir de DADOS.paisesExemplo -->
+        <!-- Cartões de país gerados por JS a partir de DADOS.paises -->
       </ul>
       <div class="aviso" style="margin-top:var(--esp-6)">
         <p><strong>O programa não assegura vaga no exterior</strong>: as vagas dependem da disponibilidade oferecida pelos distritos parceiros. A alocação de país considera a classificação no processo seletivo e as preferências do candidato, mas nenhum destino é garantido.</p>
@@ -2342,6 +2378,16 @@ h2.titulo-longo{font-size:clamp(1.9rem,1.2rem + 2.4vw,3rem);line-height:1.05}
       </div>
       <div class="aviso aviso-info" style="margin-top:var(--esp-6)">
         <p><strong>O que NÃO é responsabilidade da família anfitriã:</strong> despesas pessoais do estudante (cobertas pela mesada do clube e pelos recursos da família natural), decisões médicas ou legais (conduzidas pelo clube, distrito e responsáveis legais) e o papel de conselheiro, que, por regra, <strong>não pode</strong> ser exercido por alguém da própria família anfitriã.</p>
+      </div>
+      <div class="grade grade-2" style="margin-top:var(--esp-6)">
+        <div class="doc-cartao">
+          <div class="doc-icone"><svg width="22" height="22" aria-hidden="true"><use href="#i-casa"/></svg></div>
+          <div class="doc-corpo">
+            <h3>Guia para as Famílias Anfitriãs (749-PT)</h3>
+            <p class="legenda">Material oficial do Rotary International em português, usado enquanto o guia do Distrito 4571 está em revisão. Edição 2009.</p>
+            <div class="doc-meta"><span class="selo selo-azul">Rotary International</span><span class="selo selo-contorno">Provisório</span><span>PDF · 542 KB · 18 páginas</span><a href="docs/ri-749-guia-familias-anfitrias.pdf" target="_blank" rel="noopener">Baixar</a></div>
+          </div>
+        </div>
       </div>
     </div>
   </div>
@@ -3085,12 +3131,12 @@ h2.titulo-longo{font-size:clamp(1.9rem,1.2rem + 2.4vw,3rem);line-height:1.05}
         <article class="cartao" id="inbounds-before">
           <div class="cartao-icone"><svg aria-hidden="true"><use href="#i-aviao"/></svg></div>
           <h3>Before you arrive</h3>
-          <p>Confirm your travel dates with your host club and the district inbound coordinator before booking. Bring: passport valid well beyond your stay, visa documentation, insurance certificate, prescriptions (with a doctor's letter, translated), and your blazer with pins to trade. Pack for warm weather, and for mountain-town winters, which are colder than you expect.</p>
+          <p>Confirm your travel dates with your host club and the district inbound coordinator before booking. Bring: passport valid well beyond your stay, visa documentation, insurance certificate, prescriptions (with a doctor's letter, translated), and your blazer with pins to trade. Pack for warm weather, and for mountain-town winters, which are colder than you expect. On your first night, go through the <a href="docs/first-night-questions-en-pt.pdf" target="_blank" rel="noopener">First Night Questions</a> with your host family (English and Portuguese).</p>
         </article>
         <article class="cartao" id="inbounds-docs">
           <div class="cartao-icone"><svg aria-hidden="true"><use href="#i-doc"/></svg></div>
           <h3>Documents: visa and CRNM</h3>
-          <p>You enter Brazil on a student exchange visa arranged before travel. After arriving, you must register with the Federal Police to obtain your CRNM (National Migration Registry Card) within the legal deadline. Your host club and counselor will go with you. Don't worry, you won't do this alone. Bring every document the coordinator lists for you: <span class="pendente">detailed inbound document checklist, to be confirmed by the committee</span>.</p>
+          <p>You enter Brazil on a student exchange visa arranged before travel. After arriving, you must register with the Federal Police to obtain your CRNM (National Migration Registry Card) within 90 days of your arrival. Your host club and counselor will go with you. Don't worry, you won't do this alone. Your visa documents are prepared here in Brazil by your host club and sent to your home district: see the <a href="docs/abij-kit-documentos-inbound-2025.pdf" target="_blank" rel="noopener">document kit checklist</a> from ABIJ, the Brazilian Youth Exchange Association (February 2025, in Portuguese).</p>
         </article>
         <article class="cartao" id="inbounds-school">
           <div class="cartao-icone"><svg aria-hidden="true"><use href="#i-livro"/></svg></div>
@@ -3127,12 +3173,12 @@ h2.titulo-longo{font-size:clamp(1.9rem,1.2rem + 2.4vw,3rem);line-height:1.05}
         <article class="cartao">
           <div class="cartao-icone"><svg aria-hidden="true"><use href="#i-aviao"/></svg></div>
           <h3>Antes de llegar</h3>
-          <p>Confirma tus fechas de viaje con tu club anfitrión y con la coordinación de inbounds antes de comprar los pasajes. Trae: pasaporte con validez amplia, documentación de la visa, certificado del seguro, recetas médicas (con carta del médico, traducida) y tu blazer con pines para intercambiar. Prepárate para el calor y para el frío de las ciudades de montaña, que sorprende.</p>
+          <p>Confirma tus fechas de viaje con tu club anfitrión y con la coordinación de inbounds antes de comprar los pasajes. Trae: pasaporte con validez amplia, documentación de la visa, certificado del seguro, recetas médicas (con carta del médico, traducida) y tu blazer con pines para intercambiar. Prepárate para el calor y para el frío de las ciudades de montaña, que sorprende. En la primera noche, repasa con tu familia anfitriona las <a href="docs/first-night-questions-en-pt.pdf" target="_blank" rel="noopener">preguntas para la primera noche</a> (en inglés y portugués).</p>
         </article>
         <article class="cartao">
           <div class="cartao-icone"><svg aria-hidden="true"><use href="#i-doc"/></svg></div>
           <h3>Documentos: visa y CRNM</h3>
-          <p>Entras a Brasil con visa de intercambio estudiantil tramitada antes del viaje. Al llegar, debes registrarte en la Policía Federal para obtener tu CRNM (Cédula de Registro Migratorio Nacional) dentro del plazo legal. Tu club anfitrión y tu consejero te acompañarán: no lo harás solo. Lista detallada de documentos: <span class="pendente">lista de documentos del inbound, a confirmar</span>.</p>
+          <p>Entras a Brasil con visa de intercambio estudiantil tramitada antes del viaje. Al llegar, debes registrarte en la Policía Federal para obtener tu CRNM (Cédula de Registro Migratorio Nacional) dentro de los 90 días posteriores a tu llegada. Tu club anfitrión y tu consejero te acompañarán: no lo harás solo. Los documentos de la visa los prepara en Brasil tu club anfitrión y se envían a tu distrito de origen: consulta la <a href="docs/abij-kit-documentos-inbound-2025.pdf" target="_blank" rel="noopener">lista del kit de documentos</a> de la ABIJ, la Asociación Brasileña de Intercambio de Jóvenes (febrero de 2025, en portugués).</p>
         </article>
         <article class="cartao">
           <div class="cartao-icone"><svg aria-hidden="true"><use href="#i-livro"/></svg></div>
@@ -3166,12 +3212,12 @@ h2.titulo-longo{font-size:clamp(1.9rem,1.2rem + 2.4vw,3rem);line-height:1.05}
         <article class="cartao">
           <div class="cartao-icone"><svg aria-hidden="true"><use href="#i-aviao"/></svg></div>
           <h3>Antes de chegar</h3>
-          <p>Confirme as datas de viagem com o clube anfitrião e a coordenação de inbounds antes de emitir as passagens. Traga: passaporte com validade folgada, documentação do visto, certificado do seguro, receitas médicas (com carta do médico, traduzida) e o blazer com broches para trocar. Prepare-se para o calor e para o frio das cidades serranas, que surpreende.</p>
+          <p>Confirme as datas de viagem com o clube anfitrião e a coordenação de inbounds antes de emitir as passagens. Traga: passaporte com validade folgada, documentação do visto, certificado do seguro, receitas médicas (com carta do médico, traduzida) e o blazer com broches para trocar. Prepare-se para o calor e para o frio das cidades serranas, que surpreende. Na primeira noite, converse com a família anfitriã usando as <a href="docs/first-night-questions-en-pt.pdf" target="_blank" rel="noopener">perguntas para a primeira noite</a> (em inglês e português).</p>
         </article>
         <article class="cartao">
           <div class="cartao-icone"><svg aria-hidden="true"><use href="#i-doc"/></svg></div>
           <h3>Documentos: visto e CRNM</h3>
-          <p>Você entra no Brasil com visto de intercâmbio estudantil emitido antes da viagem. Depois de chegar, precisa se registrar na Polícia Federal para obter a CRNM (Carteira de Registro Nacional Migratório) dentro do prazo legal. O clube anfitrião e o conselheiro acompanham você: ninguém faz isso sozinho. Lista detalhada: <span class="pendente">lista de documentos do inbound, a confirmar</span>.</p>
+          <p>Você entra no Brasil com visto de intercâmbio estudantil emitido antes da viagem. Depois de chegar, precisa se registrar na Polícia Federal para obter a CRNM (Carteira de Registro Nacional Migratório) em até 90 dias depois da chegada. O clube anfitrião e o conselheiro acompanham você: ninguém faz isso sozinho. Os documentos do visto são preparados aqui pelo clube anfitrião e enviados ao seu distrito de origem: veja o <a href="docs/abij-kit-documentos-inbound-2025.pdf" target="_blank" rel="noopener">kit de documentos do inbound</a> da ABIJ, a Associação Brasileira de Intercâmbio de Jovens (fevereiro de 2025).</p>
         </article>
         <article class="cartao">
           <div class="cartao-icone"><svg aria-hidden="true"><use href="#i-livro"/></svg></div>
@@ -3370,11 +3416,19 @@ h2.titulo-longo{font-size:clamp(1.9rem,1.2rem + 2.4vw,3rem);line-height:1.05}
           </div>
         </div>
         <div class="doc-cartao">
-          <div class="doc-icone"><svg width="22" height="22" aria-hidden="true"><use href="#i-doc"/></svg></div>
+          <div class="doc-icone"><svg width="22" height="22" aria-hidden="true"><use href="#i-escudo"/></svg></div>
           <div class="doc-corpo">
-            <h3>Rotary Youth Protection Guide</h3>
-            <p class="legenda">Guia oficial de proteção à juventude do Rotary International.</p>
-            <div class="doc-meta"><span class="selo selo-azul">Rotary International</span><span>Disponível no site do RI</span></div>
+            <h3>Guia de Proteção a Jovens (775-PT)</h3>
+            <p class="legenda">Guia oficial do Rotary International com as diretrizes para programas distritais de proteção a jovens. Edição 2020, em português.</p>
+            <div class="doc-meta"><span class="selo selo-azul">Rotary International</span><span>PDF · 911 KB · 50 páginas</span><a href="docs/ri-775-guia-protecao-jovens.pdf" target="_blank" rel="noopener">Baixar</a></div>
+          </div>
+        </div>
+        <div class="doc-cartao">
+          <div class="doc-icone"><svg width="22" height="22" aria-hidden="true"><use href="#i-coracao"/></svg></div>
+          <div class="doc-corpo">
+            <h3>Apoio a participantes LGBTQ+</h3>
+            <p class="legenda">Guia de diversidade, equidade e inclusão do Rotary International para o Intercâmbio de Jovens, em português.</p>
+            <div class="doc-meta"><span class="selo selo-azul">Rotary International</span><span>PDF · 110 KB · 15 páginas</span><a href="docs/ri-dei-apoio-participantes-lgbtq.pdf" target="_blank" rel="noopener">Baixar</a></div>
           </div>
         </div>
       </div>
@@ -3498,6 +3552,25 @@ h2.titulo-longo{font-size:clamp(1.9rem,1.2rem + 2.4vw,3rem);line-height:1.05}
         <li class="etapa" data-status="futura"><span class="etapa-numero" aria-hidden="true">7</span><h3>Passagem e autorização de viagem</h3><p>A família compra a passagem de ida e volta, com validade de 1 ano, nas datas e aeroportos definidos pelo distrito anfitrião; o Rotary não participa da compra. Para viajar sem os pais, o menor de idade precisa de autorização de viagem internacional assinada pelos responsáveis: confira as regras com o cartório.</p></li>
       </ol>
       <p class="legenda" style="margin-top:var(--esp-5)">Edital 007, itens A.7, A.8 e B.4; Regulamento do D4571, itens 5.1, 8.2 a 8.6.</p>
+      <h3 style="font-size:var(--fs-xl);margin:var(--esp-7) 0 var(--esp-4)">Manuais do Rotary para ler em família</h3>
+      <div class="grade grade-2">
+        <div class="doc-cartao">
+          <div class="doc-icone"><svg width="22" height="22" aria-hidden="true"><use href="#i-livro"/></svg></div>
+          <div class="doc-corpo">
+            <h3>Guia para o Estudante de Intercâmbio (752-PT)</h3>
+            <p class="legenda">Guia oficial do Rotary para quem vai fazer intercâmbio: preparação, vida com as famílias anfitriãs e choque cultural. Edição 2009, em português.</p>
+            <div class="doc-meta"><span class="selo selo-azul">Rotary International</span><span>PDF · 468 KB · 21 páginas</span><a href="docs/ri-752-guia-estudante-intercambio.pdf" target="_blank" rel="noopener">Baixar</a></div>
+          </div>
+        </div>
+        <div class="doc-cartao">
+          <div class="doc-icone"><svg width="22" height="22" aria-hidden="true"><use href="#i-livro"/></svg></div>
+          <div class="doc-corpo">
+            <h3>Manual do Intercâmbio de Jovens (746-PT)</h3>
+            <p class="legenda">Manual do Rotary International para os líderes de distrito e de clube: como o programa é organizado e as regras que todos seguem. Edição 2018, em português.</p>
+            <div class="doc-meta"><span class="selo selo-azul">Rotary International</span><span>PDF · 2,3 MB · 46 páginas</span><a href="docs/ri-746-manual-intercambio-jovens.pdf" target="_blank" rel="noopener">Baixar</a></div>
+          </div>
+        </div>
+      </div>
     </div>
   </div>
 
@@ -3620,15 +3693,122 @@ h2.titulo-longo{font-size:clamp(1.9rem,1.2rem + 2.4vw,3rem);line-height:1.05}
         <div class="doc-cartao"><div class="doc-icone"><svg width="22" height="22" aria-hidden="true"><use href="#i-doc"/></svg></div><div class="doc-corpo"><h3>Termo de compromisso do clube patrocinador</h3><p class="legenda">Compromissos do Rotary Club que apresenta o candidato.</p><div class="doc-meta"><span class="selo selo-historico">Ciclo 2025/26</span><span>DOCX · 37 KB</span><a href="docs/5-termo-compromisso-clube-patrocinador.docx" target="_blank" rel="noopener">Baixar</a></div></div></div>
         <div class="doc-cartao"><div class="doc-icone"><svg width="22" height="22" aria-hidden="true"><use href="#i-doc"/></svg></div><div class="doc-corpo"><h3>Instruções do processo de seleção</h3><p class="legenda">Passo a passo operacional do processo seletivo do PIJ.</p><div class="doc-meta"><span class="selo selo-historico">Ciclo 2025/26</span><span>DOCX · 35 KB</span><a href="docs/1-instrucoes-processo-selecao.docx" target="_blank" rel="noopener">Baixar</a></div></div></div>
         <div class="doc-cartao"><div class="doc-icone"><svg width="22" height="22" aria-hidden="true"><use href="#i-doc"/></svg></div><div class="doc-corpo"><h3>Autorização de uso de imagem</h3><div class="doc-meta"><span class="selo selo-contorno">A publicar</span><span><span class="pendente">arquivo do ciclo, a confirmar</span></span></div></div></div>
-        <div class="doc-cartao"><div class="doc-icone"><svg width="22" height="22" aria-hidden="true"><use href="#i-doc"/></svg></div><div class="doc-corpo"><h3>Application Form (RI, em inglês)</h3><p class="legenda">Preenchido pelos aprovados na etapa 7 do processo.</p><div class="doc-meta"><span class="selo selo-azul">Rotary International</span></div></div></div>
+        <div class="doc-cartao">
+          <div class="doc-icone"><svg width="22" height="22" aria-hidden="true"><use href="#i-doc"/></svg></div>
+          <div class="doc-corpo">
+            <h3>Application Form 2026, Longa Duração</h3>
+            <p class="legenda">Versão com instruções e aviso de privacidade em português; o formulário é preenchido em inglês pelos aprovados na etapa 7, quando a Comissão orientar. É ela que define assinaturas e para onde enviar.</p>
+            <div class="doc-meta"><span class="selo selo-vigente">Modelo 2026</span><span>PDF · 2,0 MB · 35 páginas</span><a href="docs/application-longa-duracao-2026-pt.pdf" target="_blank" rel="noopener">Baixar</a></div>
+          </div>
+        </div>
+        <div class="doc-cartao">
+          <div class="doc-icone"><svg width="22" height="22" aria-hidden="true"><use href="#i-doc"/></svg></div>
+          <div class="doc-corpo">
+            <h3>Application Form 2026, Longa Duração (em inglês)</h3>
+            <p class="legenda">A mesma application, com todas as páginas em inglês.</p>
+            <div class="doc-meta"><span class="selo selo-vigente">Modelo 2026</span><span>PDF · 1,8 MB · 34 páginas</span><a href="docs/application-longa-duracao-2026-en.pdf" target="_blank" rel="noopener">Baixar</a></div>
+          </div>
+        </div>
+        <div class="doc-cartao">
+          <div class="doc-icone"><svg width="22" height="22" aria-hidden="true"><use href="#i-lupa-doc"/></svg></div>
+          <div class="doc-corpo">
+            <h3>Dicas para preencher a application</h3>
+            <p class="legenda">Student Tips: passo a passo do preenchimento na tela e das assinaturas. Atualizado em julho de 2026, em inglês.</p>
+            <div class="doc-meta"><span class="selo selo-azul">Rotary International</span><span>PDF · 343 KB · 7 páginas</span><a href="docs/application-dicas-student-tips-2026.pdf" target="_blank" rel="noopener">Baixar</a></div>
+          </div>
+        </div>
+        <div class="doc-cartao">
+          <div class="doc-icone"><svg width="22" height="22" aria-hidden="true"><use href="#i-doc"/></svg></div>
+          <div class="doc-corpo">
+            <h3>Formulário STEP Família a Família 2026</h3>
+            <p class="legenda">Application da Curta Duração, em inglês. O oficial de intercâmbio do clube ou do distrito completa o campo do distrito de envio antes de você preencher.</p>
+            <div class="doc-meta"><span class="selo selo-vigente">Modelo 2026</span><span>PDF · 1,0 MB · 15 páginas</span><a href="docs/step-familia-a-familia-2026.pdf" target="_blank" rel="noopener">Baixar</a></div>
+          </div>
+        </div>
+        <div class="doc-cartao">
+          <div class="doc-icone"><svg width="22" height="22" aria-hidden="true"><use href="#i-doc"/></svg></div>
+          <div class="doc-corpo">
+            <h3>Formulário STEP Camp 2026</h3>
+            <p class="legenda">Application para camps, em inglês. A inscrição é enviada pelo distrito ao organizador do camp.</p>
+            <div class="doc-meta"><span class="selo selo-vigente">Modelo 2026</span><span>PDF · 706 KB · 9 páginas</span><a href="docs/step-camp-2026.pdf" target="_blank" rel="noopener">Baixar</a></div>
+          </div>
+        </div>
       </div>
 
-      <h2 style="font-size:var(--fs-xl);margin-bottom:var(--esp-4)">Manuais e guias</h2>
+      <h2 style="font-size:var(--fs-xl);margin-bottom:var(--esp-4)">Manuais, guias e relatórios</h2>
       <div class="grade grade-2" style="margin-bottom:var(--esp-7)">
-        <div class="doc-cartao"><div class="doc-icone"><svg width="22" height="22" aria-hidden="true"><use href="#i-livro"/></svg></div><div class="doc-corpo"><h3>Guia para o Estudante (752-PT)</h3><p class="legenda">Guia oficial do Rotary para intercambistas, em português.</p><div class="doc-meta"><span class="selo selo-azul">Rotary International</span></div></div></div>
-        <div class="doc-cartao"><div class="doc-icone"><svg width="22" height="22" aria-hidden="true"><use href="#i-livro"/></svg></div><div class="doc-corpo"><h3>Youth Exchange Handbook</h3><p class="legenda">Manual do programa para distritos e clubes.</p><div class="doc-meta"><span class="selo selo-azul">Rotary International</span></div></div></div>
-        <div class="doc-cartao"><div class="doc-icone"><svg width="22" height="22" aria-hidden="true"><use href="#i-escudo"/></svg></div><div class="doc-corpo"><h3>Rotary Youth Protection Guide</h3><p class="legenda">Guia de proteção à juventude.</p><div class="doc-meta"><span class="selo selo-azul">Rotary International</span></div></div></div>
-        <div class="doc-cartao"><div class="doc-icone"><svg width="22" height="22" aria-hidden="true"><use href="#i-livro"/></svg></div><div class="doc-corpo"><h3>Guia da família anfitriã do D4571</h3><div class="doc-meta"><span class="selo selo-contorno">A publicar</span><span><span class="pendente">material a produzir</span></span></div></div></div>
+        <div class="doc-cartao">
+          <div class="doc-icone"><svg width="22" height="22" aria-hidden="true"><use href="#i-livro"/></svg></div>
+          <div class="doc-corpo">
+            <h3>Guia para o Estudante de Intercâmbio (752-PT)</h3>
+            <p class="legenda">Guia oficial do Rotary para quem vai fazer intercâmbio: preparação, vida com as famílias anfitriãs e choque cultural. Edição 2009, em português.</p>
+            <div class="doc-meta"><span class="selo selo-azul">Rotary International</span><span>PDF · 468 KB · 21 páginas</span><a href="docs/ri-752-guia-estudante-intercambio.pdf" target="_blank" rel="noopener">Baixar</a></div>
+          </div>
+        </div>
+        <div class="doc-cartao">
+          <div class="doc-icone"><svg width="22" height="22" aria-hidden="true"><use href="#i-livro"/></svg></div>
+          <div class="doc-corpo">
+            <h3>Manual do Intercâmbio de Jovens (746-PT)</h3>
+            <p class="legenda">Manual do Rotary International para os líderes de distrito e de clube: como o programa é organizado e as regras que todos seguem. Edição 2018, em português.</p>
+            <div class="doc-meta"><span class="selo selo-azul">Rotary International</span><span>PDF · 2,3 MB · 46 páginas</span><a href="docs/ri-746-manual-intercambio-jovens.pdf" target="_blank" rel="noopener">Baixar</a></div>
+          </div>
+        </div>
+        <div class="doc-cartao">
+          <div class="doc-icone"><svg width="22" height="22" aria-hidden="true"><use href="#i-escudo"/></svg></div>
+          <div class="doc-corpo">
+            <h3>Guia de Proteção a Jovens (775-PT)</h3>
+            <p class="legenda">Guia oficial do Rotary International com as diretrizes para programas distritais de proteção a jovens. Edição 2020, em português.</p>
+            <div class="doc-meta"><span class="selo selo-azul">Rotary International</span><span>PDF · 911 KB · 50 páginas</span><a href="docs/ri-775-guia-protecao-jovens.pdf" target="_blank" rel="noopener">Baixar</a></div>
+          </div>
+        </div>
+        <div class="doc-cartao">
+          <div class="doc-icone"><svg width="22" height="22" aria-hidden="true"><use href="#i-casa"/></svg></div>
+          <div class="doc-corpo">
+            <h3>Guia para as Famílias Anfitriãs (749-PT)</h3>
+            <p class="legenda">Material oficial do Rotary International em português, usado enquanto o guia do Distrito 4571 está em revisão. Edição 2009.</p>
+            <div class="doc-meta"><span class="selo selo-azul">Rotary International</span><span class="selo selo-contorno">Provisório</span><span>PDF · 542 KB · 18 páginas</span><a href="docs/ri-749-guia-familias-anfitrias.pdf" target="_blank" rel="noopener">Baixar</a></div>
+          </div>
+        </div>
+        <div class="doc-cartao">
+          <div class="doc-icone"><svg width="22" height="22" aria-hidden="true"><use href="#i-coracao"/></svg></div>
+          <div class="doc-corpo">
+            <h3>Apoio a participantes LGBTQ+</h3>
+            <p class="legenda">Guia de diversidade, equidade e inclusão do Rotary International para o Intercâmbio de Jovens, em português.</p>
+            <div class="doc-meta"><span class="selo selo-azul">Rotary International</span><span>PDF · 110 KB · 15 páginas</span><a href="docs/ri-dei-apoio-participantes-lgbtq.pdf" target="_blank" rel="noopener">Baixar</a></div>
+          </div>
+        </div>
+        <div class="doc-cartao">
+          <div class="doc-icone"><svg width="22" height="22" aria-hidden="true"><use href="#i-doc"/></svg></div>
+          <div class="doc-corpo">
+            <h3>Diretrizes de camps da EEMA</h3>
+            <p class="legenda">Regras para camps organizados na Europa, no Mediterrâneo Oriental e na África: participantes, idades, hospedagem, custos e inscrição. Dezembro de 2023, em inglês.</p>
+            <div class="doc-meta"><span class="selo selo-historico">Dez/2023</span><span>PDF · 427 KB · 3 páginas</span><a href="docs/eema-diretrizes-camps-2023.pdf" target="_blank" rel="noopener">Baixar</a></div>
+          </div>
+        </div>
+        <div class="doc-cartao">
+          <div class="doc-icone"><svg width="22" height="22" aria-hidden="true"><use href="#i-doc"/></svg></div>
+          <div class="doc-corpo">
+            <h3>Kit de documentos do inbound (ABIJ)</h3>
+            <p class="legenda">Como montar os documentos de visto do intercambista que vem para o Brasil, da Associação Brasileira de Intercâmbio de Jovens. Fevereiro de 2025.</p>
+            <div class="doc-meta"><span class="selo selo-historico">Fev/2025</span><span>PDF · 519 KB · 12 páginas</span><a href="docs/abij-kit-documentos-inbound-2025.pdf" target="_blank" rel="noopener">Baixar</a></div>
+          </div>
+        </div>
+        <div class="doc-cartao">
+          <div class="doc-icone"><svg width="22" height="22" aria-hidden="true"><use href="#i-chat"/></svg></div>
+          <div class="doc-corpo">
+            <h3>First Night Questions</h3>
+            <p class="legenda">Perguntas para a primeira noite do intercambista com a família anfitriã, em inglês e português.</p>
+            <div class="doc-meta"><span class="selo selo-azul">Rotary International</span><span>PDF · 130 KB · 6 páginas</span><a href="docs/first-night-questions-en-pt.pdf" target="_blank" rel="noopener">Baixar</a></div>
+          </div>
+        </div>
+        <div class="doc-cartao">
+          <div class="doc-icone"><svg width="22" height="22" aria-hidden="true"><use href="#i-doc"/></svg></div>
+          <div class="doc-corpo">
+            <h3>Relatório Anual 2024-25 do Intercâmbio de Jovens</h3>
+            <p class="legenda">Relatório do Rotary International sobre o programa no mundo, em português.</p>
+            <div class="doc-meta"><span class="selo selo-azul">Rotary International</span><span>PDF · 9,4 MB · 28 páginas</span><a href="docs/ri-relatorio-anual-intercambio-2024-25.pdf" target="_blank" rel="noopener">Baixar</a></div>
+          </div>
+        </div>
       </div>
 
       <h2 style="font-size:var(--fs-xl);margin-bottom:var(--esp-4)">Histórico e retificações</h2>
@@ -3909,7 +4089,7 @@ h2.titulo-longo{font-size:clamp(1.9rem,1.2rem + 2.4vw,3rem);line-height:1.05}
       <p>Contato: (12) 3621-9440 · WhatsApp (12) 98155-2955 · <span class="pendente">e-mail institucional a confirmar</span></p>
       <details class="creditos-fotos" style="font-size:var(--fs-xs)">
         <summary style="cursor:pointer">Créditos das fotos</summary>
-        <p style="margin-top:var(--esp-2);max-width:none">Fotos ilustrativas do Unsplash, de uso livre pela licença Unsplash, a substituir por fotos do distrito com termo de autorização. Autores: Alex Lujan, Cameron Cox, Pim de Boer, Agustin Diaz Gargiulo, gustavo nacht, Luke Porter, nika tchokhonelidze, National Cancer Institute, Sidral Mundet, Brelyn Bashrum, Naassom Azevedo, Markus McKay, Mathias Reding, Su San Lee, Timothée Geenens, Tapio Haaja, Pretty Pink, Ana Carolina, Samuel Nascimento da Silva e The Tampa Bay Estuary Program. Lista completa com links em assets/fotos/CREDITOS.md.</p>
+        <p style="margin-top:var(--esp-2);max-width:none">Fotos ilustrativas do Unsplash, de uso livre pela licença Unsplash, a substituir por fotos do distrito com termo de autorização. Autores: Alex Lujan, Cameron Cox, Pim de Boer, Agustin Diaz Gargiulo, gustavo nacht, Luke Porter, nika tchokhonelidze, National Cancer Institute, Sidral Mundet, Brelyn Bashrum, Naassom Azevedo, Markus McKay, Mathias Reding, Pretty Pink, LARAM, Thomas Tucker, William Zhang, Umberto di Capua, Ana Carolina, Samuel Nascimento da Silva e The Tampa Bay Estuary Program. Lista completa com links em assets/fotos/CREDITOS.md.</p>
       </details>
     </div>
   </div>
@@ -4062,15 +4242,13 @@ DADOS.noticias = [
     fotoDesc:'Roda de conversa entre famílias' }
 ];
 
-/* Grade de países — ILUSTRATIVA. A lista oficial de parceiros do D4571 é
-   pendência de conteúdo (não publicar esta grade como fato). */
-DADOS.paisesExemplo = [
-  { nome:'Alemanha', idioma:'alemão' }, { nome:'França', idioma:'francês' },
-  { nome:'Itália', idioma:'italiano' }, { nome:'Bélgica', idioma:'francês, neerlandês ou alemão' },
-  { nome:'Dinamarca', idioma:'dinamarquês' }, { nome:'Finlândia', idioma:'finlandês e sueco' },
-  { nome:'Estados Unidos', idioma:'inglês' }, { nome:'Canadá', idioma:'inglês e francês' },
+/* Países parceiros informados pela coordenação do programa em 13/12/2026.
+   As vagas de cada ciclo saem no edital. */
+DADOS.paises = [
+  { nome:'Alemanha', idioma:'alemão' }, { nome:'Itália', idioma:'italiano' },
   { nome:'México', idioma:'espanhol' }, { nome:'Taiwan', idioma:'mandarim' },
-  { nome:'Japão', idioma:'japonês' }, { nome:'Índia', idioma:'hindi, inglês e línguas locais' }
+  { nome:'França', idioma:'francês' }, { nome:'República Tcheca', idioma:'tcheco' },
+  { nome:'Romênia', idioma:'romeno' }
 ];
 
 /* Etapas do processo seletivo (ordem oficial de referência) */
@@ -4742,8 +4920,9 @@ function renderNoticias(){
 function renderPaises(){
   const grade = $('#grade-paises');
   if (!grade) return;
-  grade.innerHTML = DADOS.paisesExemplo.map(p=>`
-    <li class="pais-item"><span class="pais-nome">${esc(p.nome)}</span><span class="pais-idioma">${esc(p.idioma)}</span></li>`).join('');
+  grade.innerHTML = DADOS.paises.map(p=>`
+    <li class="pais-item"><span class="pais-nome">${esc(p.nome)}</span><span class="pais-idioma">${esc(p.idioma)}</span></li>`).join('')
+    + '<li class="pais-item"><span class="pais-nome">Entre outros</span><span class="pais-idioma">conforme o edital</span></li>';
 }
 
 function initRede(){

@@ -39,7 +39,9 @@ A avaliação do estudo de UX e a lista do que já foi aplicado estão em
 ## Dados que só a Comissão pode fornecer
 
 - Composição dos R$ 16.500 de custos fixos (o edital não detalha).
-- Lista de países e distritos parceiros do ciclo.
+- Vagas por país do ciclo. A lista de países parceiros chegou da coordenação
+  em 13/12/2026 (Alemanha, Itália, México, Taiwan, França, República Tcheca e
+  Romênia, entre outros) e já está no site.
 - Quantos jovens o distrito envia e recebe por ano.
 - Datas do próximo ciclo, da Curta Duração e dos Camps.
 - Status de certificação do distrito no ano rotário vigente.
@@ -79,7 +81,13 @@ A avaliação do estudo de UX e a lista do que já foi aplicado estão em
 
 - Valores do próximo ciclo. O site publica, como referência, os do Edital 007
   (2025/26): inscrição de R$ 1.000 e custos fixos de R$ 16.500 em até 6 vezes.
-- Lista oficial de países parceiros e vagas do ciclo (grade atual ilustrativa).
+- Número de vagas por país do ciclo.
+- **Application Form 2026 da Longa Duração.** Publicada como modelo (versão com
+  instruções em português e versão em inglês, mais as dicas de preenchimento).
+  A capa ainda diz "THIS FORM IS NOT YET PREPARED FOR APPLICANT USE": o
+  distrito precisa preencher o quadro "Submit completed application to", as
+  instruções de devolução e o número do distrito, e mandar a versão preparada
+  para substituir a do site.
 - Datas de cada uma das 10 etapas do processo seletivo.
 - Edital do ciclo vigente em PDF. Os documentos de 2025/26 estão em `docs/`:
   Edital 007 (LTEP), Edital 008 (Jovem Destaque), errata de 17/08/2025,
@@ -94,11 +102,13 @@ A avaliação do estudo de UX e a lista do que já foi aplicado estão em
 ## Quero hospedar
 
 - Prazo de resposta da coordenação de famílias anfitriãs.
-- Guia da família anfitriã do D4571 (material a produzir).
+- Guia da família anfitriã do D4571, em revisão pelo distrito. Até lá o site
+  usa o guia do RI (749-PT, edição 2009) como provisório.
 
 ## Inbounds
 
-- Checklist detalhado de documentos do inbound (visto e CRNM).
+- Feito: kit de documentos do inbound da ABIJ (fev/2025) e perguntas para a
+  primeira noite (First Night Questions) publicados nas três línguas da página.
 - Nome e contato 24 h da coordenação de inbounds.
 - Guia de boas-vindas em PDF.
 
@@ -118,13 +128,17 @@ A avaliação do estudo de UX e a lista do que já foi aplicado estão em
 
 - Nome e contato direto do Representante Distrital de Proteção aos Jovens (o
   botão "Canal de proteção" do rodapé já leva ao bloco de denúncia).
-- Política Distrital de Proteção à Juventude em PDF.
+- Política Distrital de Proteção à Juventude em PDF. Já publicados: Guia de
+  Proteção a Jovens do RI (775-PT, edição 2020) e guia de apoio a
+  participantes LGBTQ+.
 - Conferir a redação oficial em português da Declaração de Conduta (o site usa
   tradução de referência, sinalizada como tal).
 
 ## Documentos
 
-- Manuais próprios do distrito e autorização de imagem do ciclo.
+- Manuais próprios do distrito (em revisão) e autorização de imagem do ciclo.
+- Os guias do RI 752-PT (estudante) e 749-PT (famílias anfitriãs) publicados
+  são de 2009: conferir se existe edição mais nova em português.
 - Acervo de editais anteriores.
 
 ## Privacidade e LGPD
@@ -139,6 +153,18 @@ A avaliação do estudo de UX e a lista do que já foi aplicado estão em
 - Revisão jurídica do texto completo da política, incluindo o ECA Digital
   (Lei 15.211/2025) e as três autorizações separadas do formulário de interesse.
 - Versão da política em linguagem simples para adolescentes.
+
+## Aguardando decisão (material recebido em dezembro de 2026)
+
+- Publicar também as seções separadas da Application Form ou só a versão
+  completa (hoje: só a completa).
+- Publicar o Mental Health Handbook do RYE (em inglês, feito para oficiais de
+  intercâmbio).
+- Página da equipe com nome e foto de cada função, no modelo do site do
+  Distrito 4760.
+- Página do Intercâmbio Rotário da Amizade com os editais da Austrália e da
+  Croácia (inscrições até 20/01/2027). O edital da Croácia escreve "14 (doze)
+  pessoas, ou 7 (seis) casais": confirmar o número de vagas.
 
 ## Decisões de produto que cabem à Comissão
 

@@ -17,9 +17,10 @@ Fotos ilustrativas do [Unsplash](https://unsplash.com), usadas pela [licença Un
 | `jovens-banco.webp` | Naassom Azevedo | https://unsplash.com/photos/group-of-people-sitting-on-bench-near-trees-duting-daytime-Q_Sei-TqSlc |
 | `alemanha.webp` | Markus McKay | https://unsplash.com/photos/panoramic-view-of-a-historic-european-city-with-a-river-58dSLUrdieo |
 | `franca.webp` | Mathias Reding | https://unsplash.com/photos/white-and-brown-concrete-building-beside-river-under-blue-sky-during-daytime-WOrvdzuPqDM |
-| `japao.webp` | Su San Lee | https://unsplash.com/photos/pagoda-surrounded-by-trees-E_eWwM29wfU |
-| `canada.webp` | Timothée Geenens | https://unsplash.com/photos/white-and-gray-castle-and-buildings-p5XgTYTFEaU |
-| `finlandia.webp` | Tapio Haaja | https://unsplash.com/photos/green-and-yellow-city-tram-I9SWvZ9sO2U |
+| `mexico.webp` | LARAM | https://unsplash.com/photos/angel-of-independence-monument-in-mexico-city--WJ79_wdOlc |
+| `taiwan.webp` | Thomas Tucker | https://unsplash.com/photos/taipei-101-skyscraper-in-taipei-au3CYbd7vCU |
+| `republica-tcheca.webp` | William Zhang | https://unsplash.com/photos/charles-bridge-and-prague-castle-6En4WYsNYXM |
+| `romenia.webp` | Umberto di Capua | https://unsplash.com/photos/brasov-sign-on-a-green-mountain-above-old-city-rooftops-OfRkwL8as_s |
 | `italia.webp` | Pretty Pink | https://unsplash.com/photos/duomo-dome-over-street-in-florence-TJrorizZcPA |
 | `ilhabela.webp` | Ana Carolina | https://unsplash.com/photos/white-boat-on-blue-sea-during-daytime-C881R3PDtI4 |
 | `petropolis.webp` | Samuel Nascimento da Silva | https://unsplash.com/photos/white-and-brown-concrete-church-under-white-clouds-and-blue-sky-during-daytime-JbUfkF7HPJI |
