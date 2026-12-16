@@ -165,10 +165,16 @@ A avaliação do estudo de UX e a lista do que já foi aplicado estão em
 
 ## Intercambistas 2026-27
 
-- Página filha da Longa Duração montada com cartões "a confirmar": falta, para
-  cada outbound e inbound do ano, o primeiro nome e a inicial do sobrenome, o
-  país, o clube e a foto, com autorização de uso de imagem assinada pelos
-  responsáveis. As fotos ainda não foram recebidas.
+- Publicados, com foto e autorização dos responsáveis: 8 outbounds (Alice R.,
+  Helena G., Isa A., Isabela C., Ivan W., Lara D., Laura B. e Laura C.) e a
+  inbound Carissa (Indonésia). Fonte: legendas da coordenação de 13/12/2026.
+- Faltam 3 outbounds e os demais inbounds (nome, país, clube e foto) e o clube
+  anfitrião da Carissa.
+- Fotos de grupo recebidas e não publicadas (outbounds com os banners e grupo
+  no Parque Capivari): confirmar quem aparece e as autorizações de cada um.
+- Conferir o total: a coordenação escreveu que "hoje são 11 outbounds e em
+  janeiro passam a ser 12"; o número pode se referir aos outbounds, com a ida
+  da Lara D. em janeiro, e não aos inbounds.
 
 ## Intercâmbio da Amizade
 

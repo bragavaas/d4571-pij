@@ -25,3 +25,10 @@ Fotos ilustrativas do [Unsplash](https://unsplash.com), usadas pela [licença Un
 | `ilhabela.webp` | Ana Carolina | https://unsplash.com/photos/white-boat-on-blue-sea-during-daytime-C881R3PDtI4 |
 | `petropolis.webp` | Samuel Nascimento da Silva | https://unsplash.com/photos/white-and-brown-concrete-church-under-white-clouds-and-blue-sky-during-daytime-JbUfkF7HPJI |
 | `voluntarios.webp` | The Tampa Bay Estuary Program | https://unsplash.com/photos/a-group-of-people-standing-next-to-a-river-CxL29J-aM5E |
+
+## Fotos dos intercambistas 2026-27
+
+As fotos em `intercambistas/` são do acervo da coordenação do Intercâmbio de
+Jovens do Distrito 4571, publicadas com autorização de uso de imagem assinada
+pelos responsáveis. Foram recortadas para mostrar só o intercambista e salvas
+sem metadados.
