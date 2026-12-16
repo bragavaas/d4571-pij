@@ -163,6 +163,13 @@ A avaliação do estudo de UX e a lista do que já foi aplicado estão em
 - Publicar o Mental Health Handbook do RYE (em inglês, feito para oficiais de
   intercâmbio).
 
+## Intercambistas 2026-27
+
+- Página filha da Longa Duração montada com cartões "a confirmar": falta, para
+  cada outbound e inbound do ano, o primeiro nome e a inicial do sobrenome, o
+  país, o clube e a foto, com autorização de uso de imagem assinada pelos
+  responsáveis. As fotos ainda não foram recebidas.
+
 ## Intercâmbio da Amizade
 
 - Número de vagas da Croácia. O edital escreve "14 (doze) pessoas, ou 7 (seis)
