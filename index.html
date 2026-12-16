@@ -1105,6 +1105,14 @@ h2.titulo-condensado{font-size:clamp(2.5rem,1.4rem + 4vw,4.5rem)}
 .equipe-nome{font-weight:var(--peso-semi);font-size:1.05rem;margin:0}
 .equipe-info{list-style:none;padding:0;margin:0;font-size:.9rem}
 .equipe-info li{padding:.1rem 0}
+.secoes-app{margin-top:var(--esp-4);border:1px solid var(--cor-borda);background:var(--branco)}
+.secoes-app summary{cursor:pointer;padding:var(--esp-3) var(--esp-4);font-weight:var(--peso-semi);color:var(--rotary-royal-blue)}
+.secoes-app[open] summary{border-bottom:1px solid var(--cor-borda)}
+.secoes-app>.legenda{padding:var(--esp-3) var(--esp-4) 0;margin:0}
+.secoes-app ol{list-style:none;margin:0;padding:var(--esp-2) var(--esp-4) var(--esp-3)}
+.secoes-app li{display:flex;flex-wrap:wrap;justify-content:space-between;gap:var(--esp-1) var(--esp-4);padding:var(--esp-2) 0;border-bottom:1px solid var(--cor-borda);font-size:.92rem}
+.secoes-app li:last-child{border-bottom:0}
+.secoes-links{display:flex;flex-wrap:wrap;gap:var(--esp-1) var(--esp-4)}
 /* Menu principal com Documentos: itens mais justos; abaixo de 1180px, "Proteção" sem "à Juventude" (o nome completo fica no aria-label) */
 @media (min-width:1024px){.nav-principal>ul{gap:0}.nav-item>a,.nav-item>button{padding:.55rem .5rem}.nav-principal .legenda{display:none}}
 @media (min-width:1024px) and (max-width:1179px){.nav-extra{display:none}}
@@ -1395,6 +1403,7 @@ h2.titulo-longo{font-size:clamp(1.9rem,1.2rem + 2.4vw,3rem);line-height:1.05}
             <li><a href="#programas-step" data-rota-link>Curta Duração: Família a Família (STEP)</a></li>
             <li><a href="#programas-camps" data-rota-link>Camps internacionais</a></li>
             <li><a href="#programas-ngse" data-rota-link>Novas Gerações (NGSE)</a></li>
+            <li><a href="#amizade" data-rota-link>Intercâmbio da Amizade (adultos)</a></li>
           </ul>
         </li>
         <li class="nav-item">
@@ -1474,6 +1483,7 @@ h2.titulo-longo{font-size:clamp(1.9rem,1.2rem + 2.4vw,3rem);line-height:1.05}
             <li><a href="#programas-step" data-rota-link>Curta Duração (STEP)</a></li>
             <li><a href="#programas-camps" data-rota-link>Camps internacionais</a></li>
             <li><a href="#programas-ngse" data-rota-link>Novas Gerações (NGSE)</a></li>
+            <li><a href="#amizade" data-rota-link>Intercâmbio da Amizade (adultos)</a></li>
           </ul>
         </li>
         <li class="drawer-grupo">
@@ -2033,6 +2043,119 @@ h2.titulo-longo{font-size:clamp(1.9rem,1.2rem + 2.4vw,3rem);line-height:1.05}
 </section>
 
 <!-- ══════════════════════════════════════════════════════════════════════════
+     PÁGINA: INTERCÂMBIO ROTÁRIO DA AMIZADE (editais Austrália e Croácia, 2026-27)
+     ══════════════════════════════════════════════════════════════════════════ -->
+<section class="rota-view" data-rota="amizade" aria-labelledby="amizade-titulo">
+  <div class="pagina-hero">
+    <div class="container">
+      <nav class="trilha" aria-label="Você está em"><a href="#inicio" data-rota-link>Início</a> › <a href="#programas" data-rota-link>Programas</a> › <span aria-current="page">Intercâmbio da Amizade</span></nav>
+      <h1 id="amizade-titulo" class="titulo-condensado titulo-longo">Intercâmbio Rotário da Amizade</h1>
+      <p class="lead">Rotarianos e suas famílias visitam famílias de rotarianos em outro país e depois recebem o grupo de lá. É um programa do Rotary International, aprovado pelo Conselho Diretor em 1988, para adultos: não faz parte do Intercâmbio de Jovens.</p>
+    </div>
+  </div>
+  <nav class="subnav" aria-label="Seções desta página">
+    <div class="container">
+      <ul>
+        <li><a href="#amizade-oportunidades">Oportunidades</a></li>
+        <li><a href="#amizade-quem-pode">Quem pode</a></li>
+        <li><a href="#amizade-inscricao">Como se inscrever</a></li>
+        <li><a href="#amizade-custos">Custos</a></li>
+        <li><a href="#amizade-editais">Editais</a></li>
+      </ul>
+    </div>
+  </nav>
+  <div class="secao" id="amizade-oportunidades">
+    <div class="container">
+      <div class="aviso aviso-info" style="margin-bottom:var(--esp-6)"><p><strong>Inscrições de 1º de dezembro de 2026 a 20 de janeiro de 2027</strong>, até as 23h59, por ordem de chegada dos e-mails. Resultado em 20 de fevereiro de 2027.</p></div>
+      <div class="cabecalho-secao">
+        <h2 class="titulo-condensado">Oportunidades 2027</h2>
+      </div>
+      <div class="tabela-scroll">
+        <table class="tabela-modalidades">
+          <caption class="sr-only">Intercâmbios da Amizade abertos no Distrito 4571</caption>
+          <thead><tr><th scope="col">Destino</th><th scope="col">Distrito parceiro</th><th scope="col">Vagas</th><th scope="col">Viagem do grupo brasileiro</th><th scope="col">Visita do grupo ao Brasil</th><th scope="col">Edital</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Austrália</th><td data-rotulo="Distrito parceiro">9660</td><td data-rotulo="Vagas">8 pessoas ou 4 casais</td><td data-rotulo="Viagem do grupo brasileiro">Setembro de 2027</td><td data-rotulo="Visita do grupo ao Brasil">Já aconteceu, em setembro de 2026</td><td data-rotulo="Edital"><a href="docs/amizade-2027-australia.pdf" target="_blank" rel="noopener">PDF, 217 KB</a></td></tr>
+            <tr><th scope="row">Croácia</th><td data-rotulo="Distrito parceiro">1913</td><td data-rotulo="Vagas"><span class="pendente">a confirmar com a comissão</span></td><td data-rotulo="Viagem do grupo brasileiro">Segunda quinzena de setembro de 2027</td><td data-rotulo="Visita do grupo ao Brasil">16 a 29 de abril de 2027</td><td data-rotulo="Edital"><a href="docs/amizade-2027-croacia.pdf" target="_blank" rel="noopener">PDF, 243 KB</a></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="legenda" style="margin-top:var(--esp-3)">O número de vagas para a Croácia será confirmado pela comissão. As datas das viagens são acertadas entre os coordenadores dos dois distritos, com o grupo.</p>
+    </div>
+  </div>
+  <div class="secao secao-alt" id="amizade-quem-pode">
+    <div class="container">
+      <div class="cabecalho-secao">
+        <h2 class="titulo-condensado">Quem pode participar</h2>
+      </div>
+      <ul class="doc-lista">
+          <li>Rotarianos e rotarianas do Distrito 4571, cônjuges e amigos de rotarianos.</li>
+          <li>Associados das Casas da Amizade e do Rotaract.</li>
+          <li>Associados do Interact, só se viajarem acompanhados dos pais.</li>
+          <li>No intercâmbio com a Austrália, rotarianos de outros distritos podem se inscrever, mas só entram depois que as vagas do Distrito 4571 forem preenchidas.</li>
+      </ul>
+      <p style="margin-top:var(--esp-4)">O líder do grupo é escolhido entre os selecionados, considerando o inglês, o conhecimento e a experiência rotária e a liderança. Ele prepara o grupo e faz a ligação com o distrito anfitrião durante a viagem.</p>
+    </div>
+  </div>
+  <div class="secao" id="amizade-inscricao">
+    <div class="container">
+      <div class="cabecalho-secao">
+        <h2 class="titulo-condensado">Como se inscrever</h2>
+      </div>
+      <ol class="doc-lista">
+          <li>Leia o edital do destino escolhido.</li>
+          <li>Preencha a ficha de inscrição, que está no anexo 1 do edital.</li>
+          <li>Envie a ficha por e-mail para <a href="mailto:d4571rfe@gmail.com">d4571rfe@gmail.com</a>, com CPF, RG, comprovante de endereço e os dados do passaporte, se já tiver. Para a Croácia, o edital pede cópia para o e-mail da coordenadora, indicado no próprio edital.</li>
+          <li>A classificação segue a data e a hora de chegada do e-mail. Quem passar do número de vagas fica na lista de espera e é chamado se alguém desistir.</li>
+          <li>O resultado sai em 20 de fevereiro de 2027. Cabe recurso por e-mail em até 2 dias depois da homologação das inscrições e do resultado.</li>
+      </ol>
+      <p style="margin-top:var(--esp-4)">Coordenação: Comissão Distrital de Intercâmbio Rotário da Amizade, presidida por Alcione M. Giannico de A. Viana.</p>
+    </div>
+  </div>
+  <div class="secao secao-alt" id="amizade-custos">
+    <div class="container">
+      <div class="cabecalho-secao">
+        <h2 class="titulo-condensado">Custos e compromissos</h2>
+      </div>
+      <ul class="doc-lista">
+          <li>Taxa administrativa de R$ 600,00, por depósito ou pix, até 30 de maio de 2027.</li>
+          <li>Passagem aérea de ida e volta, seguro saúde e de acidentes pessoais aprovado pelo Rotary International (cobrindo um dia a mais na volta), passaporte, visto e vacinas.</li>
+          <li>Kit do grupo, com camisetas, crachás, chaveiros e flâmula do distrito, pago pelo grupo que viaja.</li>
+          <li>No destino, os anfitriões pagam hospedagem e alimentação, menos os passeios fora da agenda. Passeios turísticos internos ficam por conta de cada participante.</li>
+          <li>Reciprocidade: quem participa, com o seu clube, se compromete a receber o grupo estrangeiro no Distrito 4571, com transporte, alimentação e hospedagem. A visita do grupo croata está prevista para 16 a 29 de abril de 2027.</li>
+          <li>Para a Croácia, a orientação do Programa de Intercâmbio da Amizade do Rotary International é obrigatória antes da viagem.</li>
+      </ul>
+    </div>
+  </div>
+  <div class="secao" id="amizade-editais">
+    <div class="container">
+      <div class="cabecalho-secao">
+        <h2 class="titulo-condensado">Editais</h2>
+        <p class="lead">Em caso de diferença entre esta página e o edital, vale o edital.</p>
+      </div>
+      <div class="grade grade-2">
+        <div class="doc-cartao">
+          <div class="doc-icone"><svg width="22" height="22" aria-hidden="true"><use href="#i-doc"/></svg></div>
+          <div class="doc-corpo">
+            <h3>Edital do Intercâmbio da Amizade: Austrália (Distrito 9660)</h3>
+            <p class="legenda">Regras, vagas, custos e prazos, com a ficha de inscrição no anexo 1.</p>
+            <div class="doc-meta"><span class="selo selo-vigente">Inscrições até 20/01/2027</span><span>PDF · 217 KB · 6 páginas</span><a href="docs/amizade-2027-australia.pdf" target="_blank" rel="noopener">Baixar</a></div>
+          </div>
+        </div>
+        <div class="doc-cartao">
+          <div class="doc-icone"><svg width="22" height="22" aria-hidden="true"><use href="#i-doc"/></svg></div>
+          <div class="doc-corpo">
+            <h3>Edital do Intercâmbio da Amizade: Croácia (Distrito 1913)</h3>
+            <p class="legenda">Regras, vagas, custos e prazos, com a ficha de inscrição no anexo 1.</p>
+            <div class="doc-meta"><span class="selo selo-vigente">Inscrições até 20/01/2027</span><span>PDF · 243 KB · 6 páginas</span><a href="docs/amizade-2027-croacia.pdf" target="_blank" rel="noopener">Baixar</a></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════════════════════════════════════
      PÁGINA: PROGRAMAS
      ══════════════════════════════════════════════════════════════════════════ -->
 <section class="rota-view" data-rota="programas" aria-labelledby="programas-titulo">
@@ -2077,6 +2200,27 @@ h2.titulo-longo{font-size:clamp(1.9rem,1.2rem + 2.4vw,3rem);line-height:1.05}
                 <div class="doc-meta"><span class="selo selo-vigente">Modelo 2026</span><a href="docs/application-longa-duracao-2026-pt.pdf" target="_blank" rel="noopener">Com instruções em português (PDF, 2,0 MB)</a><a href="docs/application-longa-duracao-2026-en.pdf" target="_blank" rel="noopener">Em inglês (PDF, 1,8 MB)</a><a href="docs/application-dicas-student-tips-2026.pdf" target="_blank" rel="noopener">Dicas de preenchimento (PDF, 343 KB)</a></div>
               </div>
             </div>
+            <details class="secoes-app">
+              <summary>Application por seções, para preencher por partes (15 arquivos)</summary>
+              <p class="legenda">O formulário completo continua sendo a opção principal. As seções servem para quem preenche por partes: a C-1 vai ao médico, a D ao dentista e a H-1 à escola. Onde há duas versões, use a de assinatura digital só se a Comissão pedir assinaturas eletrônicas.</p>
+              <ol>
+                <li><span>Capa</span><span class="secoes-links"><a href="docs/application-lt-2026-secoes/capa.pdf" target="_blank" rel="noopener">PDF, 153 KB</a></span></li>
+                <li><span>Instruções de preenchimento</span><span class="secoes-links"><a href="docs/application-lt-2026-secoes/instrucoes.pdf" target="_blank" rel="noopener">PDF, 284 KB</a></span></li>
+                <li><span>Aviso de privacidade</span><span class="secoes-links"><a href="docs/application-lt-2026-secoes/aviso-privacidade.pdf" target="_blank" rel="noopener">PDF, 184 KB</a></span></li>
+                <li><span>Seção A: dados pessoais</span><span class="secoes-links"><a href="docs/application-lt-2026-secoes/secao-a.pdf" target="_blank" rel="noopener">PDF, 495 KB</a></span></li>
+                <li><span>Seção B: cartas e fotos</span><span class="secoes-links"><a href="docs/application-lt-2026-secoes/secao-b.pdf" target="_blank" rel="noopener">PDF, 568 KB</a></span></li>
+                <li><span>Seção C-1: histórico médico e exame, com o médico</span><span class="secoes-links"><a href="docs/application-lt-2026-secoes/secao-c1.pdf" target="_blank" rel="noopener">Para imprimir, 972 KB</a><a href="docs/application-lt-2026-secoes/secao-c1-assinatura-digital.pdf" target="_blank" rel="noopener">Assinatura digital, 974 KB</a></span></li>
+                <li><span>Seção C-2: carteira de vacinação</span><span class="secoes-links"><a href="docs/application-lt-2026-secoes/secao-c2.pdf" target="_blank" rel="noopener">PDF, 222 KB</a></span></li>
+                <li><span>Seção D: saúde bucal, com o dentista</span><span class="secoes-links"><a href="docs/application-lt-2026-secoes/secao-d.pdf" target="_blank" rel="noopener">PDF, 439 KB</a></span></li>
+                <li><span>Seção E: aprovação do clube patrocinador</span><span class="secoes-links"><a href="docs/application-lt-2026-secoes/secao-e.pdf" target="_blank" rel="noopener">Para imprimir, 327 KB</a><a href="docs/application-lt-2026-secoes/secao-e-assinatura-digital.pdf" target="_blank" rel="noopener">Assinatura digital, 328 KB</a></span></li>
+                <li><span>Seção F: Guarantee Form, preenchida no país anfitrião</span><span class="secoes-links"><a href="docs/application-lt-2026-secoes/secao-f.pdf" target="_blank" rel="noopener">Para imprimir, 313 KB</a><a href="docs/application-lt-2026-secoes/secao-f-assinatura-digital.pdf" target="_blank" rel="noopener">Assinatura digital, 353 KB</a></span></li>
+                <li><span>Seção G: regras, declarações e autorizações</span><span class="secoes-links"><a href="docs/application-lt-2026-secoes/secao-g.pdf" target="_blank" rel="noopener">Para imprimir, 497 KB</a><a href="docs/application-lt-2026-secoes/secao-g-assinatura-digital.pdf" target="_blank" rel="noopener">Assinatura digital, 508 KB</a></span></li>
+                <li><span>Seção H-1: referência da escola</span><span class="secoes-links"><a href="docs/application-lt-2026-secoes/secao-h1.pdf" target="_blank" rel="noopener">Para imprimir, 494 KB</a><a href="docs/application-lt-2026-secoes/secao-h1-assinatura-digital.pdf" target="_blank" rel="noopener">Assinatura digital, 494 KB</a></span></li>
+                <li><span>Seção H-2: histórico escolar</span><span class="secoes-links"><a href="docs/application-lt-2026-secoes/secao-h2.pdf" target="_blank" rel="noopener">PDF, 225 KB</a></span></li>
+                <li><span>Seção P: passaporte ou certidão de nascimento</span><span class="secoes-links"><a href="docs/application-lt-2026-secoes/secao-p.pdf" target="_blank" rel="noopener">PDF, 178 KB</a></span></li>
+                <li><span>Seção Z: checklist da application</span><span class="secoes-links"><a href="docs/application-lt-2026-secoes/secao-z.pdf" target="_blank" rel="noopener">PDF, 434 KB</a></span></li>
+              </ol>
+            </details>
           </div>
           <div class="hero-ctas" style="margin-top:var(--esp-5);margin-bottom:0">
             <a class="botao botao-primario" href="#quero-ir" data-rota-link>Quero ir de Longa Duração</a>
@@ -2188,6 +2332,12 @@ h2.titulo-longo{font-size:clamp(1.9rem,1.2rem + 2.4vw,3rem);line-height:1.05}
           </div>
         </div>
       </div>
+    </div>
+  </div>
+  <!-- ─── PROGRAMAS · AMIZADE ─────────────────────────────────────────────── -->
+  <div class="secao" id="programas-amizade">
+    <div class="container">
+      <div class="aviso aviso-info"><p><strong>Para rotarianos e famílias:</strong> o Intercâmbio Rotário da Amizade leva grupos de adultos a outros países e recebe os grupos de lá. Inscrições para Austrália e Croácia até 20 de janeiro de 2027. <a href="#amizade" data-rota-link>Conheça o Intercâmbio da Amizade</a></p></div>
     </div>
   </div>
 </section>
@@ -3866,6 +4016,7 @@ h2.titulo-longo{font-size:clamp(1.9rem,1.2rem + 2.4vw,3rem);line-height:1.05}
         <li><a href="#documentos-edital">Edital e regulamento</a></li>
         <li><a href="#documentos-applications">Applications</a></li>
         <li><a href="#documentos-fichas">Fichas do distrito</a></li>
+        <li><a href="#documentos-amizade">Amizade</a></li>
         <li><a href="#documentos-manuais">Manuais e guias</a></li>
         <li><a href="#documentos-historico">Histórico</a></li>
         <li><a href="#documentos-biblioteca">Biblioteca</a></li>
@@ -3938,6 +4089,27 @@ h2.titulo-longo{font-size:clamp(1.9rem,1.2rem + 2.4vw,3rem);line-height:1.05}
           </div>
         </div>
       </div>
+      <details class="secoes-app" style="margin-bottom:var(--esp-7)">
+        <summary>Application por seções, para preencher por partes (15 arquivos)</summary>
+        <p class="legenda">O formulário completo continua sendo a opção principal. As seções servem para quem preenche por partes: a C-1 vai ao médico, a D ao dentista e a H-1 à escola. Onde há duas versões, use a de assinatura digital só se a Comissão pedir assinaturas eletrônicas.</p>
+        <ol>
+          <li><span>Capa</span><span class="secoes-links"><a href="docs/application-lt-2026-secoes/capa.pdf" target="_blank" rel="noopener">PDF, 153 KB</a></span></li>
+          <li><span>Instruções de preenchimento</span><span class="secoes-links"><a href="docs/application-lt-2026-secoes/instrucoes.pdf" target="_blank" rel="noopener">PDF, 284 KB</a></span></li>
+          <li><span>Aviso de privacidade</span><span class="secoes-links"><a href="docs/application-lt-2026-secoes/aviso-privacidade.pdf" target="_blank" rel="noopener">PDF, 184 KB</a></span></li>
+          <li><span>Seção A: dados pessoais</span><span class="secoes-links"><a href="docs/application-lt-2026-secoes/secao-a.pdf" target="_blank" rel="noopener">PDF, 495 KB</a></span></li>
+          <li><span>Seção B: cartas e fotos</span><span class="secoes-links"><a href="docs/application-lt-2026-secoes/secao-b.pdf" target="_blank" rel="noopener">PDF, 568 KB</a></span></li>
+          <li><span>Seção C-1: histórico médico e exame, com o médico</span><span class="secoes-links"><a href="docs/application-lt-2026-secoes/secao-c1.pdf" target="_blank" rel="noopener">Para imprimir, 972 KB</a><a href="docs/application-lt-2026-secoes/secao-c1-assinatura-digital.pdf" target="_blank" rel="noopener">Assinatura digital, 974 KB</a></span></li>
+          <li><span>Seção C-2: carteira de vacinação</span><span class="secoes-links"><a href="docs/application-lt-2026-secoes/secao-c2.pdf" target="_blank" rel="noopener">PDF, 222 KB</a></span></li>
+          <li><span>Seção D: saúde bucal, com o dentista</span><span class="secoes-links"><a href="docs/application-lt-2026-secoes/secao-d.pdf" target="_blank" rel="noopener">PDF, 439 KB</a></span></li>
+          <li><span>Seção E: aprovação do clube patrocinador</span><span class="secoes-links"><a href="docs/application-lt-2026-secoes/secao-e.pdf" target="_blank" rel="noopener">Para imprimir, 327 KB</a><a href="docs/application-lt-2026-secoes/secao-e-assinatura-digital.pdf" target="_blank" rel="noopener">Assinatura digital, 328 KB</a></span></li>
+          <li><span>Seção F: Guarantee Form, preenchida no país anfitrião</span><span class="secoes-links"><a href="docs/application-lt-2026-secoes/secao-f.pdf" target="_blank" rel="noopener">Para imprimir, 313 KB</a><a href="docs/application-lt-2026-secoes/secao-f-assinatura-digital.pdf" target="_blank" rel="noopener">Assinatura digital, 353 KB</a></span></li>
+          <li><span>Seção G: regras, declarações e autorizações</span><span class="secoes-links"><a href="docs/application-lt-2026-secoes/secao-g.pdf" target="_blank" rel="noopener">Para imprimir, 497 KB</a><a href="docs/application-lt-2026-secoes/secao-g-assinatura-digital.pdf" target="_blank" rel="noopener">Assinatura digital, 508 KB</a></span></li>
+          <li><span>Seção H-1: referência da escola</span><span class="secoes-links"><a href="docs/application-lt-2026-secoes/secao-h1.pdf" target="_blank" rel="noopener">Para imprimir, 494 KB</a><a href="docs/application-lt-2026-secoes/secao-h1-assinatura-digital.pdf" target="_blank" rel="noopener">Assinatura digital, 494 KB</a></span></li>
+          <li><span>Seção H-2: histórico escolar</span><span class="secoes-links"><a href="docs/application-lt-2026-secoes/secao-h2.pdf" target="_blank" rel="noopener">PDF, 225 KB</a></span></li>
+          <li><span>Seção P: passaporte ou certidão de nascimento</span><span class="secoes-links"><a href="docs/application-lt-2026-secoes/secao-p.pdf" target="_blank" rel="noopener">PDF, 178 KB</a></span></li>
+          <li><span>Seção Z: checklist da application</span><span class="secoes-links"><a href="docs/application-lt-2026-secoes/secao-z.pdf" target="_blank" rel="noopener">PDF, 434 KB</a></span></li>
+        </ol>
+      </details>
 
       <h2 id="documentos-fichas" style="font-size:var(--fs-xl);margin-bottom:var(--esp-4)">Fichas e termos do distrito</h2>
       <div class="grade grade-2" style="margin-bottom:var(--esp-7)">
@@ -3947,6 +4119,27 @@ h2.titulo-longo{font-size:clamp(1.9rem,1.2rem + 2.4vw,3rem);line-height:1.05}
         <div class="doc-cartao"><div class="doc-icone"><svg width="22" height="22" aria-hidden="true"><use href="#i-doc"/></svg></div><div class="doc-corpo"><h3>Termo de compromisso do clube patrocinador</h3><p class="legenda">Compromissos do Rotary Club que apresenta o candidato.</p><div class="doc-meta"><span class="selo selo-historico">Ciclo 2025/26</span><span>DOCX · 37 KB</span><a href="docs/5-termo-compromisso-clube-patrocinador.docx" target="_blank" rel="noopener">Baixar</a></div></div></div>
         <div class="doc-cartao"><div class="doc-icone"><svg width="22" height="22" aria-hidden="true"><use href="#i-doc"/></svg></div><div class="doc-corpo"><h3>Instruções do processo de seleção</h3><p class="legenda">Passo a passo operacional do processo seletivo do PIJ.</p><div class="doc-meta"><span class="selo selo-historico">Ciclo 2025/26</span><span>DOCX · 35 KB</span><a href="docs/1-instrucoes-processo-selecao.docx" target="_blank" rel="noopener">Baixar</a></div></div></div>
         <div class="doc-cartao"><div class="doc-icone"><svg width="22" height="22" aria-hidden="true"><use href="#i-doc"/></svg></div><div class="doc-corpo"><h3>Autorização de uso de imagem</h3><div class="doc-meta"><span class="selo selo-contorno">A publicar</span><span><span class="pendente">arquivo do ciclo, a confirmar</span></span></div></div></div>
+      </div>
+
+      <h2 id="documentos-amizade" style="font-size:var(--fs-xl);margin-bottom:var(--esp-4)">Intercâmbio da Amizade</h2>
+      <p style="margin-bottom:var(--esp-5)">Editais 2026-27 do programa para rotarianos e famílias. Veja a <a href="#amizade" data-rota-link>página do Intercâmbio da Amizade</a>.</p>
+      <div class="grade grade-2" style="margin-bottom:var(--esp-7)">
+        <div class="doc-cartao">
+          <div class="doc-icone"><svg width="22" height="22" aria-hidden="true"><use href="#i-doc"/></svg></div>
+          <div class="doc-corpo">
+            <h3>Edital do Intercâmbio da Amizade: Austrália (Distrito 9660)</h3>
+            <p class="legenda">Regras, vagas, custos e prazos, com a ficha de inscrição no anexo 1.</p>
+            <div class="doc-meta"><span class="selo selo-vigente">Inscrições até 20/01/2027</span><span>PDF · 217 KB · 6 páginas</span><a href="docs/amizade-2027-australia.pdf" target="_blank" rel="noopener">Baixar</a></div>
+          </div>
+        </div>
+        <div class="doc-cartao">
+          <div class="doc-icone"><svg width="22" height="22" aria-hidden="true"><use href="#i-doc"/></svg></div>
+          <div class="doc-corpo">
+            <h3>Edital do Intercâmbio da Amizade: Croácia (Distrito 1913)</h3>
+            <p class="legenda">Regras, vagas, custos e prazos, com a ficha de inscrição no anexo 1.</p>
+            <div class="doc-meta"><span class="selo selo-vigente">Inscrições até 20/01/2027</span><span>PDF · 243 KB · 6 páginas</span><a href="docs/amizade-2027-croacia.pdf" target="_blank" rel="noopener">Baixar</a></div>
+          </div>
+        </div>
       </div>
 
       <h2 id="documentos-manuais" style="font-size:var(--fs-xl);margin-bottom:var(--esp-4)">Manuais, guias e relatórios</h2>
@@ -4246,6 +4439,7 @@ h2.titulo-longo{font-size:clamp(1.9rem,1.2rem + 2.4vw,3rem);line-height:1.05}
           <li><a href="#programas-step" data-rota-link>Curta Duração (STEP)</a></li>
           <li><a href="#programas-camps" data-rota-link>Camps</a></li>
           <li><a href="#programas-ngse" data-rota-link>Novas Gerações (NGSE)</a></li>
+          <li><a href="#amizade" data-rota-link>Intercâmbio da Amizade</a></li>
         </ul>
       </nav>
       <nav aria-labelledby="rodape-col-calendario">
@@ -4753,7 +4947,8 @@ const TITULOS = {
   'contato':'Contato | Intercâmbio de Jovens D4571',
   'privacidade':'Política de Privacidade | Intercâmbio de Jovens D4571',
   'pais':'Para pais e responsáveis | Intercâmbio de Jovens D4571',
-  'equipe':'Equipe | Intercâmbio de Jovens D4571'
+  'equipe':'Equipe | Intercâmbio de Jovens D4571',
+  'amizade':'Intercâmbio da Amizade | Rotary Distrito 4571'
 };
 let rotaAtual = { rota:'home', sub:null };
 let primeiraNavegacao = true; /* na abertura da página o foco fica onde o navegador puser */
@@ -4786,7 +4981,7 @@ function navegar(){
     el.classList.remove('nav-ativo');
     if (el.tagName==='A') el.removeAttribute('aria-current');
   });
-  const mapaNav = {'sobre':'menu-sobre','equipe':'menu-sobre','programas':'menu-programas','quero-ir':'menu-queroir','interesse':'menu-queroir','inscricao':'menu-queroir','quero-hospedar':'menu-hospedar','hospedar-formulario':'menu-hospedar','clubes':'menu-clubes'};
+  const mapaNav = {'sobre':'menu-sobre','equipe':'menu-sobre','programas':'menu-programas','amizade':'menu-programas','quero-ir':'menu-queroir','interesse':'menu-queroir','inscricao':'menu-queroir','quero-hospedar':'menu-hospedar','hospedar-formulario':'menu-hospedar','clubes':'menu-clubes'};
   if (mapaNav[alvo.rota]){
     const botao = $(`[aria-controls="${mapaNav[alvo.rota]}"]`);
     if (botao) botao.classList.add('nav-ativo');

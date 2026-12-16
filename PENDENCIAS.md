@@ -160,13 +160,14 @@ A avaliação do estudo de UX e a lista do que já foi aplicado estão em
 
 ## Aguardando decisão (material recebido em dezembro de 2026)
 
-- Publicar também as seções separadas da Application Form ou só a versão
-  completa (hoje: só a completa).
 - Publicar o Mental Health Handbook do RYE (em inglês, feito para oficiais de
   intercâmbio).
-- Página do Intercâmbio Rotário da Amizade com os editais da Austrália e da
-  Croácia (inscrições até 20/01/2027). O edital da Croácia escreve "14 (doze)
-  pessoas, ou 7 (seis) casais": confirmar o número de vagas.
+
+## Intercâmbio da Amizade
+
+- Número de vagas da Croácia. O edital escreve "14 (doze) pessoas, ou 7 (seis)
+  casais"; o site mostra "a confirmar com a comissão".
+- Coordenação da Amizade na página Equipe, se a comissão quiser.
 
 ## Decisões de produto que cabem à Comissão
 
