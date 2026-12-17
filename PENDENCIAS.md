@@ -170,8 +170,8 @@ A avaliação do estudo de UX e a lista do que já foi aplicado estão em
   inbound Carissa (Indonésia). Fonte: legendas da coordenação de 13/12/2026.
 - Faltam 3 outbounds e os demais inbounds (nome, país, clube e foto) e o clube
   anfitrião da Carissa.
-- Fotos de grupo recebidas e não publicadas (outbounds com os banners e grupo
-  no Parque Capivari): confirmar quem aparece e as autorizações de cada um.
+- Fotos de grupo publicadas em 17/12/2026 (outbounds com os banners e grupo no
+  Parque Capivari), com a autorização de todos confirmada pelo André.
 - Conferir o total: a coordenação escreveu que "hoje são 11 outbounds e em
   janeiro passam a ser 12"; o número pode se referir aos outbounds, com a ida
   da Lara D. em janeiro, e não aos inbounds.

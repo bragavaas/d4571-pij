@@ -30,5 +30,7 @@ Fotos ilustrativas do [Unsplash](https://unsplash.com), usadas pela [licença Un
 
 As fotos em `intercambistas/` são do acervo da coordenação do Intercâmbio de
 Jovens do Distrito 4571, publicadas com autorização de uso de imagem assinada
-pelos responsáveis. Foram recortadas para mostrar só o intercambista e salvas
-sem metadados.
+pelos responsáveis. Os retratos foram recortados para mostrar só o
+intercambista; as duas fotos de grupo foram publicadas inteiras, com a
+autorização de todos que aparecem confirmada pela coordenação. Todas foram
+salvas sem metadados.

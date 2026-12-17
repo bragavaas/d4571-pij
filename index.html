@@ -1102,6 +1102,11 @@ h2.titulo-condensado{font-size:clamp(2.5rem,1.4rem + 4vw,4.5rem)}
 .equipe-foto svg{width:2.75rem;height:2.75rem}
 .equipe-foto span{font-size:.85rem;color:var(--cor-texto-suave)}
 .equipe-foto-real{aspect-ratio:4/5;margin-bottom:var(--esp-2)}
+.intercambistas-galeria{display:grid;gap:var(--esp-6);grid-template-columns:minmax(0,1fr);align-items:start}
+@media(min-width:900px){.intercambistas-galeria{grid-template-columns:minmax(0,1fr) minmax(0,2fr)}}
+.intercambistas-galeria figure{margin:0}
+.intercambistas-galeria img{display:block;width:100%;height:auto}
+.intercambistas-galeria figcaption{font-size:.9rem;color:var(--cor-texto-suave);margin-top:var(--esp-2)}
 .equipe-funcao{font-family:var(--fonte-display);font-stretch:75%;font-weight:800;text-transform:uppercase;font-size:1.3rem;line-height:1.05;color:var(--rotary-royal-blue);margin:0}
 .equipe-nome{font-weight:var(--peso-semi);font-size:1.05rem;margin:0}
 .equipe-info{list-style:none;padding:0;margin:0;font-size:.9rem}
@@ -2174,6 +2179,7 @@ h2.titulo-longo{font-size:clamp(1.9rem,1.2rem + 2.4vw,3rem);line-height:1.05}
       <ul>
         <li><a href="#intercambistas-outbounds">Outbounds</a></li>
         <li><a href="#intercambistas-inbounds">Inbounds</a></li>
+        <li><a href="#intercambistas-encontros">Encontros do ano</a></li>
       </ul>
     </div>
   </nav>
@@ -2289,6 +2295,18 @@ h2.titulo-longo{font-size:clamp(1.9rem,1.2rem + 2.4vw,3rem);line-height:1.05}
       </ul>
       <p class="legenda" style="margin-top:var(--esp-5)">Um cartão por intercambista, com fotos publicadas com autorização dos responsáveis. Os cartões sem nome: <span class="pendente">a confirmar com a coordenação</span>.</p>
       <p style="margin-top:var(--esp-4)"><a class="link-seta" href="#inbounds" data-rota-link>Guia para os inbounds, em inglês, espanhol e português</a></p>
+    </div>
+  </div>
+  <div class="secao" id="intercambistas-encontros">
+    <div class="container">
+      <div class="cabecalho-secao">
+        <h2 class="titulo-condensado">Encontros do ano</h2>
+        <p class="lead">Momentos dos intercambistas de 2026-27 com o distrito.</p>
+      </div>
+      <div class="intercambistas-galeria">
+        <figure><img src="assets/fotos/intercambistas/grupo-outbounds-banners.webp" alt="Grupo de outbounds de 2026-27, de blazer com pins, entre os banners do Rotary Youth Exchange e do Distrito 4571" width="666" height="888" loading="lazy"><figcaption>Outbounds 2026-27 com os banners do Distrito 4571.</figcaption></figure>
+        <figure><img src="assets/fotos/intercambistas/grupo-parque-capivari.webp" alt="Grupo de intercambistas de blazer numa moldura de bondinho do Parque Capivari" width="666" height="444" loading="lazy"><figcaption>Intercambistas no Parque Capivari, em Campos do Jordão.</figcaption></figure>
+      </div>
     </div>
   </div>
 </section>
