@@ -47,8 +47,8 @@ A avaliação do estudo de UX e a lista do que já foi aplicado estão em
 - Status de certificação do distrito no ano rotário vigente.
 - Lista de clubes certificados do próximo ciclo. A de 2025/26 (29 clubes,
   Edital 007, item 18) já está no site, na busca de clube e na página de Clubes.
-- Regras do D4571 para o NGSE (idade, duração e custos). A application 2026
-  publicada é a da rede NGSE.NET, enviada pela coordenação em 24/08/2026.
+- Edital do NGSE para 2026-27. O site usa o Edital 006 (ciclo 2025-26): 18 a
+  30 anos e R$ 5.000 ao distrito. A duração do estágio não consta no edital.
 - Número oficial de clubes e associados. Comunicados do distrito de novembro
   de 2026 falam em 87 clubes e 1.509 associados; confirmar com a governadoria.
 
@@ -91,7 +91,8 @@ A avaliação do estudo de UX e a lista do que já foi aplicado estão em
   A capa ainda diz "THIS FORM IS NOT YET PREPARED FOR APPLICANT USE": o
   distrito precisa preencher o quadro "Submit completed application to", as
   instruções de devolução e o número do distrito, e mandar a versão preparada
-  para substituir a do site.
+  para substituir a do site. Em 18/12/2026 a coordenação avisou que os
+  endereços de envio virão depois, por conta da lei.
 - Datas de cada uma das 10 etapas do processo seletivo.
 - Edital do ciclo vigente em PDF. Os documentos de 2025/26 estão em `docs/`:
   Edital 007 (LTEP), Edital 008 (Jovem Destaque), errata de 17/08/2025,
@@ -178,8 +179,8 @@ A avaliação do estudo de UX e a lista do que já foi aplicado estão em
 
 ## Intercâmbio da Amizade
 
-- Número de vagas da Croácia. O edital escreve "14 (doze) pessoas, ou 7 (seis)
-  casais"; o site mostra "a confirmar com a comissão".
+- Feito: a coordenação confirmou em 18/12/2026 as 14 vagas da Croácia (14
+  pessoas ou 7 casais).
 - Coordenação da Amizade na página Equipe, se a comissão quiser.
 
 ## Decisões de produto que cabem à Comissão
