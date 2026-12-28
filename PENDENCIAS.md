@@ -163,19 +163,39 @@ A avaliação do estudo de UX e a lista do que já foi aplicado estão em
 
 - Publicar o Mental Health Handbook do RYE (em inglês, feito para oficiais de
   intercâmbio).
+- Relatórios mensais on-line para inbounds, outbounds e oficiais de intercâmbio
+  dos clubes, como no site do Distrito 4521. A Alcione mandou a referência em
+  14/12/2026 e escreveu, sobre o relatório dos oficiais: "Esse é primordial".
 
 ## Intercambistas 2026-27
 
-- Publicados, com foto e autorização dos responsáveis: 8 outbounds (Alice R.,
-  Helena G., Isa A., Isabela C., Ivan W., Lara D., Laura B. e Laura C.) e a
-  inbound Carissa (Indonésia). Fonte: legendas da coordenação de 13/12/2026.
-- Faltam 3 outbounds e os demais inbounds (nome, país, clube e foto) e o clube
-  anfitrião da Carissa.
+- Publicados, com foto e autorização dos responsáveis: os 12 outbounds (Alice R.,
+  Helena G., Isa A., Isabela C., Ivan W., João Pedro V., Lara D., Laura B.,
+  Laura C., Lívia L., Pedro C. e Victor R.) e os 11 inbounds (Carissa R.,
+  Clarissa V., Ginevra G., Hank L., Ivo K., Jasper W., Julian H., Lia F.,
+  Noé L., Rozalie P. e Sara T.), só com o primeiro nome e a inicial do
+  sobrenome. Fonte dos nomes: lista da coordenação de 22/12/2026; países dos
+  inbounds pelos cards de aniversário do RYE. Clubes dos outbounds: legendas da
+  coordenação de 13/12/2026 e de 17/12/2026 (tarefa CLA-259); o da Alice R.
+  confirmado pelo André em 28/12/2026.
+- Retratos: os de Pedro C., João Pedro V. e dos inbounds vieram das fotos que a
+  coordenação reuniu para os cards de aniversário, com a autorização para o site
+  confirmada pelo André em 28/12/2026. O da Lívia L. é um quadro do vídeo dela,
+  porque não há foto individual dela; trocar quando chegar uma.
+- Galeria "No exterior" com 8 fotos dos outbounds, sem outras pessoas
+  identificáveis. Preferir fotos mais formais sempre que possível (pedido do
+  André em 28/12/2026).
+- Total conferido: 12 outbounds; 11 já no exterior e a Lara D. embarca em
+  janeiro de 2027, como a coordenação escreveu.
+- Inbounds: faltam os clubes anfitriões dos 11 e as fotos de Ginevra G.,
+  Jasper W., Julian H. e Noé L. (deles só há selfies ou nenhuma foto).
+- Vídeos: publicados os depoimentos de Pedro C. e Lívia L., com legendas
+  revisadas a partir da transcrição automática (a Lívia L. cita Praga e
+  Taubaté). Os outros 21 vídeos de 17 e 18/12/2026 ficam fora: os de Isabela C.
+  e Ivan W. dizem o sobrenome completo, e vários dizem a cidade onde o
+  intercambista mora.
 - Fotos de grupo publicadas em 17/12/2026 (outbounds com os banners e grupo no
   Parque Capivari), com a autorização de todos confirmada pelo André.
-- Conferir o total: a coordenação escreveu que "hoje são 11 outbounds e em
-  janeiro passam a ser 12"; o número pode se referir aos outbounds, com a ida
-  da Lara D. em janeiro, e não aos inbounds.
 
 ## Intercâmbio da Amizade
 

@@ -1107,6 +1107,14 @@ h2.titulo-condensado{font-size:clamp(2.5rem,1.4rem + 4vw,4.5rem)}
 .intercambistas-galeria figure{margin:0}
 .intercambistas-galeria img{display:block;width:100%;height:auto}
 .intercambistas-galeria figcaption{font-size:.9rem;color:var(--cor-texto-suave);margin-top:var(--esp-2)}
+.galeria-exterior{columns:3 240px;column-gap:var(--esp-5)}
+.galeria-exterior figure{margin:0 0 var(--esp-5);break-inside:avoid}
+.galeria-exterior img{display:block;width:100%;height:auto}
+.galeria-exterior figcaption{font-size:.9rem;color:var(--cor-texto-suave);margin-top:var(--esp-2)}
+.depoimentos-video{display:flex;flex-wrap:wrap;gap:var(--esp-6);align-items:flex-start}
+.depoimentos-video figure{margin:0;flex:0 1 320px}
+.depoimentos-video video{display:block;width:100%;height:auto;background:#000}
+.depoimentos-video figcaption{font-size:.9rem;color:var(--cor-texto-suave);margin-top:var(--esp-2)}
 .equipe-funcao{font-family:var(--fonte-display);font-stretch:75%;font-weight:800;text-transform:uppercase;font-size:1.3rem;line-height:1.05;color:var(--rotary-royal-blue);margin:0}
 .equipe-nome{font-weight:var(--peso-semi);font-size:1.05rem;margin:0}
 .equipe-info{list-style:none;padding:0;margin:0;font-size:.9rem}
@@ -2180,6 +2188,8 @@ h2.titulo-longo{font-size:clamp(1.9rem,1.2rem + 2.4vw,3rem);line-height:1.05}
         <li><a href="#intercambistas-outbounds">Outbounds</a></li>
         <li><a href="#intercambistas-inbounds">Inbounds</a></li>
         <li><a href="#intercambistas-encontros">Encontros do ano</a></li>
+        <li><a href="#intercambistas-exterior">No exterior</a></li>
+        <li><a href="#intercambistas-depoimentos">Depoimentos</a></li>
       </ul>
     </div>
   </nav>
@@ -2187,7 +2197,7 @@ h2.titulo-longo{font-size:clamp(1.9rem,1.2rem + 2.4vw,3rem);line-height:1.05}
     <div class="container">
       <div class="cabecalho-secao">
         <h2 class="titulo-condensado">Outbounds</h2>
-        <p class="lead">Brasileiros do Distrito 4571 no exterior em 2026-27.</p>
+        <p class="lead">Os 12 brasileiros do Distrito 4571 no intercâmbio de Longa Duração de 2026-27. Onze já estão no exterior; a Lara D. embarca para a Austrália em janeiro de 2027.</p>
       </div>
       <div class="aviso aviso-info" style="margin-bottom:var(--esp-6)"><p><strong>Cuidamos da exposição dos jovens.</strong> Publicamos só o primeiro nome e a inicial do sobrenome, o país e o clube. Cada foto entra só com a autorização de uso de imagem assinada pelos responsáveis.</p></div>
       <ul class="equipe-grade">
@@ -2195,7 +2205,7 @@ h2.titulo-longo{font-size:clamp(1.9rem,1.2rem + 2.4vw,3rem);line-height:1.05}
           <figure class="foto equipe-foto-real"><img src="assets/fotos/intercambistas/alice-r-romenia.webp" alt="Alice R., intercambista do Distrito 4571 na Romênia" width="280" height="350" loading="lazy"></figure>
           <h3 class="equipe-funcao">Romênia</h3>
           <p class="equipe-nome">Alice R.</p>
-          <ul class="equipe-info"><li>RC Volta Redonda Leste</li></ul>
+          <ul class="equipe-info"><li>RC Volta Redonda</li></ul>
         </li>
         <li class="equipe-cartao">
           <figure class="foto equipe-foto-real"><img src="assets/fotos/intercambistas/helena-g-alemanha.webp" alt="Helena G., intercambista do Distrito 4571 na Alemanha" width="280" height="350" loading="lazy"></figure>
@@ -2222,6 +2232,12 @@ h2.titulo-longo{font-size:clamp(1.9rem,1.2rem + 2.4vw,3rem);line-height:1.05}
           <ul class="equipe-info"><li>RC Sernambetiba</li></ul>
         </li>
         <li class="equipe-cartao">
+          <figure class="foto equipe-foto-real"><img src="assets/fotos/intercambistas/joao-pedro-v-taiwan.webp" alt="João Pedro V., intercambista do Distrito 4571 em Taiwan" width="280" height="350" loading="lazy"></figure>
+          <h3 class="equipe-funcao">Taiwan</h3>
+          <p class="equipe-nome">João Pedro V.</p>
+          <ul class="equipe-info"><li>RC Jacarepaguá</li></ul>
+        </li>
+        <li class="equipe-cartao">
           <figure class="foto equipe-foto-real"><img src="assets/fotos/intercambistas/lara-d-australia.webp" alt="Lara D., intercambista do Distrito 4571 na Austrália" width="280" height="350" loading="lazy"></figure>
           <h3 class="equipe-funcao">Austrália</h3>
           <p class="equipe-nome">Lara D.</p>
@@ -2240,60 +2256,102 @@ h2.titulo-longo{font-size:clamp(1.9rem,1.2rem + 2.4vw,3rem);line-height:1.05}
           <ul class="equipe-info"><li>RC São José dos Campos Leste</li></ul>
         </li>
         <li class="equipe-cartao">
-          <div class="equipe-foto" role="img" aria-label="Foto a confirmar"><svg aria-hidden="true"><use href="#i-camera"/></svg><span>Foto a confirmar</span></div>
-          <h3 class="equipe-funcao"><span class="pendente">País a confirmar</span></h3>
-          <p class="equipe-nome"><span class="pendente">Nome a confirmar</span></p>
-          <ul class="equipe-info"><li>Rotary Club patrocinador <span class="pendente">a confirmar</span></li></ul>
+          <figure class="foto equipe-foto-real"><img src="assets/fotos/intercambistas/livia-l-tchequia.webp" alt="Lívia L., intercambista do Distrito 4571 na República Tcheca" width="280" height="350" loading="lazy"></figure>
+          <h3 class="equipe-funcao">República Tcheca</h3>
+          <p class="equipe-nome">Lívia L.</p>
+          <ul class="equipe-info"><li>RC Taubaté</li></ul>
         </li>
         <li class="equipe-cartao">
-          <div class="equipe-foto" role="img" aria-label="Foto a confirmar"><svg aria-hidden="true"><use href="#i-camera"/></svg><span>Foto a confirmar</span></div>
-          <h3 class="equipe-funcao"><span class="pendente">País a confirmar</span></h3>
-          <p class="equipe-nome"><span class="pendente">Nome a confirmar</span></p>
-          <ul class="equipe-info"><li>Rotary Club patrocinador <span class="pendente">a confirmar</span></li></ul>
+          <figure class="foto equipe-foto-real"><img src="assets/fotos/intercambistas/pedro-c-suica.webp" alt="Pedro C., intercambista do Distrito 4571 na Suíça" width="280" height="350" loading="lazy"></figure>
+          <h3 class="equipe-funcao">Suíça</h3>
+          <p class="equipe-nome">Pedro C.</p>
+          <ul class="equipe-info"><li>RC Dois Irmãos</li></ul>
         </li>
         <li class="equipe-cartao">
-          <div class="equipe-foto" role="img" aria-label="Foto a confirmar"><svg aria-hidden="true"><use href="#i-camera"/></svg><span>Foto a confirmar</span></div>
-          <h3 class="equipe-funcao"><span class="pendente">País a confirmar</span></h3>
-          <p class="equipe-nome"><span class="pendente">Nome a confirmar</span></p>
-          <ul class="equipe-info"><li>Rotary Club patrocinador <span class="pendente">a confirmar</span></li></ul>
+          <figure class="foto equipe-foto-real"><img src="assets/fotos/intercambistas/victor-r-italia.webp" alt="Victor R., intercambista do Distrito 4571 na Itália" width="280" height="350" loading="lazy"></figure>
+          <h3 class="equipe-funcao">Itália</h3>
+          <p class="equipe-nome">Victor R.</p>
+          <ul class="equipe-info"><li>RC São José dos Campos Leste</li></ul>
         </li>
       </ul>
-      <p class="legenda" style="margin-top:var(--esp-5)">Um cartão por intercambista, com fotos publicadas com autorização dos responsáveis. Os cartões sem nome: <span class="pendente">a confirmar com a coordenação</span>.</p>
+      <p class="legenda" style="margin-top:var(--esp-5)">Um cartão por intercambista, com fotos publicadas com autorização dos responsáveis.</p>
     </div>
   </div>
   <div class="secao secao-alt" id="intercambistas-inbounds">
     <div class="container">
       <div class="cabecalho-secao">
         <h2 class="titulo-condensado">Inbounds</h2>
-        <p class="lead">Estrangeiros que o Distrito 4571 recebe em 2026-27.</p>
+        <p class="lead">Os 11 estrangeiros que o Distrito 4571 recebe em 2026-27.</p>
       </div>
       <ul class="equipe-grade">
         <li class="equipe-cartao">
-          <figure class="foto equipe-foto-real"><img src="assets/fotos/intercambistas/carissa-indonesia.webp" alt="Carissa, intercambista da Indonésia no Distrito 4571" width="185" height="231" loading="lazy"></figure>
+          <figure class="foto equipe-foto-real"><img src="assets/fotos/intercambistas/carissa-r-indonesia.webp" alt="Carissa R., intercambista da Indonésia no Distrito 4571" width="280" height="350" loading="lazy"></figure>
           <h3 class="equipe-funcao">Indonésia</h3>
-          <p class="equipe-nome">Carissa</p>
+          <p class="equipe-nome">Carissa R.</p>
+          <ul class="equipe-info"><li>Rotary Club anfitrião <span class="pendente">a confirmar</span></li></ul>
+        </li>
+        <li class="equipe-cartao">
+          <figure class="foto equipe-foto-real"><img src="assets/fotos/intercambistas/clarissa-v-romenia.webp" alt="Clarissa V., intercambista da Romênia no Distrito 4571" width="280" height="350" loading="lazy"></figure>
+          <h3 class="equipe-funcao">Romênia</h3>
+          <p class="equipe-nome">Clarissa V.</p>
           <ul class="equipe-info"><li>Rotary Club anfitrião <span class="pendente">a confirmar</span></li></ul>
         </li>
         <li class="equipe-cartao">
           <div class="equipe-foto" role="img" aria-label="Foto a confirmar"><svg aria-hidden="true"><use href="#i-camera"/></svg><span>Foto a confirmar</span></div>
-          <h3 class="equipe-funcao"><span class="pendente">País a confirmar</span></h3>
-          <p class="equipe-nome"><span class="pendente">Nome a confirmar</span></p>
+          <h3 class="equipe-funcao">Itália</h3>
+          <p class="equipe-nome">Ginevra G.</p>
+          <ul class="equipe-info"><li>Rotary Club anfitrião <span class="pendente">a confirmar</span></li></ul>
+        </li>
+        <li class="equipe-cartao">
+          <figure class="foto equipe-foto-real"><img src="assets/fotos/intercambistas/hank-l-taiwan.webp" alt="Hank L., intercambista de Taiwan no Distrito 4571" width="280" height="350" loading="lazy"></figure>
+          <h3 class="equipe-funcao">Taiwan</h3>
+          <p class="equipe-nome">Hank L.</p>
+          <ul class="equipe-info"><li>Rotary Club anfitrião <span class="pendente">a confirmar</span></li></ul>
+        </li>
+        <li class="equipe-cartao">
+          <figure class="foto equipe-foto-real"><img src="assets/fotos/intercambistas/ivo-k-suica.webp" alt="Ivo K., intercambista da Suíça no Distrito 4571" width="280" height="350" loading="lazy"></figure>
+          <h3 class="equipe-funcao">Suíça</h3>
+          <p class="equipe-nome">Ivo K.</p>
           <ul class="equipe-info"><li>Rotary Club anfitrião <span class="pendente">a confirmar</span></li></ul>
         </li>
         <li class="equipe-cartao">
           <div class="equipe-foto" role="img" aria-label="Foto a confirmar"><svg aria-hidden="true"><use href="#i-camera"/></svg><span>Foto a confirmar</span></div>
-          <h3 class="equipe-funcao"><span class="pendente">País a confirmar</span></h3>
-          <p class="equipe-nome"><span class="pendente">Nome a confirmar</span></p>
+          <h3 class="equipe-funcao">Alemanha</h3>
+          <p class="equipe-nome">Jasper W.</p>
           <ul class="equipe-info"><li>Rotary Club anfitrião <span class="pendente">a confirmar</span></li></ul>
         </li>
         <li class="equipe-cartao">
           <div class="equipe-foto" role="img" aria-label="Foto a confirmar"><svg aria-hidden="true"><use href="#i-camera"/></svg><span>Foto a confirmar</span></div>
-          <h3 class="equipe-funcao"><span class="pendente">País a confirmar</span></h3>
-          <p class="equipe-nome"><span class="pendente">Nome a confirmar</span></p>
+          <h3 class="equipe-funcao">Taiwan</h3>
+          <p class="equipe-nome">Julian H.</p>
+          <ul class="equipe-info"><li>Rotary Club anfitrião <span class="pendente">a confirmar</span></li></ul>
+        </li>
+        <li class="equipe-cartao">
+          <figure class="foto equipe-foto-real"><img src="assets/fotos/intercambistas/lia-f-alemanha.webp" alt="Lia F., intercambista da Alemanha no Distrito 4571" width="280" height="350" loading="lazy"></figure>
+          <h3 class="equipe-funcao">Alemanha</h3>
+          <p class="equipe-nome">Lia F.</p>
+          <ul class="equipe-info"><li>Rotary Club anfitrião <span class="pendente">a confirmar</span></li></ul>
+        </li>
+        <li class="equipe-cartao">
+          <div class="equipe-foto" role="img" aria-label="Foto a confirmar"><svg aria-hidden="true"><use href="#i-camera"/></svg><span>Foto a confirmar</span></div>
+          <h3 class="equipe-funcao">França</h3>
+          <p class="equipe-nome">Noé L.</p>
+          <ul class="equipe-info"><li>Rotary Club anfitrião <span class="pendente">a confirmar</span></li></ul>
+        </li>
+        <li class="equipe-cartao">
+          <figure class="foto equipe-foto-real"><img src="assets/fotos/intercambistas/rozalie-p-republica-tcheca.webp" alt="Rozalie P., intercambista da República Tcheca no Distrito 4571" width="280" height="350" loading="lazy"></figure>
+          <h3 class="equipe-funcao">República Tcheca</h3>
+          <p class="equipe-nome">Rozalie P.</p>
+          <ul class="equipe-info"><li>Rotary Club anfitrião <span class="pendente">a confirmar</span></li></ul>
+        </li>
+        <li class="equipe-cartao">
+          <figure class="foto equipe-foto-real"><img src="assets/fotos/intercambistas/sara-t-italia.webp" alt="Sara T., intercambista da Itália no Distrito 4571" width="280" height="350" loading="lazy"></figure>
+          <h3 class="equipe-funcao">Itália</h3>
+          <p class="equipe-nome">Sara T.</p>
           <ul class="equipe-info"><li>Rotary Club anfitrião <span class="pendente">a confirmar</span></li></ul>
         </li>
       </ul>
-      <p class="legenda" style="margin-top:var(--esp-5)">Um cartão por intercambista, com fotos publicadas com autorização dos responsáveis. Os cartões sem nome: <span class="pendente">a confirmar com a coordenação</span>.</p>
+      <p class="legenda" style="margin-top:var(--esp-5)">Um cartão por intercambista, com fotos publicadas com autorização dos responsáveis. As demais fotos e os clubes anfitriões: <span class="pendente">a confirmar com a coordenação</span>.</p>
       <p style="margin-top:var(--esp-4)"><a class="link-seta" href="#inbounds" data-rota-link>Guia para os inbounds, em inglês, espanhol e português</a></p>
     </div>
   </div>
@@ -2306,6 +2364,49 @@ h2.titulo-longo{font-size:clamp(1.9rem,1.2rem + 2.4vw,3rem);line-height:1.05}
       <div class="intercambistas-galeria">
         <figure><img src="assets/fotos/intercambistas/grupo-outbounds-banners.webp" alt="Grupo de outbounds de 2026-27, de blazer com pins, entre os banners do Rotary Youth Exchange e do Distrito 4571" width="666" height="888" loading="lazy"><figcaption>Outbounds 2026-27 com os banners do Distrito 4571.</figcaption></figure>
         <figure><img src="assets/fotos/intercambistas/grupo-parque-capivari.webp" alt="Grupo de intercambistas de blazer numa moldura de bondinho do Parque Capivari" width="666" height="444" loading="lazy"><figcaption>Intercambistas no Parque Capivari, em Campos do Jordão.</figcaption></figure>
+      </div>
+    </div>
+  </div>
+  <div class="secao secao-alt" id="intercambistas-exterior">
+    <div class="container">
+      <div class="cabecalho-secao">
+        <h2 class="titulo-condensado">No exterior</h2>
+        <p class="lead">Fotos que os outbounds mandaram dos países onde estão.</p>
+      </div>
+      <div class="galeria-exterior">
+        <figure><img src="assets/fotos/intercambistas/exterior-isa-a-romenia-castelo.webp" alt="Isa A. em frente ao Castelo de Peleș, na Romênia" width="720" height="960" loading="lazy"><figcaption>Isa A. no Castelo de Peleș, Romênia</figcaption></figure>
+        <figure><img src="assets/fotos/intercambistas/exterior-victor-r-laura-c-italia.webp" alt="Victor R. e Laura C., enrolados na bandeira do Brasil, sorriem lado a lado na Itália" width="960" height="773" loading="lazy"><figcaption>Victor R. e Laura C., Itália</figcaption></figure>
+        <figure><img src="assets/fotos/intercambistas/exterior-victor-r-italia-rotary.webp" alt="Victor R. fala ao microfone num encontro do Rotary na Itália, com bandeiras ao fundo" width="960" height="639" loading="lazy"><figcaption>Victor R. num encontro do Rotary, Itália</figcaption></figure>
+        <figure><img src="assets/fotos/intercambistas/exterior-alice-r-romenia-muralha.webp" alt="Alice R. sentada numa muralha de tijolos, na Romênia" width="718" height="960" loading="lazy"><figcaption>Alice R. numa muralha, Romênia</figcaption></figure>
+        <figure><img src="assets/fotos/intercambistas/exterior-livia-l-tchequia-escultura.webp" alt="Escultura espelhada de uma cabeça gigante numa praça da República Tcheca" width="764" height="960" loading="lazy"><figcaption>República Tcheca, foto enviada por Lívia L.</figcaption></figure>
+        <figure><img src="assets/fotos/intercambistas/exterior-laura-c-italia-cidade.webp" alt="Laura C. apoiada num muro, com uma cidade antiga de pedra ao fundo, na Itália" width="960" height="751" loading="lazy"><figcaption>Laura C. num mirante, Itália</figcaption></figure>
+        <figure><img src="assets/fotos/intercambistas/exterior-isa-a-romenia-represa.webp" alt="Represa entre montanhas, com um lago, na Romênia" width="720" height="960" loading="lazy"><figcaption>Romênia, foto enviada por Isa A.</figcaption></figure>
+        <figure><img src="assets/fotos/intercambistas/exterior-alice-r-romenia-ruinas.webp" alt="Alice R. sentada num muro de pedra antigo, com montanhas ao fundo, na Romênia" width="720" height="960" loading="lazy"><figcaption>Alice R. em ruínas nas montanhas, Romênia</figcaption></figure>
+      </div>
+      <p class="legenda" style="margin-top:var(--esp-5)">Publicamos só fotos em que aparece o próprio intercambista, sem outras pessoas identificáveis, com autorização dos responsáveis.</p>
+    </div>
+  </div>
+  <div class="secao" id="intercambistas-depoimentos">
+    <div class="container">
+      <div class="cabecalho-secao">
+        <h2 class="titulo-condensado">Depoimentos</h2>
+        <p class="lead">Recados que os outbounds gravaram em dezembro de 2026, contando como está sendo o intercâmbio. Os vídeos têm legendas em português.</p>
+      </div>
+      <div class="depoimentos-video">
+        <figure>
+          <video controls preload="none" playsinline width="368" height="368" poster="assets/fotos/intercambistas/depoimento-pedro-c-suica.webp">
+            <source src="assets/videos/depoimento-pedro-c-suica.mp4" type="video/mp4">
+            <track kind="captions" src="assets/videos/depoimento-pedro-c-suica.vtt" srclang="pt-BR" label="Português" default>
+          </video>
+          <figcaption>Pedro C., na Suíça (40 s)</figcaption>
+        </figure>
+        <figure>
+          <video controls preload="none" playsinline width="480" height="854" poster="assets/fotos/intercambistas/depoimento-livia-l-tchequia.webp">
+            <source src="assets/videos/depoimento-livia-l-tchequia.mp4" type="video/mp4">
+            <track kind="captions" src="assets/videos/depoimento-livia-l-tchequia.vtt" srclang="pt-BR" label="Português" default>
+          </video>
+          <figcaption>Lívia L., na República Tcheca (43 s)</figcaption>
+        </figure>
       </div>
     </div>
   </div>

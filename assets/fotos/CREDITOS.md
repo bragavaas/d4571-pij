@@ -34,3 +34,14 @@ pelos responsáveis. Os retratos foram recortados para mostrar só o
 intercambista; as duas fotos de grupo foram publicadas inteiras, com a
 autorização de todos que aparecem confirmada pela coordenação. Todas foram
 salvas sem metadados.
+
+Os retratos de Victor R., Pedro C., Lívia L. e João Pedro V., os retratos dos
+inbounds e as fotos da seção "No exterior" vieram da coordenação em dezembro
+de 2026: fotos e vídeos dos próprios intercambistas e as fotos reunidas para
+os cards de aniversário do RYE. O retrato de Lívia L. e as capas dos
+depoimentos são quadros dos vídeos. Só entraram fotos sem outras pessoas
+identificáveis; quando havia alguém na borda, a foto foi recortada.
+
+Os vídeos em `assets/videos/` são depoimentos gravados pelos próprios
+intercambistas, publicados com autorização. As legendas foram revisadas a
+partir de uma transcrição automática, e os vídeos foram salvos sem metadados.
