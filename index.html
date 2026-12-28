@@ -1144,9 +1144,6 @@ dialog.modal-video::backdrop{background:rgba(0,0,0,.85)}
 .h-passos p{font-size:.95rem}
 .h-passos-foto{aspect-ratio:4/5}
 
-.h-modalidades{display:grid;gap:var(--esp-6) var(--esp-5);grid-template-columns:repeat(2,minmax(0,1fr));list-style:none;padding:0}
-@media(min-width:1000px){.h-modalidades{grid-template-columns:repeat(4,minmax(0,1fr))}}
-.h-modalidades .foto{aspect-ratio:3/4}
 
 .h-hospedar{display:grid;background:var(--rotary-royal-blue);color:#fff}
 @media(min-width:960px){.h-hospedar{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
@@ -1242,9 +1239,6 @@ h2.titulo-longo{font-size:clamp(1.9rem,1.2rem + 2.4vw,3rem);line-height:1.05}
 .h-pais a{color:#fff;font-weight:600;text-underline-offset:3px}
 .h-pais a:hover{color:var(--rotary-gold)}
 .h-acoes{display:flex;flex-wrap:wrap;gap:var(--esp-4) var(--esp-5);align-items:center;margin-top:var(--esp-5)}
-.h-nota-18{margin-top:var(--esp-6);font-size:.95rem;max-width:48rem}
-.faixa-noite .h-nota-18 a{color:var(--rotary-powder-blue)}
-@media(min-width:1000px){.h-modalidades{grid-template-columns:repeat(3,minmax(0,1fr))}}
 .doc-grupo{font-weight:700;color:var(--rotary-royal-blue);margin:var(--esp-4) 0 var(--esp-2);font-size:.95rem}
 .doc-lista{font-size:var(--fs-sm);display:flex;flex-direction:column;gap:var(--esp-2);padding-left:1.1rem}
 .lista-certificados{list-style:none;padding:0;display:grid;gap:0 var(--esp-6);grid-template-columns:repeat(auto-fill,minmax(17rem,1fr))}
@@ -1288,6 +1282,47 @@ h2.titulo-longo{font-size:clamp(1.9rem,1.2rem + 2.4vw,3rem);line-height:1.05}
 .rede-item[aria-pressed="true"] .rede-badge{background:var(--rotary-gold);color:#000}
 
 @media(prefers-reduced-motion:reduce){.foto-card img{transition:none}.foto-card:hover img{transform:none}}
+/* Home · seletor de programas: grade de 12 colunas, 8/12 programa em destaque e 4/12 botões */
+.prog-seletor{display:flex;flex-direction:column;gap:var(--esp-5)}
+.prog-lista{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--esp-2)}
+.prog-aba{display:flex;flex-direction:column;justify-content:center;gap:.2rem;min-height:3.5rem;padding:var(--esp-3) var(--esp-4);text-align:left;font:inherit;color:#fff;background:transparent;border:1px solid var(--rotary-charcoal);border-left:4px solid var(--rotary-charcoal);border-radius:var(--raio-sm);cursor:pointer;transition:background var(--transicao),border-color var(--transicao),color var(--transicao)}
+.prog-aba:last-child{grid-column:1/-1}
+.prog-aba:hover{border-color:var(--rotary-powder-blue)}
+.prog-aba-nome{font-family:var(--fonte-display);font-stretch:85%;font-weight:750;font-size:1.15rem;line-height:1.15;text-transform:uppercase;letter-spacing:.01em}
+.prog-aba-meta{font-size:var(--fs-xs);line-height:1.35;color:var(--rotary-smoke)}
+.prog-aba[aria-selected="true"]{background:#fff;color:var(--rotary-royal-blue);border-color:#fff;border-left-color:var(--rotary-gold)}
+.prog-aba[aria-selected="true"] .prog-aba-meta{color:var(--rotary-charcoal)}
+.prog-palco{display:grid;border-radius:var(--raio-md);overflow:hidden}
+.prog-painel{grid-area:1/1;display:flex;flex-direction:column;opacity:0;visibility:hidden;transition:opacity .5s ease,visibility 0s linear .5s}
+.prog-painel.ativo{opacity:1;visibility:visible;transition:opacity .5s ease,visibility 0s}
+.prog-painel figure{margin:0;overflow:hidden;aspect-ratio:3/2;border-radius:var(--raio-md)}
+.prog-painel img{display:block;width:100%;height:100%;object-fit:cover;transform:scale(1.08);transition:transform 1.4s cubic-bezier(.2,.7,.2,1)}
+.prog-painel.ativo img{transform:scale(1)}
+.prog-texto{padding-top:var(--esp-5);transform:translateY(24px);transition:transform .6s cubic-bezier(.2,.7,.2,1) .12s}
+.prog-painel.ativo .prog-texto{transform:none}
+.prog-painel.saindo .prog-texto{transform:translateY(-16px);transition-delay:0s}
+.prog-kicker{font-size:var(--fs-xs);font-weight:var(--peso-semi);letter-spacing:.08em;text-transform:uppercase;color:var(--rotary-gold)}
+.faixa-noite .prog-kicker{color:var(--rotary-gold)}
+.prog-texto h3{font-family:var(--fonte-display);font-stretch:85%;font-weight:800;font-size:clamp(1.8rem,1.4rem + 1.6vw,2.6rem);line-height:1.05;text-transform:uppercase;margin:var(--esp-2) 0 var(--esp-3)}
+.prog-texto p:not(.prog-kicker){max-width:34rem}
+.prog-texto .link-seta{color:#fff;margin-top:var(--esp-4)}
+@media(min-width:700px){
+  .prog-palco{aspect-ratio:16/10;min-height:26rem}
+  .prog-painel{position:relative;justify-content:flex-end}
+  .prog-painel figure{position:absolute;inset:0;aspect-ratio:auto;border-radius:0}
+  .prog-painel::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(0,0,0,.88) 0%,rgba(0,0,0,.55) 42%,rgba(0,0,0,0) 72%);pointer-events:none}
+  .prog-texto{position:relative;z-index:1;padding:var(--esp-6)}
+}
+@media(min-width:1000px){
+  .prog-seletor{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));align-items:stretch}
+  .prog-palco{grid-column:1/span 8;grid-row:1}
+  .prog-lista{grid-column:9/span 4;grid-row:1;display:flex;flex-direction:column}
+  .prog-aba{flex:1}
+}
+@media(prefers-reduced-motion:reduce){
+  .prog-painel,.prog-painel img,.prog-texto{transition:none}
+  .prog-painel img,.prog-texto,.prog-painel.saindo .prog-texto{transform:none}
+}
 </style>
 
 </head>
@@ -1657,15 +1692,65 @@ h2.titulo-longo{font-size:clamp(1.9rem,1.2rem + 2.4vw,3rem);line-height:1.05}
   <div class="secao faixa-noite" id="home-modalidades">
     <div class="container">
       <div class="h-cabecalho">
-        <h2 class="titulo-condensado">Três jeitos<br>de ir</h2>
-        <p>Um ano letivo inteiro, umas férias em família ou um acampamento internacional. Todas as modalidades têm acompanhamento de voluntários no Brasil e no exterior.</p>
+        <h2 class="titulo-condensado">Cinco jeitos<br>de ir</h2>
+        <p>Do ano letivo no exterior ao acampamento de férias, para jovens de 13 a 30 anos, e um programa para rotarianos e suas famílias. Escolha um para ver como funciona.</p>
       </div>
-      <ul class="h-modalidades">
-        <li><a class="foto-card" href="#programas-ltep" data-rota-link><figure class="foto"><img src="assets/fotos/campus.webp" alt="Estudantes caminhando sob um arco de pedra num campus" width="1200" height="801" loading="lazy"></figure><div class="fc-linha"><span class="fc-nome">Longa Duração</span></div><p class="fc-meta">1 ano letivo · 15 a 17 anos e meio</p><p class="fc-desc">Escola local e famílias anfitriãs durante um ano inteiro.</p></a></li>
-        <li><a class="foto-card" href="#programas-step" data-rota-link><figure class="foto"><img src="assets/fotos/mesa-partilha.webp" alt="Mesa farta com várias mãos se servindo" width="1200" height="800" loading="lazy"></figure><div class="fc-linha"><span class="fc-nome">Curta Duração</span></div><p class="fc-meta">4 a 8 semanas · 15 a 18 anos</p><p class="fc-desc">Nas férias, família a família. Depois, é a sua casa que recebe.</p></a></li>
-        <li><a class="foto-card" href="#programas-camps" data-rota-link><figure class="foto"><img src="assets/fotos/trilha-grupo.webp" alt="Grupo de jovens de mochila caminhando numa estrada de terra" width="1200" height="800" loading="lazy"></figure><div class="fc-linha"><span class="fc-nome">Camps</span></div><p class="fc-meta">1 a 3 semanas · 13 a 25 anos</p><p class="fc-desc">Acampamentos com jovens de vários países, em torno de um tema.</p></a></li>
-      </ul>
-      <p class="h-nota-18">Tem 18 anos ou mais? O NGSE, Intercâmbio de Serviço das Novas Gerações, deixou de ser programa oficial do Rotary International em julho de 2024 e pode continuar como iniciativa dos distritos. <a href="#programas-ngse" data-rota-link>Veja a situação no Distrito 4571</a>.</p>
+      <div class="prog-seletor" id="prog-seletor">
+        <div class="prog-lista" role="tablist" aria-label="Programas de intercâmbio">
+          <button type="button" class="prog-aba" role="tab" id="prog-aba-ltep" aria-selected="true" aria-controls="prog-ltep"><span class="prog-aba-nome">Longa Duração</span><span class="prog-aba-meta">1 ano letivo · 15 a 17 anos e meio</span></button>
+          <button type="button" class="prog-aba" role="tab" id="prog-aba-step" aria-selected="false" aria-controls="prog-step" tabindex="-1"><span class="prog-aba-nome">Curta Duração</span><span class="prog-aba-meta">4 a 8 semanas · 15 a 18 anos</span></button>
+          <button type="button" class="prog-aba" role="tab" id="prog-aba-camps" aria-selected="false" aria-controls="prog-camps" tabindex="-1"><span class="prog-aba-nome">Camps</span><span class="prog-aba-meta">1 a 3 semanas · 13 a 25 anos</span></button>
+          <button type="button" class="prog-aba" role="tab" id="prog-aba-ngse" aria-selected="false" aria-controls="prog-ngse" tabindex="-1"><span class="prog-aba-nome">NGSE</span><span class="prog-aba-meta">Serviço das Novas Gerações · 18 a 30 anos</span></button>
+          <button type="button" class="prog-aba" role="tab" id="prog-aba-amizade" aria-selected="false" aria-controls="prog-amizade" tabindex="-1"><span class="prog-aba-nome">Intercâmbio Rotário da Amizade</span><span class="prog-aba-meta">Para rotarianos e suas famílias</span></button>
+        </div>
+        <div class="prog-palco">
+          <div class="prog-painel ativo" role="tabpanel" id="prog-ltep" aria-labelledby="prog-aba-ltep">
+            <figure><img src="assets/fotos/campus.webp" alt="Estudantes caminhando sob um arco de pedra num campus" width="1200" height="801" loading="lazy"></figure>
+            <div class="prog-texto">
+              <p class="prog-kicker">1 ano letivo · 15 a 17 anos e meio</p>
+              <h3>Longa Duração</h3>
+              <p>Um ano letivo inteiro morando com famílias anfitriãs e estudando numa escola local. É a experiência mais profunda que o programa oferece.</p>
+              <a class="link-seta" href="#programas-ltep" data-rota-link>Conheça a Longa Duração</a>
+            </div>
+          </div>
+          <div class="prog-painel" role="tabpanel" id="prog-step" aria-labelledby="prog-aba-step">
+            <figure><img src="assets/fotos/mesa-partilha.webp" alt="Mesa farta com várias mãos se servindo" width="1200" height="800" loading="lazy"></figure>
+            <div class="prog-texto">
+              <p class="prog-kicker">4 a 8 semanas · 15 a 18 anos</p>
+              <h3>Curta Duração</h3>
+              <p>Uma temporada de férias com uma família no exterior, sem escola. Em troca, a sua família recebe o jovem de lá.</p>
+              <a class="link-seta" href="#programas-step" data-rota-link>Conheça a Curta Duração</a>
+            </div>
+          </div>
+          <div class="prog-painel" role="tabpanel" id="prog-camps" aria-labelledby="prog-aba-camps">
+            <figure><img src="assets/fotos/trilha-grupo.webp" alt="Grupo de jovens de mochila caminhando numa estrada de terra" width="1200" height="800" loading="lazy"></figure>
+            <div class="prog-texto">
+              <p class="prog-kicker">1 a 3 semanas · 13 a 25 anos</p>
+              <h3>Camps</h3>
+              <p>Acampamentos que reúnem jovens de vários países em torno de um tema: trilha, vela, música, idioma ou cultura local. Cada edição é única.</p>
+              <a class="link-seta" href="#programas-camps" data-rota-link>Conheça os Camps</a>
+            </div>
+          </div>
+          <div class="prog-painel" role="tabpanel" id="prog-ngse" aria-labelledby="prog-aba-ngse">
+            <figure><img src="assets/fotos/voluntarios.webp" alt="Voluntários trabalhando na margem de um rio" width="1200" height="840" loading="lazy"></figure>
+            <div class="prog-texto">
+              <p class="prog-kicker">Serviço das Novas Gerações · 18 a 30 anos</p>
+              <h3>NGSE</h3>
+              <p>Intercâmbio de Serviço das Novas Gerações: estágio vocacional não remunerado num distrito do Rotary, no exterior ou no Brasil, para universitários, estudantes de cursos técnicos e jovens profissionais.</p>
+              <a class="link-seta" href="#programas-ngse" data-rota-link>Conheça o NGSE</a>
+            </div>
+          </div>
+          <div class="prog-painel" role="tabpanel" id="prog-amizade" aria-labelledby="prog-aba-amizade">
+            <figure><img src="assets/fotos/familia-mesa.webp" alt="Família reunida à mesa do jantar" width="1400" height="933" loading="lazy"></figure>
+            <div class="prog-texto">
+              <p class="prog-kicker">Para rotarianos e suas famílias</p>
+              <h3>Intercâmbio Rotário da Amizade</h3>
+              <p>Rotarianos e suas famílias visitam famílias de rotarianos em outro país e depois recebem o grupo de lá. Em 2027, os destinos são Austrália e Croácia.</p>
+              <a class="link-seta" href="#amizade" data-rota-link>Conheça o Intercâmbio da Amizade</a>
+            </div>
+          </div>
+        </div>
+      </div>
     </div>
   </div>
 
@@ -6188,6 +6273,38 @@ function initFormHospedar(){
    MODAL DE PRIVACIDADE · IDIOMA INBOUNDS
    ══════════════════════════════════════════════════════════════════════════ */
 
+/* Home · seletor de programas (padrão de abas do WAI-ARIA) */
+function initSeletorProgramas(){
+  const raiz = $('#prog-seletor');
+  if (!raiz) return;
+  const abas = $$('[role="tab"]', raiz);
+  const painel = aba => document.getElementById(aba.getAttribute('aria-controls'));
+  const ativar = (aba, focar) => {
+    abas.forEach(a => {
+      const sel = a === aba, p = painel(a);
+      a.setAttribute('aria-selected', String(sel));
+      a.tabIndex = sel ? 0 : -1;
+      if (sel){ p.classList.remove('saindo'); p.classList.add('ativo'); }
+      else if (p.classList.contains('ativo')){ p.classList.remove('ativo'); p.classList.add('saindo'); }
+    });
+    if (focar) aba.focus();
+  };
+  abas.forEach((a, i) => {
+    a.addEventListener('click', () => ativar(a));
+    a.addEventListener('keydown', e => {
+      const n = abas.length;
+      const j = ({ArrowDown:i+1, ArrowRight:i+1, ArrowUp:i-1+n, ArrowLeft:i-1+n, Home:0, End:n-1})[e.key];
+      if (j === undefined) return;
+      e.preventDefault();
+      ativar(abas[j % n], true);
+    });
+    const p = painel(a);
+    p.addEventListener('transitionend', e => {
+      if (e.target === p && e.propertyName === 'opacity' && !p.classList.contains('ativo')) p.classList.remove('saindo');
+    });
+  });
+}
+
 function initModalPrivacidade(){
   const modal = $('#modal-privacidade');
   /* Dentro de formulários, o link da política abre o modal (preserva o
@@ -6283,6 +6400,7 @@ document.addEventListener('DOMContentLoaded', ()=>{
   initWizard();
   initFormHospedar();
   initModalPrivacidade();
+  initSeletorProgramas();
   initLightboxVideos();
   initIdiomaInbounds();
   aplicarEstadoCiclo();
