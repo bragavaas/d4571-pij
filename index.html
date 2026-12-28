@@ -2491,7 +2491,7 @@ h2.titulo-longo{font-size:clamp(1.9rem,1.2rem + 2.4vw,3rem);line-height:1.05}
           <h2 class="titulo-condensado">Longa Duração</h2>
           <p class="lead">Um ano letivo inteiro, cerca de 10 a 11 meses, morando com famílias anfitriãs e estudando em escola local. É a experiência mais profunda que o programa oferece.</p>
           <ul style="margin-top:var(--esp-4);display:flex;flex-direction:column;gap:var(--esp-3);list-style:none;padding:0">
-            <li style="display:flex;gap:var(--esp-3)"><svg width="20" height="20" style="color:var(--rotary-azure);flex:none;margin-top:.2rem" aria-hidden="true"><use href="#i-check"/></svg><span><strong>Idade:</strong> no edital 2025/26, de 15 anos a 17 anos e 6 meses na data do embarque, cursando o Ensino Médio.</span></li>
+            <li style="display:flex;gap:var(--esp-3)"><svg width="20" height="20" style="color:var(--rotary-azure);flex:none;margin-top:.2rem" aria-hidden="true"><use href="#i-check"/></svg><span><strong>Idade:</strong> de 15 anos a 18 anos incompletos na data do embarque, cursando o Ensino Médio.</span></li>
             <li style="display:flex;gap:var(--esp-3)"><svg width="20" height="20" style="color:var(--rotary-azure);flex:none;margin-top:.2rem" aria-hidden="true"><use href="#i-check"/></svg><span><strong>Famílias:</strong> você mora com mais de uma família anfitriã ao longo do ano, em geral três, conforme o distrito anfitrião. Cada mudança é um recomeço que ensina.</span></li>
             <li style="display:flex;gap:var(--esp-3)"><svg width="20" height="20" style="color:var(--rotary-azure);flex:none;margin-top:.2rem" aria-hidden="true"><use href="#i-check"/></svg><span><strong>Escola:</strong> matrícula em escola local, com mensalidade coberta pelo programa no destino.</span></li>
             <li style="display:flex;gap:var(--esp-3)"><svg width="20" height="20" style="color:var(--rotary-azure);flex:none;margin-top:.2rem" aria-hidden="true"><use href="#i-check"/></svg><span><strong>Mesada:</strong> o clube anfitrião paga uma mesada mensal para as suas pequenas despesas.</span></li>
@@ -2700,7 +2700,7 @@ h2.titulo-longo{font-size:clamp(1.9rem,1.2rem + 2.4vw,3rem);line-height:1.05}
     <div class="container">
       <div class="cabecalho-secao">
         <h2 class="titulo-condensado">Quem pode participar</h2>
-        <p class="lead">No último edital publicado (ciclo 2025/26), a Longa Duração exigiu idade mínima de 15 anos e máxima de 17 anos e 6 meses na data do embarque. Alguns distritos parceiros aceitam jovens com 18 anos completos, sem garantia de vaga.</p>
+        <p class="lead">Na Longa Duração, a idade é de 15 anos a 18 anos incompletos na data do embarque. Alguns distritos parceiros aceitam jovens com 18 anos completos, sem garantia de vaga.</p>
       </div>
       <div class="grade grade-2">
         <article class="cartao">
@@ -4921,7 +4921,7 @@ DADOS.faqOutbound = [
   { p:"Quanto custa o intercâmbio pelo Rotary?",
     r:"No ciclo 2025/26, a taxa de inscrição foi de R$ 1.000 e os custos fixos do programa, de R$ 16.500, em até 6 vezes no cartão. A família também paga passagem, seguro (de US$ 800 a US$ 1.600), fundo de emergência (no mínimo US$ 400), passaporte, visto e blazer. Escola, moradia e alimentação no exterior ficam com a rede anfitriã. Os valores do próximo ciclo saem no edital." },
   { p:"Que idade eu preciso ter?",
-    r:"Na Longa Duração, o edital 2025/26 pediu de 15 anos a 17 anos e 6 meses na data do embarque, cursando o Ensino Médio. O regulamento do distrito fala em até 18 anos incompletos, e alguns distritos parceiros aceitam 18 anos completos, sem garantia de vaga. Curta Duração: 15 a 18. Camps: de 13 a 25, conforme o camp. Vale sempre o edital do seu ciclo." },
+    r:"Na Longa Duração, de 15 anos a 18 anos incompletos na data do embarque, cursando o Ensino Médio. Alguns distritos parceiros aceitam 18 anos completos, sem garantia de vaga. Curta Duração: 15 a 18. Camps: de 13 a 25, conforme o camp. Vale sempre o edital do seu ciclo." },
   { p:"Para quais países posso ir?",
     r:"Depende dos acordos do distrito naquele ciclo. A lista oficial de países e vagas é publicada com o edital. Importante: o programa não assegura vaga no exterior: as vagas dependem da disponibilidade oferecida pelos distritos parceiros." },
   { p:"Eu escolho o país?",
@@ -5814,7 +5814,7 @@ function mostrarResumoErros(caixa, listaEl, erros){
 
 /* Faixas etárias por modalidade (referência; a regra final é a do edital) */
 const FAIXAS = {
-  ltep:{min:14,max:17,nome:'Longa Duração',nota:'de 15 anos a 17 anos e 6 meses na data do embarque, que acontece meses depois da inscrição'},
+  ltep:{min:14,max:17,nome:'Longa Duração',nota:'de 15 anos a 18 anos incompletos na data do embarque, que acontece meses depois da inscrição'},
   step:{min:15,max:18,nome:'Curta Duração'},
   camps:{min:13,max:25,nome:'Camps'},
   ngse:{min:18,max:30,nome:'NGSE'}
@@ -5830,7 +5830,7 @@ function checarIdadeModalidade(nasc, modalidade){
     .filter(([k,f])=> idade>=f.min && idade<=f.max)
     .map(([k,f])=> f.nome);
   let msg = faixa.nota
-    ? `Pela data informada, você tem ${idade} anos hoje. Na ${faixa.nome}, o último edital pediu ${faixa.nota} (a regra final é a do edital do seu ciclo).`
+    ? `Pela data informada, você tem ${idade} anos hoje. Na ${faixa.nome}, a idade é ${faixa.nota}.`
     : `Pela data informada, você tem ${idade} anos, e a faixa de referência da modalidade ${faixa.nome} é ${faixa.min} a ${faixa.max} anos (a regra final é a do edital).`;
   msg += alternativas.length
     ? ` Boa notícia: a sua idade se encaixa em ${alternativas.join(' e ')}. Você também pode escolher "Ainda não sei" para receber orientação.`
