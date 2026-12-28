@@ -45,3 +45,9 @@ identificáveis; quando havia alguém na borda, a foto foi recortada.
 Os vídeos em `assets/videos/` são depoimentos gravados pelos próprios
 intercambistas, publicados com autorização. As legendas foram revisadas a
 partir de uma transcrição automática, e os vídeos foram salvos sem metadados.
+
+## Fotos da equipe
+
+As fotos em `equipe/` são retratos dos voluntários da equipe de Intercâmbio do
+Distrito 4571, enviados pela própria equipe para o site em dezembro de 2026.
+Foram recortadas no formato dos cartões e salvas sem metadados.

@@ -74,10 +74,18 @@ A avaliação do estudo de UX e a lista do que já foi aplicado estão em
 
 ## Sobre e Equipe
 
-- Página Equipe montada no modelo da página de equipe do Distrito 4760: falta
-  nome, foto, Rotary Club e profissão de quem ocupa cada uma das 9 funções da
-  comissão e as coordenações de Curta Duração e Camps e do NGSE (gestão
-  2026-27). A página Sobre ainda mostra a Alcione como presidente da comissão:
+- Página Equipe (modelo do Distrito 4760), gestão 2026-27. Publicados em
+  28/12/2026, com dados e fotos enviados pela equipe: Érica Ramos (Coordenação
+  de Inbounds, RC Piquete), Fabiana Yukie Hangae (Coordenação de Outbounds, RC
+  de Jacareí), Andréa Rocha (Secretaria do Intercâmbio, RC Taubaté) e Augusto
+  Santos (Controle Financeiro).
+- Confirmar a grafia do sobrenome da Érica: a legenda diz "Rämos"; o site usa
+  "Ramos". Falta o Rotary Club do Augusto Santos e a profissão dos quatro.
+- Faltam nome, foto, Rotary Club e profissão de Presidência da Comissão,
+  Proteção aos Jovens, Famílias Anfitriãs, Coordenação Médica, Oficiais de
+  Intercâmbio, Assessoria Jurídica, Curta Duração e Camps e NGSE. Os cards de
+  aniversário citam também Solange, Alcione, Iza, Silvia, Edson e Lucia, sem a
+  função. A página Sobre ainda mostra a Alcione como presidente da comissão:
   confirmar para 2026-27.
 - Foto documental da Alcione com intercambistas.
 
