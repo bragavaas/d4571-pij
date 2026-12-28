@@ -1,9 +1,9 @@
 # Lista de pendências de conteúdo do Portal PIJ D4571
 
-Os itens abaixo aparecem no protótipo como conteúdo pendente (sublinhado
-tracejado; no painel do protótipo, a opção "Destacar conteúdo pendente" mostra
-cada um entre colchetes duplos) ou com o rótulo "exemplo ilustrativo". Nada
-deve ir ao ar antes de a Comissão Distrital preencher ou validar cada item.
+Desde 28/12/2026 o site não mostra nenhuma pendência: nada de "a confirmar",
+rótulos de exemplo ou painel de demonstração (pedido do André). As dúvidas
+ficam só nesta lista e na conversa com o André. Quando um dado chegar, ele
+entra no site; enquanto não chega, o site simplesmente não o menciona.
 
 A avaliação do estudo de UX e a lista do que já foi aplicado estão em
 `PLANO-UX.md`.
@@ -68,20 +68,27 @@ A avaliação do estudo de UX e a lista do que já foi aplicado estão em
 
 ## Home
 
-- Depoimentos reais com nome, cidade, destino, ano e termo de autorização. Os
-  atuais são fictícios e rotulados.
-- Três notícias reais com data (as atuais são ilustrativas).
+- Depoimentos: a Home e a página Depoimentos e galeria mostram os vídeos reais
+  de Pedro C. e Lívia L.; os depoimentos fictícios saíram do código.
+- Notícias: a página mostra "Nenhuma notícia publicada ainda" até chegarem
+  notícias reais; as de exemplo saíram do código.
+- Ciclo: sem datas no código, o site mostra "As inscrições para o próximo
+  ciclo abrem com o novo edital". Preencher CICLO (rótulo e datas) quando sair
+  o edital.
+- Formulários: não enviam dados. Cada um avisa e manda para o WhatsApp da
+  equipe; decidir com o André como passam a enviar.
 
 ## Sobre e Equipe
 
 - Página Equipe (modelo do Distrito 4760), gestão 2026-27. Publicados em
   28/12/2026, com dados e fotos enviados pela equipe: Érica Ramos (Coordenação
-  de Inbounds, RC Piquete), Fabiana Yukie Hangae (Coordenação de Outbounds, RC
-  de Jacareí), Andréa Rocha (Secretaria do Intercâmbio, RC Taubaté) e Augusto
-  Santos (Controle Financeiro).
+  de Inbounds, Rotary Club de Piquete), Fabiana Yukie Hangae (Coordenação de
+  Outbounds, Rotary Club de Jacareí), Andréa Rocha (Secretaria do Intercâmbio,
+  Rotary Club de Taubaté) e Augusto Santos (Controle Financeiro, Rotary Club de
+  Campos do Jordão). Sem profissões, por decisão do André.
 - Confirmar a grafia do sobrenome da Érica: a legenda diz "Rämos"; o site usa
-  "Ramos". Falta o Rotary Club do Augusto Santos e a profissão dos quatro.
-- Faltam nome, foto, Rotary Club e profissão de Presidência da Comissão,
+  "Ramos".
+- Faltam nome, foto e Rotary Club de Presidência da Comissão,
   Proteção aos Jovens, Famílias Anfitriãs, Coordenação Médica, Oficiais de
   Intercâmbio, Assessoria Jurídica, Curta Duração e Camps e NGSE. Os cards de
   aniversário citam também Solange, Alcione, Iza, Silvia, Edson e Lucia, sem a
@@ -177,6 +184,11 @@ A avaliação do estudo de UX e a lista do que já foi aplicado estão em
 
 ## Intercambistas 2026-27
 
+- O site nunca abrevia "RC": usa o nome completo do clube (pedido do André em
+  28/12/2026), como na lista oficial do Edital 007. Fora da lista, o André
+  confirmou em 28/12/2026: Rotary Club de Volta Redonda, Rotary Club Taubaté
+  União, Rotary Club Barra da Tijuca e Rotary Club de Jacarepaguá. Rotary Club
+  de Piquete e Rotary Club de Jacareí seguem o padrão da lista: confirmar.
 - Publicados, com foto e autorização dos responsáveis: os 12 outbounds (Alice R.,
   Helena G., Isa A., Isabela C., Ivan W., João Pedro V., Lara D., Laura B.,
   Laura C., Lívia L., Pedro C. e Victor R.) e os 11 inbounds (Carissa R.,

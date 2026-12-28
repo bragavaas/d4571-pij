@@ -1070,14 +1070,14 @@ h2.titulo-condensado{font-size:clamp(2.5rem,1.4rem + 4vw,4.5rem)}
 @media(min-width:900px){.h-cabecalho{grid-template-columns:minmax(0,1.2fr) minmax(0,1fr)}}
 .h-cabecalho p{font-size:1.05rem}
 .h-destinos{display:grid;gap:var(--esp-7) var(--esp-4);grid-template-columns:repeat(2,minmax(0,1fr));list-style:none;padding:0}
-@media(min-width:900px){.h-destinos{grid-template-columns:repeat(4,minmax(0,1fr));gap:var(--esp-8) var(--esp-5)}.h-destinos li:nth-child(even){margin-top:var(--esp-8)}}
+@media(min-width:900px){.h-destinos{grid-template-columns:repeat(4,minmax(0,1fr));gap:var(--esp-8) var(--esp-5)}}
 .foto-card{display:block;color:inherit;text-decoration:none}
 .foto-card .foto{aspect-ratio:4/5}
 .foto-card img{transition:transform .5s ease}
 .foto-card:hover img{transform:scale(1.04)}
-.foto-card .fc-linha{display:flex;justify-content:space-between;align-items:baseline;gap:var(--esp-3);margin-top:var(--esp-3)}
+.foto-card .fc-linha{display:flex;flex-direction:column;gap:.3rem;margin-top:var(--esp-3)}
 .foto-card .fc-nome{font-family:var(--fonte-display);font-stretch:68%;font-weight:850;text-transform:uppercase;font-size:clamp(1.5rem,1.2rem + 1vw,2.1rem);line-height:1;color:var(--rotary-royal-blue)}
-.foto-card .fc-meta{font-size:.85rem;color:var(--cor-texto-suave)}
+.foto-card .fc-meta{font-size:.9rem;color:var(--cor-texto-suave)}
 .faixa-noite .foto-card .fc-nome{color:#fff}
 .faixa-noite .foto-card .fc-meta{color:var(--rotary-smoke)}
 .foto-card .fc-desc{font-size:.95rem;margin-top:.35rem}
@@ -1637,13 +1637,13 @@ h2.titulo-longo{font-size:clamp(1.9rem,1.2rem + 2.4vw,3rem);line-height:1.05}
         <p>Alguns dos países parceiros do distrito hoje. As vagas mudam a cada ciclo, conforme os acordos com os distritos parceiros, e a lista oficial sai com o edital.</p>
       </div>
       <ul class="h-destinos">
-        <li><a class="foto-card" href="#quero-ir-paises" data-rota-link><figure class="foto"><img src="assets/fotos/alemanha.webp" alt="Vista de Heidelberg, Alemanha, com o rio e os telhados da cidade antiga" width="1000" height="667" loading="lazy"></figure><div class="fc-linha"><span class="fc-nome">Alemanha</span><span class="fc-meta">alemão</span></div></a></li>
-        <li><a class="foto-card" href="#quero-ir-paises" data-rota-link><figure class="foto"><img src="assets/fotos/italia.webp" alt="Rua de Florença, Itália, com a cúpula do Duomo ao fundo" width="1000" height="1500" loading="lazy"></figure><div class="fc-linha"><span class="fc-nome">Itália</span><span class="fc-meta">italiano</span></div></a></li>
-        <li><a class="foto-card" href="#quero-ir-paises" data-rota-link><figure class="foto"><img src="assets/fotos/mexico.webp" alt="Anjo da Independência numa avenida arborizada da Cidade do México" width="800" height="1000" loading="lazy"></figure><div class="fc-linha"><span class="fc-nome">México</span><span class="fc-meta">espanhol</span></div></a></li>
-        <li><a class="foto-card" href="#quero-ir-paises" data-rota-link><figure class="foto"><img src="assets/fotos/taiwan.webp" alt="Taipei 101 acima do horizonte de Taipé, Taiwan, ao entardecer" width="800" height="1000" loading="lazy"></figure><div class="fc-linha"><span class="fc-nome">Taiwan</span><span class="fc-meta">mandarim</span></div></a></li>
-        <li><a class="foto-card" href="#quero-ir-paises" data-rota-link><figure class="foto"><img src="assets/fotos/franca.webp" alt="Canal e casario de Annecy, França" width="1000" height="563" loading="lazy"></figure><div class="fc-linha"><span class="fc-nome">França</span><span class="fc-meta">francês</span></div></a></li>
-        <li><a class="foto-card" href="#quero-ir-paises" data-rota-link><figure class="foto"><img src="assets/fotos/republica-tcheca.webp" alt="Ponte Carlos e o Castelo de Praga ao entardecer, República Tcheca" width="800" height="1000" loading="lazy"></figure><div class="fc-linha"><span class="fc-nome">República Tcheca</span><span class="fc-meta">tcheco</span></div></a></li>
-        <li><a class="foto-card" href="#quero-ir-paises" data-rota-link><figure class="foto"><img src="assets/fotos/romenia.webp" alt="Telhados do centro histórico de Brașov, Romênia, com o letreiro da cidade no morro" width="800" height="1000" loading="lazy"></figure><div class="fc-linha"><span class="fc-nome">Romênia</span><span class="fc-meta">romeno</span></div></a></li>
+        <li><a class="foto-card" href="#quero-ir-paises" data-rota-link><figure class="foto"><img src="assets/fotos/alemanha.webp" alt="Vista de Heidelberg, Alemanha, com o rio e os telhados da cidade antiga" width="1000" height="667" loading="lazy"></figure><div class="fc-linha"><span class="fc-nome">Alemanha</span></div></a></li>
+        <li><a class="foto-card" href="#quero-ir-paises" data-rota-link><figure class="foto"><img src="assets/fotos/italia.webp" alt="Rua de Florença, Itália, com a cúpula do Duomo ao fundo" width="1000" height="1500" loading="lazy"></figure><div class="fc-linha"><span class="fc-nome">Itália</span></div></a></li>
+        <li><a class="foto-card" href="#quero-ir-paises" data-rota-link><figure class="foto"><img src="assets/fotos/mexico.webp" alt="Anjo da Independência numa avenida arborizada da Cidade do México" width="800" height="1000" loading="lazy"></figure><div class="fc-linha"><span class="fc-nome">México</span></div></a></li>
+        <li><a class="foto-card" href="#quero-ir-paises" data-rota-link><figure class="foto"><img src="assets/fotos/taiwan.webp" alt="Taipei 101 acima do horizonte de Taipé, Taiwan, ao entardecer" width="800" height="1000" loading="lazy"></figure><div class="fc-linha"><span class="fc-nome">Taiwan</span></div></a></li>
+        <li><a class="foto-card" href="#quero-ir-paises" data-rota-link><figure class="foto"><img src="assets/fotos/franca.webp" alt="Canal e casario de Annecy, França" width="1000" height="563" loading="lazy"></figure><div class="fc-linha"><span class="fc-nome">França</span></div></a></li>
+        <li><a class="foto-card" href="#quero-ir-paises" data-rota-link><figure class="foto"><img src="assets/fotos/republica-tcheca.webp" alt="Ponte Carlos e o Castelo de Praga ao entardecer, República Tcheca" width="800" height="1000" loading="lazy"></figure><div class="fc-linha"><span class="fc-nome">República Tcheca</span></div></a></li>
+        <li><a class="foto-card" href="#quero-ir-paises" data-rota-link><figure class="foto"><img src="assets/fotos/romenia.webp" alt="Telhados do centro histórico de Brașov, Romênia, com o letreiro da cidade no morro" width="800" height="1000" loading="lazy"></figure><div class="fc-linha"><span class="fc-nome">Romênia</span></div></a></li>
         <li><a class="foto-card" href="#quero-ir-paises" data-rota-link><div class="fc-bloco"><span class="fc-bloco-titulo">E outros países</span><span class="fc-bloco-texto">A lista oficial de cada ciclo sai com o edital.</span><span class="fc-bloco-link">Ver países e vagas</span></div></a></li>
       </ul>
     </div>
@@ -1761,9 +1761,30 @@ h2.titulo-longo{font-size:clamp(1.9rem,1.2rem + 2.4vw,3rem);line-height:1.05}
     <div class="container">
       <div class="h-cabecalho">
         <h2 class="titulo-condensado">Quem foi,<br>conta</h2>
-        <p>Depoimentos com nome, cidade, destino e ano. <span class="rotulo-ilustrativo">Exemplos ilustrativos, a substituir por depoimentos reais autorizados</span></p>
+        <p>Recados que os intercambistas de 2026-27 gravaram contando como está sendo o intercâmbio.</p>
       </div>
-      <ul class="h-depo" id="home-depo-grade"></ul>
+      <ul class="videos-depo">
+        <li class="video-depo">
+          <a class="video-depo-capa" href="assets/videos/depoimento-pedro-c-suica.mp4" data-video="assets/videos/depoimento-pedro-c-suica.mp4" data-legenda="assets/videos/depoimento-pedro-c-suica.vtt" data-poster="assets/fotos/intercambistas/depoimento-pedro-c-suica.webp" data-titulo="Pedro C., na Suíça">
+            <img src="assets/fotos/intercambistas/depoimento-pedro-c-suica-capa.webp" alt="" width="640" height="360" loading="lazy">
+            <span class="video-depo-play" aria-hidden="true"></span>
+            <span class="video-depo-duracao" aria-hidden="true">0:40</span>
+            <span class="sr-only">Assistir ao depoimento de Pedro C., na Suíça (40 segundos, com legendas)</span>
+          </a>
+          <p class="video-depo-nome">Pedro C.</p>
+          <p class="video-depo-info">Suíça</p>
+        </li>
+        <li class="video-depo">
+          <a class="video-depo-capa" href="assets/videos/depoimento-livia-l-tchequia.mp4" data-video="assets/videos/depoimento-livia-l-tchequia.mp4" data-legenda="assets/videos/depoimento-livia-l-tchequia.vtt" data-poster="assets/fotos/intercambistas/depoimento-livia-l-tchequia.webp" data-titulo="Lívia L., na República Tcheca">
+            <img src="assets/fotos/intercambistas/depoimento-livia-l-tchequia-capa.webp" alt="" width="640" height="360" loading="lazy">
+            <span class="video-depo-play" aria-hidden="true"></span>
+            <span class="video-depo-duracao" aria-hidden="true">0:43</span>
+            <span class="sr-only">Assistir ao depoimento de Lívia L., na República Tcheca (43 segundos, com legendas)</span>
+          </a>
+          <p class="video-depo-nome">Lívia L.</p>
+          <p class="video-depo-info">República Tcheca</p>
+        </li>
+      </ul>
       <p style="margin-top:var(--esp-6)"><a class="link-seta" href="#depoimentos" data-rota-link>Ver todos os depoimentos</a></p>
     </div>
   </div>
@@ -1871,10 +1892,7 @@ h2.titulo-longo{font-size:clamp(1.9rem,1.2rem + 2.4vw,3rem);line-height:1.05}
             <p class="legenda" style="margin-bottom:var(--esp-3)">Presidente da Comissão Distrital de Intercâmbio de Jovens · Rotary Club de Pindamonhangaba · Governadora do Distrito 4571 em 2024-25</p>
             <p class="serifado" style="font-size:var(--fs-md)">Em 1979, uma jovem brasileira embarcou para as Ilhas Bermudas como intercambista do Rotary. Hoje, é ela quem preside a comissão que prepara os intercambistas do nosso distrito. Quando a Alcione diz que o intercâmbio muda uma vida inteira, não é discurso. É biografia.</p>
           </div>
-          <figure class="foto-placeholder" style="min-height:16rem">
-            <svg aria-hidden="true"><use href="#i-camera"/></svg>
-            <figcaption>Foto documental de Alcione com intercambistas do distrito, em atividade, sem pose de gabinete.</figcaption>
-          </figure>
+          <figure class="foto"><img src="assets/fotos/intercambistas/grupo-outbounds-banners.webp" alt="Grupo de outbounds de 2026-27, de blazer com pins, entre os banners do Rotary Youth Exchange e do Distrito 4571" width="666" height="888" loading="lazy"></figure>
         </div>
       </div>
 
@@ -1925,7 +1943,7 @@ h2.titulo-longo{font-size:clamp(1.9rem,1.2rem + 2.4vw,3rem);line-height:1.05}
         </article>
       </div>
       <div class="aviso aviso-info">
-        <p><strong>Quantos clubes tem o distrito?</strong> Comunicados do distrito de novembro de 2026 falam em 87 clubes e 1.509 associados <span class="pendente">confirmar com a governadoria</span>. No ciclo 2025/26, 29 deles estavam certificados para o Intercâmbio de Jovens. Publicaremos o número oficial junto com o diretório de clubes.</p>
+        <p><strong>Quantos clubes tem o distrito?</strong> Comunicados do distrito de novembro de 2026 falam em 87 clubes e 1.509 associados. No ciclo 2025/26, 29 deles estavam certificados para o Intercâmbio de Jovens. Publicaremos o número oficial junto com o diretório de clubes.</p>
       </div>
     </div>
   </div>
@@ -1954,14 +1972,13 @@ h2.titulo-longo{font-size:clamp(1.9rem,1.2rem + 2.4vw,3rem);line-height:1.05}
     <div class="container">
       <nav class="trilha" aria-label="Você está em"><a href="#inicio" data-rota-link>Início</a> › <a href="#sobre" data-rota-link>Sobre</a> › <span aria-current="page">Equipe</span></nav>
       <h1 id="equipe-titulo" class="titulo-condensado">Equipe</h1>
-      <p class="lead">Os voluntários do Rotary que conduzem o Intercâmbio de Jovens no Distrito 4571, por função e por modalidade. Gestão 2026-27. As funções ainda sem nome: <span class="pendente">a confirmar com a Comissão Distrital</span>.</p>
+      <p class="lead">Os voluntários do Rotary que conduzem o Intercâmbio de Jovens no Distrito 4571, por função e por modalidade. Gestão 2026-27.</p>
     </div>
   </div>
   <nav class="subnav" aria-label="Seções desta página">
     <div class="container">
       <ul>
         <li><a href="#equipe-comissao">Comissão de Intercâmbio</a></li>
-        <li><a href="#equipe-modalidades">Outras modalidades</a></li>
         <li><a href="#equipe-contato">Fale com a equipe</a></li>
       </ul>
     </div>
@@ -1974,103 +1991,37 @@ h2.titulo-longo{font-size:clamp(1.9rem,1.2rem + 2.4vw,3rem);line-height:1.05}
       </div>
       <ul class="equipe-grade">
         <li class="equipe-cartao">
-          <div class="equipe-foto" role="img" aria-label="Foto a confirmar"><svg aria-hidden="true"><use href="#i-pessoas"/></svg><span>Foto a confirmar</span></div>
-          <h3 class="equipe-funcao">Presidência da Comissão</h3>
-          <p class="equipe-nome"><span class="pendente">Nome a confirmar</span></p>
-          <ul class="equipe-info"><li>Rotary Club <span class="pendente">a confirmar</span></li><li>Profissão e intercâmbio <span class="pendente">a confirmar</span></li></ul>
-          <p class="legenda">Coordena o programa no distrito e responde pela certificação junto ao Rotary International.</p>
-        </li>
-        <li class="equipe-cartao">
-          <div class="equipe-foto" role="img" aria-label="Foto a confirmar"><svg aria-hidden="true"><use href="#i-pessoas"/></svg><span>Foto a confirmar</span></div>
-          <h3 class="equipe-funcao">Proteção aos Jovens</h3>
-          <p class="equipe-nome"><span class="pendente">Nome a confirmar</span></p>
-          <ul class="equipe-info"><li>Rotary Club <span class="pendente">a confirmar</span></li><li>Profissão e intercâmbio <span class="pendente">a confirmar</span></li></ul>
-          <p class="legenda">Representante distrital responsável pela política de prevenção a abuso e assédio.</p>
-        </li>
-        <li class="equipe-cartao">
           <figure class="foto equipe-foto-real"><img src="assets/fotos/equipe/erica-ramos.webp" alt="Érica Ramos, Coordenação de Inbounds" width="280" height="350" loading="lazy"></figure>
           <h3 class="equipe-funcao">Coordenação de Inbounds</h3>
           <p class="equipe-nome">Érica Ramos</p>
-          <ul class="equipe-info"><li>RC Piquete</li><li>Profissão e intercâmbio <span class="pendente">a confirmar</span></li></ul>
+          <ul class="equipe-info"><li>Rotary Club de Piquete</li></ul>
           <p class="legenda">Acompanha os estudantes estrangeiros recebidos pelo distrito.</p>
         </li>
         <li class="equipe-cartao">
           <figure class="foto equipe-foto-real"><img src="assets/fotos/equipe/fabiana-yukie-hangae.webp" alt="Fabiana Yukie Hangae, Coordenação de Outbounds" width="280" height="350" loading="lazy"></figure>
           <h3 class="equipe-funcao">Coordenação de Outbounds</h3>
           <p class="equipe-nome">Fabiana Yukie Hangae</p>
-          <ul class="equipe-info"><li>RC de Jacareí</li><li>Profissão e intercâmbio <span class="pendente">a confirmar</span></li></ul>
+          <ul class="equipe-info"><li>Rotary Club de Jacareí</li></ul>
           <p class="legenda">Prepara e acompanha os brasileiros enviados ao exterior.</p>
-        </li>
-        <li class="equipe-cartao">
-          <div class="equipe-foto" role="img" aria-label="Foto a confirmar"><svg aria-hidden="true"><use href="#i-pessoas"/></svg><span>Foto a confirmar</span></div>
-          <h3 class="equipe-funcao">Coordenação de Famílias Anfitriãs</h3>
-          <p class="equipe-nome"><span class="pendente">Nome a confirmar</span></p>
-          <ul class="equipe-info"><li>Rotary Club <span class="pendente">a confirmar</span></li><li>Profissão e intercâmbio <span class="pendente">a confirmar</span></li></ul>
-          <p class="legenda">Recruta, orienta e apoia as famílias que hospedam.</p>
-        </li>
-        <li class="equipe-cartao">
-          <div class="equipe-foto" role="img" aria-label="Foto a confirmar"><svg aria-hidden="true"><use href="#i-pessoas"/></svg><span>Foto a confirmar</span></div>
-          <h3 class="equipe-funcao">Coordenação Médica</h3>
-          <p class="equipe-nome"><span class="pendente">Nome a confirmar</span></p>
-          <ul class="equipe-info"><li>Rotary Club <span class="pendente">a confirmar</span></li><li>Profissão e intercâmbio <span class="pendente">a confirmar</span></li></ul>
-          <p class="legenda">Avalia relatórios de saúde e orienta casos médicos durante o intercâmbio.</p>
-        </li>
-        <li class="equipe-cartao">
-          <div class="equipe-foto" role="img" aria-label="Foto a confirmar"><svg aria-hidden="true"><use href="#i-pessoas"/></svg><span>Foto a confirmar</span></div>
-          <h3 class="equipe-funcao">Coordenação de Oficiais de Intercâmbio</h3>
-          <p class="equipe-nome"><span class="pendente">Nome a confirmar</span></p>
-          <ul class="equipe-info"><li>Rotary Club <span class="pendente">a confirmar</span></li><li>Profissão e intercâmbio <span class="pendente">a confirmar</span></li></ul>
-          <p class="legenda">Treina e articula os oficiais de intercâmbio dos clubes.</p>
-        </li>
-        <li class="equipe-cartao">
-          <div class="equipe-foto" role="img" aria-label="Foto a confirmar"><svg aria-hidden="true"><use href="#i-pessoas"/></svg><span>Foto a confirmar</span></div>
-          <h3 class="equipe-funcao">Assessoria Jurídica</h3>
-          <p class="equipe-nome"><span class="pendente">Nome a confirmar</span></p>
-          <ul class="equipe-info"><li>Rotary Club <span class="pendente">a confirmar</span></li><li>Profissão e intercâmbio <span class="pendente">a confirmar</span></li></ul>
-          <p class="legenda">Cuida de termos, autorizações, vistos e conformidade legal.</p>
         </li>
         <li class="equipe-cartao">
           <figure class="foto equipe-foto-real"><img src="assets/fotos/equipe/andrea-rocha.webp" alt="Andréa Rocha, Secretaria do Intercâmbio" width="280" height="350" loading="lazy"></figure>
           <h3 class="equipe-funcao">Secretaria do Intercâmbio</h3>
           <p class="equipe-nome">Andréa Rocha</p>
-          <ul class="equipe-info"><li>RC Taubaté</li><li>Profissão e intercâmbio <span class="pendente">a confirmar</span></li></ul>
+          <ul class="equipe-info"><li>Rotary Club de Taubaté</li></ul>
           <p class="legenda">Documentação e inscrições do programa.</p>
         </li>
         <li class="equipe-cartao">
           <figure class="foto equipe-foto-real"><img src="assets/fotos/equipe/augusto-santos.webp" alt="Augusto Santos, Controle Financeiro" width="280" height="350" loading="lazy"></figure>
           <h3 class="equipe-funcao">Controle Financeiro</h3>
           <p class="equipe-nome">Augusto Santos</p>
-          <ul class="equipe-info"><li>Rotary Club <span class="pendente">a confirmar</span></li><li>Profissão e intercâmbio <span class="pendente">a confirmar</span></li></ul>
+          <ul class="equipe-info"><li>Rotary Club de Campos do Jordão</li></ul>
           <p class="legenda">Gestão financeira do programa.</p>
         </li>
       </ul>
     </div>
   </div>
-  <div class="secao secao-alt" id="equipe-modalidades">
-    <div class="container">
-      <div class="cabecalho-secao">
-        <h2 class="titulo-condensado">Outras modalidades</h2>
-        <p class="lead">Curta Duração, Camps e Novas Gerações têm coordenação própria.</p>
-      </div>
-      <ul class="equipe-grade">
-        <li class="equipe-cartao">
-          <div class="equipe-foto" role="img" aria-label="Foto a confirmar"><svg aria-hidden="true"><use href="#i-pessoas"/></svg><span>Foto a confirmar</span></div>
-          <h3 class="equipe-funcao">Curta Duração e Camps</h3>
-          <p class="equipe-nome"><span class="pendente">Nome a confirmar</span></p>
-          <ul class="equipe-info"><li>Rotary Club <span class="pendente">a confirmar</span></li><li>Profissão e intercâmbio <span class="pendente">a confirmar</span></li></ul>
-          <p class="legenda">Coordena o intercâmbio Família a Família e as inscrições em camps.</p>
-        </li>
-        <li class="equipe-cartao">
-          <div class="equipe-foto" role="img" aria-label="Foto a confirmar"><svg aria-hidden="true"><use href="#i-pessoas"/></svg><span>Foto a confirmar</span></div>
-          <h3 class="equipe-funcao">Novas Gerações (NGSE)</h3>
-          <p class="equipe-nome"><span class="pendente">Nome a confirmar</span></p>
-          <ul class="equipe-info"><li>Rotary Club <span class="pendente">a confirmar</span></li><li>Profissão e intercâmbio <span class="pendente">a confirmar</span></li></ul>
-          <p class="legenda">Coordena o Intercâmbio de Serviço das Novas Gerações no distrito.</p>
-        </li>
-      </ul>
-    </div>
-  </div>
-  <div class="secao" id="equipe-contato">
+  <div class="secao secao-alt" id="equipe-contato">
     <div class="container">
       <div class="cabecalho-secao">
         <h2 class="titulo-condensado">Fale com a equipe</h2>
@@ -2227,73 +2178,73 @@ h2.titulo-longo{font-size:clamp(1.9rem,1.2rem + 2.4vw,3rem);line-height:1.05}
           <figure class="foto equipe-foto-real"><img src="assets/fotos/intercambistas/alice-r-romenia.webp" alt="Alice R., intercambista do Distrito 4571 na Romênia" width="280" height="350" loading="lazy"></figure>
           <h3 class="equipe-funcao">Romênia</h3>
           <p class="equipe-nome">Alice R.</p>
-          <ul class="equipe-info"><li>RC Volta Redonda</li></ul>
+          <ul class="equipe-info"><li>Rotary Club de Volta Redonda</li></ul>
         </li>
         <li class="equipe-cartao">
           <figure class="foto equipe-foto-real"><img src="assets/fotos/intercambistas/helena-g-alemanha.webp" alt="Helena G., intercambista do Distrito 4571 na Alemanha" width="280" height="350" loading="lazy"></figure>
           <h3 class="equipe-funcao">Alemanha</h3>
           <p class="equipe-nome">Helena G.</p>
-          <ul class="equipe-info"><li>RC Taubaté</li></ul>
+          <ul class="equipe-info"><li>Rotary Club de Taubaté</li></ul>
         </li>
         <li class="equipe-cartao">
           <figure class="foto equipe-foto-real"><img src="assets/fotos/intercambistas/isa-a-romenia.webp" alt="Isa A., intercambista do Distrito 4571 na Romênia" width="280" height="350" loading="lazy"></figure>
           <h3 class="equipe-funcao">Romênia</h3>
           <p class="equipe-nome">Isa A.</p>
-          <ul class="equipe-info"><li>RC Taubaté União</li></ul>
+          <ul class="equipe-info"><li>Rotary Club Taubaté União</li></ul>
         </li>
         <li class="equipe-cartao">
           <figure class="foto equipe-foto-real"><img src="assets/fotos/intercambistas/isabela-c-taiwan.webp" alt="Isabela C., intercambista do Distrito 4571 em Taiwan" width="280" height="350" loading="lazy"></figure>
           <h3 class="equipe-funcao">Taiwan</h3>
           <p class="equipe-nome">Isabela C.</p>
-          <ul class="equipe-info"><li>RC Barra da Tijuca</li></ul>
+          <ul class="equipe-info"><li>Rotary Club Barra da Tijuca</li></ul>
         </li>
         <li class="equipe-cartao">
           <figure class="foto equipe-foto-real"><img src="assets/fotos/intercambistas/ivan-w-alemanha.webp" alt="Ivan W., intercambista do Distrito 4571 na Alemanha" width="280" height="350" loading="lazy"></figure>
           <h3 class="equipe-funcao">Alemanha</h3>
           <p class="equipe-nome">Ivan W.</p>
-          <ul class="equipe-info"><li>RC Sernambetiba</li></ul>
+          <ul class="equipe-info"><li>Rotary Club do Rio de Janeiro-Sernambetiba</li></ul>
         </li>
         <li class="equipe-cartao">
           <figure class="foto equipe-foto-real"><img src="assets/fotos/intercambistas/joao-pedro-v-taiwan.webp" alt="João Pedro V., intercambista do Distrito 4571 em Taiwan" width="280" height="350" loading="lazy"></figure>
           <h3 class="equipe-funcao">Taiwan</h3>
           <p class="equipe-nome">João Pedro V.</p>
-          <ul class="equipe-info"><li>RC Jacarepaguá</li></ul>
+          <ul class="equipe-info"><li>Rotary Club de Jacarepaguá</li></ul>
         </li>
         <li class="equipe-cartao">
           <figure class="foto equipe-foto-real"><img src="assets/fotos/intercambistas/lara-d-australia.webp" alt="Lara D., intercambista do Distrito 4571 na Austrália" width="280" height="350" loading="lazy"></figure>
           <h3 class="equipe-funcao">Austrália</h3>
           <p class="equipe-nome">Lara D.</p>
-          <ul class="equipe-info"><li>RC Sernambetiba</li><li>Embarca em janeiro de 2027</li></ul>
+          <ul class="equipe-info"><li>Rotary Club do Rio de Janeiro-Sernambetiba</li><li>Embarca em janeiro de 2027</li></ul>
         </li>
         <li class="equipe-cartao">
           <figure class="foto equipe-foto-real"><img src="assets/fotos/intercambistas/laura-b-franca.webp" alt="Laura B., intercambista do Distrito 4571 na França" width="280" height="350" loading="lazy"></figure>
           <h3 class="equipe-funcao">França</h3>
           <p class="equipe-nome">Laura B.</p>
-          <ul class="equipe-info"><li>RC São José dos Campos Sul</li></ul>
+          <ul class="equipe-info"><li>Rotary Club de São José dos Campos-Sul</li></ul>
         </li>
         <li class="equipe-cartao">
           <figure class="foto equipe-foto-real"><img src="assets/fotos/intercambistas/laura-c-italia.webp" alt="Laura C., intercambista do Distrito 4571 na Itália" width="280" height="350" loading="lazy"></figure>
           <h3 class="equipe-funcao">Itália</h3>
           <p class="equipe-nome">Laura C.</p>
-          <ul class="equipe-info"><li>RC São José dos Campos Leste</li></ul>
+          <ul class="equipe-info"><li>Rotary Club de São José dos Campos-Leste</li></ul>
         </li>
         <li class="equipe-cartao">
           <figure class="foto equipe-foto-real"><img src="assets/fotos/intercambistas/livia-l-tchequia.webp" alt="Lívia L., intercambista do Distrito 4571 na República Tcheca" width="280" height="350" loading="lazy"></figure>
           <h3 class="equipe-funcao">República Tcheca</h3>
           <p class="equipe-nome">Lívia L.</p>
-          <ul class="equipe-info"><li>RC Taubaté</li></ul>
+          <ul class="equipe-info"><li>Rotary Club de Taubaté</li></ul>
         </li>
         <li class="equipe-cartao">
           <figure class="foto equipe-foto-real"><img src="assets/fotos/intercambistas/pedro-c-suica.webp" alt="Pedro C., intercambista do Distrito 4571 na Suíça" width="280" height="350" loading="lazy"></figure>
           <h3 class="equipe-funcao">Suíça</h3>
           <p class="equipe-nome">Pedro C.</p>
-          <ul class="equipe-info"><li>RC Dois Irmãos</li></ul>
+          <ul class="equipe-info"><li>Rotary Club do Rio de Janeiro-Dois Irmãos</li></ul>
         </li>
         <li class="equipe-cartao">
           <figure class="foto equipe-foto-real"><img src="assets/fotos/intercambistas/victor-r-italia.webp" alt="Victor R., intercambista do Distrito 4571 na Itália" width="280" height="350" loading="lazy"></figure>
           <h3 class="equipe-funcao">Itália</h3>
           <p class="equipe-nome">Victor R.</p>
-          <ul class="equipe-info"><li>RC São José dos Campos Leste</li></ul>
+          <ul class="equipe-info"><li>Rotary Club de São José dos Campos-Leste</li></ul>
         </li>
       </ul>
       <p class="legenda" style="margin-top:var(--esp-5)">Um cartão por intercambista, com fotos publicadas com autorização dos responsáveis.</p>
@@ -2310,70 +2261,59 @@ h2.titulo-longo{font-size:clamp(1.9rem,1.2rem + 2.4vw,3rem);line-height:1.05}
           <figure class="foto equipe-foto-real"><img src="assets/fotos/intercambistas/carissa-r-indonesia.webp" alt="Carissa R., intercambista da Indonésia no Distrito 4571" width="280" height="350" loading="lazy"></figure>
           <h3 class="equipe-funcao">Indonésia</h3>
           <p class="equipe-nome">Carissa R.</p>
-          <ul class="equipe-info"><li>Rotary Club anfitrião <span class="pendente">a confirmar</span></li></ul>
         </li>
         <li class="equipe-cartao">
           <figure class="foto equipe-foto-real"><img src="assets/fotos/intercambistas/clarissa-v-romenia.webp" alt="Clarissa V., intercambista da Romênia no Distrito 4571" width="280" height="350" loading="lazy"></figure>
           <h3 class="equipe-funcao">Romênia</h3>
           <p class="equipe-nome">Clarissa V.</p>
-          <ul class="equipe-info"><li>Rotary Club anfitrião <span class="pendente">a confirmar</span></li></ul>
         </li>
         <li class="equipe-cartao">
-          <div class="equipe-foto" role="img" aria-label="Foto a confirmar"><svg aria-hidden="true"><use href="#i-camera"/></svg><span>Foto a confirmar</span></div>
+          <div class="equipe-foto" aria-hidden="true"><svg aria-hidden="true"><use href="#i-pessoas"/></svg></div>
           <h3 class="equipe-funcao">Itália</h3>
           <p class="equipe-nome">Ginevra G.</p>
-          <ul class="equipe-info"><li>Rotary Club anfitrião <span class="pendente">a confirmar</span></li></ul>
         </li>
         <li class="equipe-cartao">
           <figure class="foto equipe-foto-real"><img src="assets/fotos/intercambistas/hank-l-taiwan.webp" alt="Hank L., intercambista de Taiwan no Distrito 4571" width="280" height="350" loading="lazy"></figure>
           <h3 class="equipe-funcao">Taiwan</h3>
           <p class="equipe-nome">Hank L.</p>
-          <ul class="equipe-info"><li>Rotary Club anfitrião <span class="pendente">a confirmar</span></li></ul>
         </li>
         <li class="equipe-cartao">
           <figure class="foto equipe-foto-real"><img src="assets/fotos/intercambistas/ivo-k-suica.webp" alt="Ivo K., intercambista da Suíça no Distrito 4571" width="280" height="350" loading="lazy"></figure>
           <h3 class="equipe-funcao">Suíça</h3>
           <p class="equipe-nome">Ivo K.</p>
-          <ul class="equipe-info"><li>Rotary Club anfitrião <span class="pendente">a confirmar</span></li></ul>
         </li>
         <li class="equipe-cartao">
-          <div class="equipe-foto" role="img" aria-label="Foto a confirmar"><svg aria-hidden="true"><use href="#i-camera"/></svg><span>Foto a confirmar</span></div>
+          <div class="equipe-foto" aria-hidden="true"><svg aria-hidden="true"><use href="#i-pessoas"/></svg></div>
           <h3 class="equipe-funcao">Alemanha</h3>
           <p class="equipe-nome">Jasper W.</p>
-          <ul class="equipe-info"><li>Rotary Club anfitrião <span class="pendente">a confirmar</span></li></ul>
         </li>
         <li class="equipe-cartao">
-          <div class="equipe-foto" role="img" aria-label="Foto a confirmar"><svg aria-hidden="true"><use href="#i-camera"/></svg><span>Foto a confirmar</span></div>
+          <div class="equipe-foto" aria-hidden="true"><svg aria-hidden="true"><use href="#i-pessoas"/></svg></div>
           <h3 class="equipe-funcao">Taiwan</h3>
           <p class="equipe-nome">Julian H.</p>
-          <ul class="equipe-info"><li>Rotary Club anfitrião <span class="pendente">a confirmar</span></li></ul>
         </li>
         <li class="equipe-cartao">
           <figure class="foto equipe-foto-real"><img src="assets/fotos/intercambistas/lia-f-alemanha.webp" alt="Lia F., intercambista da Alemanha no Distrito 4571" width="280" height="350" loading="lazy"></figure>
           <h3 class="equipe-funcao">Alemanha</h3>
           <p class="equipe-nome">Lia F.</p>
-          <ul class="equipe-info"><li>Rotary Club anfitrião <span class="pendente">a confirmar</span></li></ul>
         </li>
         <li class="equipe-cartao">
-          <div class="equipe-foto" role="img" aria-label="Foto a confirmar"><svg aria-hidden="true"><use href="#i-camera"/></svg><span>Foto a confirmar</span></div>
+          <div class="equipe-foto" aria-hidden="true"><svg aria-hidden="true"><use href="#i-pessoas"/></svg></div>
           <h3 class="equipe-funcao">França</h3>
           <p class="equipe-nome">Noé L.</p>
-          <ul class="equipe-info"><li>Rotary Club anfitrião <span class="pendente">a confirmar</span></li></ul>
         </li>
         <li class="equipe-cartao">
           <figure class="foto equipe-foto-real"><img src="assets/fotos/intercambistas/rozalie-p-republica-tcheca.webp" alt="Rozalie P., intercambista da República Tcheca no Distrito 4571" width="280" height="350" loading="lazy"></figure>
           <h3 class="equipe-funcao">República Tcheca</h3>
           <p class="equipe-nome">Rozalie P.</p>
-          <ul class="equipe-info"><li>Rotary Club anfitrião <span class="pendente">a confirmar</span></li></ul>
         </li>
         <li class="equipe-cartao">
           <figure class="foto equipe-foto-real"><img src="assets/fotos/intercambistas/sara-t-italia.webp" alt="Sara T., intercambista da Itália no Distrito 4571" width="280" height="350" loading="lazy"></figure>
           <h3 class="equipe-funcao">Itália</h3>
           <p class="equipe-nome">Sara T.</p>
-          <ul class="equipe-info"><li>Rotary Club anfitrião <span class="pendente">a confirmar</span></li></ul>
         </li>
       </ul>
-      <p class="legenda" style="margin-top:var(--esp-5)">Um cartão por intercambista, com fotos publicadas com autorização dos responsáveis. As demais fotos e os clubes anfitriões: <span class="pendente">a confirmar com a coordenação</span>.</p>
+      <p class="legenda" style="margin-top:var(--esp-5)">Um cartão por intercambista, com fotos publicadas com autorização dos responsáveis.</p>
       <p style="margin-top:var(--esp-4)"><a class="link-seta" href="#inbounds" data-rota-link>Guia para os inbounds, em inglês, espanhol e português</a></p>
     </div>
   </div>
@@ -2470,7 +2410,7 @@ h2.titulo-longo{font-size:clamp(1.9rem,1.2rem + 2.4vw,3rem);line-height:1.05}
           <h2 class="titulo-condensado">Longa Duração</h2>
           <p class="lead">Um ano letivo inteiro, cerca de 10 a 11 meses, morando com famílias anfitriãs e estudando em escola local. É a experiência mais profunda que o programa oferece.</p>
           <ul style="margin-top:var(--esp-4);display:flex;flex-direction:column;gap:var(--esp-3);list-style:none;padding:0">
-            <li style="display:flex;gap:var(--esp-3)"><svg width="20" height="20" style="color:var(--rotary-azure);flex:none;margin-top:.2rem" aria-hidden="true"><use href="#i-check"/></svg><span><strong>Idade:</strong> no edital 2025/26, de 15 anos a 17 anos e 6 meses na data do embarque, cursando o Ensino Médio. O regulamento do distrito fala em até 18 anos incompletos <span class="pendente">a comissão precisa unificar a regra</span>.</span></li>
+            <li style="display:flex;gap:var(--esp-3)"><svg width="20" height="20" style="color:var(--rotary-azure);flex:none;margin-top:.2rem" aria-hidden="true"><use href="#i-check"/></svg><span><strong>Idade:</strong> no edital 2025/26, de 15 anos a 17 anos e 6 meses na data do embarque, cursando o Ensino Médio.</span></li>
             <li style="display:flex;gap:var(--esp-3)"><svg width="20" height="20" style="color:var(--rotary-azure);flex:none;margin-top:.2rem" aria-hidden="true"><use href="#i-check"/></svg><span><strong>Famílias:</strong> você mora com mais de uma família anfitriã ao longo do ano, em geral três, conforme o distrito anfitrião. Cada mudança é um recomeço que ensina.</span></li>
             <li style="display:flex;gap:var(--esp-3)"><svg width="20" height="20" style="color:var(--rotary-azure);flex:none;margin-top:.2rem" aria-hidden="true"><use href="#i-check"/></svg><span><strong>Escola:</strong> matrícula em escola local, com mensalidade coberta pelo programa no destino.</span></li>
             <li style="display:flex;gap:var(--esp-3)"><svg width="20" height="20" style="color:var(--rotary-azure);flex:none;margin-top:.2rem" aria-hidden="true"><use href="#i-check"/></svg><span><strong>Mesada:</strong> o clube anfitrião paga uma mesada mensal para as suas pequenas despesas.</span></li>
@@ -2596,7 +2536,7 @@ h2.titulo-longo{font-size:clamp(1.9rem,1.2rem + 2.4vw,3rem);line-height:1.05}
         <figure class="foto" style="min-height:24rem"><img src="assets/fotos/voluntarios.webp" alt="Voluntários trabalhando na margem de um rio" width="1200" height="840" loading="lazy"></figure>
         <div>
           <h2 class="titulo-condensado titulo-longo">Intercâmbio de Serviço das Novas Gerações</h2>
-          <div class="aviso aviso-info" style="margin:var(--esp-2) 0 var(--esp-4)"><p><strong>Para maiores de 18.</strong> O NGSE deixou de ser programa oficial do Rotary International em julho de 2024; os distritos podem mantê-lo por conta própria. O Distrito 4571 mantém o programa: as regras abaixo são as do edital de 2025-26. Edital do próximo ciclo: <span class="pendente">a confirmar</span>.</p></div>
+          <div class="aviso aviso-info" style="margin:var(--esp-2) 0 var(--esp-4)"><p><strong>Para maiores de 18.</strong> O NGSE deixou de ser programa oficial do Rotary International em julho de 2024; os distritos podem mantê-lo por conta própria. O Distrito 4571 mantém o programa: as regras abaixo são as do edital de 2025-26.</p></div>
           <p class="lead">Para universitários, estudantes de cursos técnicos e jovens profissionais: estágio vocacional não remunerado num distrito do Rotary no exterior ou no Brasil, sempre individual, combinando experiência profissional, serviço voluntário e vivência em outra cultura.</p>
           <ul style="margin-top:var(--esp-4);display:flex;flex-direction:column;gap:var(--esp-3);list-style:none;padding:0">
             <li style="display:flex;gap:var(--esp-3)"><svg width="20" height="20" style="color:var(--rotary-azure);flex:none;margin-top:.2rem" aria-hidden="true"><use href="#i-check"/></svg><span><strong>Idade:</strong> de 18 a 30 anos na data da inscrição.</span></li>
@@ -2679,7 +2619,7 @@ h2.titulo-longo{font-size:clamp(1.9rem,1.2rem + 2.4vw,3rem);line-height:1.05}
     <div class="container">
       <div class="cabecalho-secao">
         <h2 class="titulo-condensado">Quem pode participar</h2>
-        <p class="lead">No último edital publicado (ciclo 2025/26), a Longa Duração exigiu idade mínima de 15 anos e máxima de 17 anos e 6 meses na data do embarque. Alguns distritos parceiros aceitam jovens com 18 anos completos, sem garantia de vaga. O regulamento do distrito, de 2025, fala em até 18 anos incompletos <span class="pendente">a comissão precisa unificar a regra</span>.</p>
+        <p class="lead">No último edital publicado (ciclo 2025/26), a Longa Duração exigiu idade mínima de 15 anos e máxima de 17 anos e 6 meses na data do embarque. Alguns distritos parceiros aceitam jovens com 18 anos completos, sem garantia de vaga.</p>
       </div>
       <div class="grade grade-2">
         <article class="cartao">
@@ -2715,7 +2655,7 @@ h2.titulo-longo{font-size:clamp(1.9rem,1.2rem + 2.4vw,3rem);line-height:1.05}
         </article>
       </div>
       <div class="aviso aviso-info">
-        <p><strong>Bolsas, Programa Jovem Destaque:</strong> no ciclo 2025/26, o distrito abriu 1 vaga de bolsista para estudante de escola pública com renda familiar de até 3 salários mínimos, ou bolsista integral de escola particular. O bolsista fica isento das taxas, e o clube e o distrito cobrem passaporte, visto, fundo de emergência, passagem e seguro, com vaga buscada na América do Sul, na América Central ou no México. Leia o <a href="docs/edital-008-jovem-destaque-2025-26.pdf" target="_blank" rel="noopener">Edital 008 (PDF)</a>. Situação no ciclo vigente: <span class="pendente">confirmar vigência e critérios</span>.</p>
+        <p><strong>Bolsas, Programa Jovem Destaque:</strong> no ciclo 2025/26, o distrito abriu 1 vaga de bolsista para estudante de escola pública com renda familiar de até 3 salários mínimos, ou bolsista integral de escola particular. O bolsista fica isento das taxas, e o clube e o distrito cobrem passaporte, visto, fundo de emergência, passagem e seguro, com vaga buscada na América do Sul, na América Central ou no México. Leia o <a href="docs/edital-008-jovem-destaque-2025-26.pdf" target="_blank" rel="noopener">Edital 008 (PDF)</a>.</p>
       </div>
     </div>
   </div>
@@ -2726,7 +2666,7 @@ h2.titulo-longo{font-size:clamp(1.9rem,1.2rem + 2.4vw,3rem);line-height:1.05}
       <div class="cabecalho-secao">
         <h2 class="titulo-condensado">Países e vagas do ciclo</h2>
         <p class="lead">Hoje o distrito tem parceria com Alemanha, Itália, México, Taiwan, França, República Tcheca e Romênia, entre outros. As vagas de cada país dependem dos acordos firmados a cada ciclo, e a lista oficial sai com o edital.</p>
-        <p style="margin-top:var(--esp-3)">Número de vagas por país: <span class="pendente">a confirmar no edital do ciclo</span></p>
+        
       </div>
       <ul class="grade-paises" id="grade-paises">
         <!-- Cartões de país gerados por JS a partir de DADOS.paises -->
@@ -2779,7 +2719,7 @@ h2.titulo-longo{font-size:clamp(1.9rem,1.2rem + 2.4vw,3rem);line-height:1.05}
       </div>
 
       <h3 style="margin-top:var(--esp-7);margin-bottom:var(--esp-3)">Valores de referência</h3>
-      <p style="margin-bottom:var(--esp-4)">Os <strong>valores do ciclo vigente do Distrito 4571 são definidos no edital</strong>. Publicaremos aqui assim que confirmados: <span class="pendente">TAXA DE INSCRIÇÃO e TAXA DISTRITAL DO D4571: a confirmar com a Comissão Distrital</span>. Para a família se planejar, esta é a ordem de grandeza praticada por outros distritos brasileiros no ciclo 2026-27:</p>
+      <p style="margin-bottom:var(--esp-4)">Os <strong>valores do ciclo vigente do Distrito 4571 são definidos no edital</strong>. Para a família se planejar, esta é a ordem de grandeza praticada por outros distritos brasileiros no ciclo 2026-27:</p>
       <div class="tabela-scroll">
         <table class="tabela-custos">
           <caption class="sr-only">Faixas de valores de referência praticadas por outros distritos brasileiros, que não são os valores do Distrito 4571</caption>
@@ -2791,7 +2731,7 @@ h2.titulo-longo{font-size:clamp(1.9rem,1.2rem + 2.4vw,3rem);line-height:1.05}
             <tr><td>Taxa distrital de participação (parcelada)</td><td class="valor">R$ 14.000 a R$ 21.200</td></tr>
           </tbody>
           <tfoot>
-            <tr><td>Valores do Distrito 4571</td><td class="valor"><span class="pendente">definidos no edital do ciclo vigente</span></td></tr>
+            <tr><td>Valores do Distrito 4571</td><td class="valor">definidos no edital de cada ciclo</td></tr>
           </tfoot>
         </table>
       </div>
@@ -2801,7 +2741,7 @@ h2.titulo-longo{font-size:clamp(1.9rem,1.2rem + 2.4vw,3rem);line-height:1.05}
       </div>
 
       <h3 style="margin-top:var(--esp-7);margin-bottom:var(--esp-3)">Simule o custo total do seu ano</h3>
-      <p style="margin-bottom:var(--esp-4)"><span class="rotulo-ilustrativo">Simulador ilustrativo</span> Preencha estimativas para os itens por conta da família e veja o total. Os campos já trazem exemplos didáticos: troque pelos seus números.</p>
+      <p style="margin-bottom:var(--esp-4)">Preencha estimativas para os itens por conta da família e veja o total. Os campos já trazem exemplos didáticos: troque pelos seus números.</p>
       <div class="tabela-scroll">
         <table class="tabela-custos" id="tabela-simulador">
           <caption class="sr-only">Simulador de custo total: informe valores estimados por item</caption>
@@ -2852,19 +2792,6 @@ h2.titulo-longo{font-size:clamp(1.9rem,1.2rem + 2.4vw,3rem);line-height:1.05}
         <div class="doc-cartao">
           <div class="doc-icone"><svg width="22" height="22" aria-hidden="true"><use href="#i-doc"/></svg></div>
           <div class="doc-corpo">
-            <h3>Edital do Processo Seletivo, <span class="pendente">ciclo 20XX/20XX</span></h3>
-            <p class="legenda">Regulamento completo do ciclo vigente, com idades, valores, datas e critérios.</p>
-            <div class="doc-meta">
-              <span class="selo selo-vigente">Vigente</span>
-              <span>Versão de <span class="pendente">DD/MM/AAAA</span></span>
-              <span>PDF · <span class="pendente">tamanho</span></span>
-            </div>
-          </div>
-          <a class="botao botao-primario botao-pequeno" href="#documentos" data-rota-link aria-label="Baixar o edital vigente (documento pendente de publicação)"><svg width="16" height="16" aria-hidden="true"><use href="#i-download"/></svg> Baixar</a>
-        </div>
-        <div class="doc-cartao">
-          <div class="doc-icone"><svg width="22" height="22" aria-hidden="true"><use href="#i-doc"/></svg></div>
-          <div class="doc-corpo">
             <h3>Regulamento P.I.I.J. Longa Duração (assinado)</h3>
             <p class="legenda">Regulamento assinado do programa de Longa Duração do distrito, de setembro de 2025, recuperado do site anterior.</p>
             <div class="doc-meta">
@@ -2907,7 +2834,7 @@ h2.titulo-longo{font-size:clamp(1.9rem,1.2rem + 2.4vw,3rem);line-height:1.05}
     <div class="container">
       <div class="cabecalho-secao">
         <h2 class="titulo-condensado">Calendário e prazos</h2>
-        <p class="lead">Nos ciclos anteriores, as inscrições abriram entre julho e agosto e fecharam entre setembro e outubro. Por exemplo: 01/08 a 30/09/2022 (ciclo 2023/24) e 15/07 a 25/10/2023 (ciclo 2024/25) e 30/06 a 06/09/2025 (ciclo 2025/26), com prorrogações. As datas do ciclo vigente são definidas no edital: <span class="pendente">DATAS DO CICLO VIGENTE: a confirmar</span></p>
+        <p class="lead">Nos ciclos anteriores, as inscrições abriram entre julho e agosto e fecharam entre setembro e outubro. Por exemplo: 01/08 a 30/09/2022 (ciclo 2023/24) e 15/07 a 25/10/2023 (ciclo 2024/25) e 30/06 a 06/09/2025 (ciclo 2025/26), com prorrogações. As datas de cada ciclo são definidas no edital.</p>
       </div>
       <div id="prazos-resumo" class="grade grade-3">
         <!-- Cartões de prazo gerados por JS conforme estado do ciclo -->
@@ -3214,14 +3141,14 @@ h2.titulo-longo{font-size:clamp(1.9rem,1.2rem + 2.4vw,3rem);line-height:1.05}
           <button type="submit" class="botao botao-primario botao-grande">Enviar candidatura</button>
           <a class="botao botao-secundario" href="#quero-hospedar" data-rota-link>Voltar</a>
         </div>
-        <p class="legenda" style="margin-top:var(--esp-4)">Protótipo: este formulário não envia dados. A validação e a confirmação são simuladas em memória, no seu navegador.</p>
+        <p class="legenda" style="margin-top:var(--esp-4)">As respostas deste formulário ainda não chegam à equipe. Para falar com a gente agora, chame no <a href="https://wa.me/5512981552955" target="_blank" rel="noopener">WhatsApp (12) 98155-2955</a>.</p>
       </form>
 
       <div class="tela-sucesso" id="hospedar-sucesso" hidden tabindex="-1">
         <div class="icone-sucesso"><svg aria-hidden="true"><use href="#i-check"/></svg></div>
-        <h2>Candidatura recebida. Obrigado!</h2>
-        <p>A coordenação de famílias anfitriãs entra em contato pelo WhatsApp informado em até <span class="pendente">N dias úteis, definir prazo de resposta</span> para uma primeira conversa.</p>
-        <p>Enquanto isso, conheça a <a href="#protecao" data-rota-link>política de Proteção à Juventude</a> e veja <a href="#depoimentos" data-rota-link>histórias de famílias anfitriãs</a>.</p>
+        <h2>Obrigado pelo interesse!</h2>
+        <p>Para seguir com a candidatura, fale com a coordenação de famílias anfitriãs pelo <a href="https://wa.me/5512981552955" target="_blank" rel="noopener">WhatsApp (12) 98155-2955</a>.</p>
+        <p>Enquanto isso, conheça a <a href="#protecao" data-rota-link>política de Proteção à Juventude</a> e veja os <a href="#depoimentos" data-rota-link>depoimentos dos intercambistas</a>.</p>
       </div>
     </div>
   </div>
@@ -3387,14 +3314,14 @@ h2.titulo-longo{font-size:clamp(1.9rem,1.2rem + 2.4vw,3rem);line-height:1.05}
         <div class="form-acoes">
           <button type="submit" class="botao botao-primario botao-grande" id="i-enviar">Enviar interesse</button>
         </div>
-        <p class="legenda" style="margin-top:var(--esp-4)">Protótipo: este formulário não envia dados. A validação e a confirmação são simuladas em memória, no seu navegador.</p>
+        <p class="legenda" style="margin-top:var(--esp-4)">As respostas deste formulário ainda não chegam à equipe. Para falar com a gente agora, chame no <a href="https://wa.me/5512981552955" target="_blank" rel="noopener">WhatsApp (12) 98155-2955</a>.</p>
       </form>
 
       <div class="tela-sucesso" id="interesse-sucesso" hidden tabindex="-1">
         <div class="icone-sucesso"><svg aria-hidden="true"><use href="#i-check"/></svg></div>
-        <h2>Interesse registrado. Bem-vindo à jornada!</h2>
-        <p id="interesse-sucesso-msg">Um voluntário do Rotary Club da sua região entra em contato pelo e-mail ou WhatsApp informado em até <span class="pendente">N dias úteis, definir prazo de resposta</span> para orientar você e a sua família.</p>
-        <p>Enquanto isso: leia o <a href="#quero-ir-edital" data-rota-link>edital vigente</a> e confira o <a href="#calendario" data-rota-link>calendário do ciclo</a>.</p>
+        <h2>Obrigado pelo interesse!</h2>
+        <p id="interesse-sucesso-msg">Para seguir, fale com a equipe pelo <a href="https://wa.me/5512981552955" target="_blank" rel="noopener">WhatsApp (12) 98155-2955</a>. Ela indica o Rotary Club da sua região.</p>
+        <p>Enquanto isso: leia o <a href="#quero-ir-edital" data-rota-link>edital</a> e confira o <a href="#calendario" data-rota-link>calendário do ciclo</a>.</p>
       </div>
     </div>
   </div>
@@ -3543,8 +3470,7 @@ h2.titulo-longo{font-size:clamp(1.9rem,1.2rem + 2.4vw,3rem);line-height:1.05}
             <span class="rotulo" id="w-historico-rotulo">Histórico escolar e boletim (PDF) <span aria-hidden="true">*</span></span>
             <label class="upload-simulado" for="w-historico">
               <svg width="22" height="22" style="margin-inline:auto" aria-hidden="true"><use href="#i-download"/></svg>
-              Clique para anexar o histórico e o boletim<br>
-              <span class="legenda">(upload simulado no protótipo: nenhum arquivo é enviado)</span>
+              Clique para anexar o histórico e o boletim
               <input type="file" id="w-historico" name="wHistorico" accept=".pdf,.jpg,.png" aria-describedby="w-historico-erro" aria-labelledby="w-historico-rotulo">
               <span class="upload-nome" id="w-historico-nome"></span>
             </label>
@@ -3682,21 +3608,21 @@ h2.titulo-longo{font-size:clamp(1.9rem,1.2rem + 2.4vw,3rem);line-height:1.05}
             <select class="campo" id="w-clube" name="wClube" required aria-describedby="w-clube-erro w-clube-dica">
               <option value="">Selecione a cidade do clube…</option>
             </select>
-            <p class="dica" id="w-clube-dica">Todo candidato precisa ser apresentado por um Rotary Club do distrito. Se ainda não tem contato com um clube, escolha a sua cidade e a comissão faz a ponte. O diretório completo de clubes será publicado: <span class="pendente">diretório de clubes do D4571</span></p>
+            <p class="dica" id="w-clube-dica">Todo candidato precisa ser apresentado por um Rotary Club do distrito. Se ainda não tem contato com um clube, escolha a sua cidade e a comissão faz a ponte.</p>
             <p class="erro-msg" id="w-clube-erro"></p>
           </div>
           <div class="aviso aviso-info">
-            <p><strong>Taxa de inscrição no processo seletivo:</strong> <span class="pendente">VALOR DA TAXA DE INSCRIÇÃO, definido no edital do ciclo</span>. O pagamento é orientado pelo clube ou pela comissão após a conferência da inscrição: <strong>nenhum pagamento é feito por este site</strong>.</p>
+            <p><strong>Taxa de inscrição no processo seletivo:</strong> definida no edital de cada ciclo. O pagamento é orientado pelo clube ou pela comissão após a conferência da inscrição: <strong>nenhum pagamento é feito por este site</strong>.</p>
           </div>
           <fieldset class="form-grupo" style="border:none">
             <legend class="rotulo">Termos e consentimentos <span aria-hidden="true">*</span></legend>
             <div class="form-check">
               <input type="checkbox" id="w-termo" name="wTermo" required aria-describedby="w-termos-erro">
-              <label for="w-termo">Li e aceito o <strong>termo de compromisso</strong> do processo seletivo <span class="pendente">texto do termo: anexar do edital</span>.</label>
+              <label for="w-termo">Li e aceito o <strong>termo de compromisso</strong> do processo seletivo.</label>
             </div>
             <div class="form-check">
               <input type="checkbox" id="w-imagem" name="wImagem" required aria-describedby="w-termos-erro">
-              <label for="w-imagem">Autorizo o <strong>uso de imagem</strong> do candidato em materiais do programa, nos termos da autorização oficial <span class="pendente">texto da autorização: anexar</span>.</label>
+              <label for="w-imagem">Autorizo o <strong>uso de imagem</strong> do candidato em materiais do programa, nos termos da autorização oficial.</label>
             </div>
             <div class="form-check">
               <input type="checkbox" id="w-lgpd" name="wLgpd" required aria-describedby="w-termos-erro">
@@ -3718,7 +3644,7 @@ h2.titulo-longo{font-size:clamp(1.9rem,1.2rem + 2.4vw,3rem);line-height:1.05}
           <button type="button" class="botao botao-primario botao-grande" id="wizard-avancar">Avançar →</button>
           <button type="submit" class="botao botao-dourado botao-grande" id="wizard-enviar" hidden>Enviar inscrição</button>
         </div>
-        <p class="legenda" style="margin-top:var(--esp-4)">Protótipo: nada é enviado nem armazenado. Os dados vivem apenas em memória enquanto a página está aberta. Em produção, esta inscrição exigirá backend seguro e conformidade LGPD para dados de menores.</p>
+        <p class="legenda" style="margin-top:var(--esp-4)">As respostas deste formulário ainda não chegam à equipe. Para falar com a gente agora, chame no <a href="https://wa.me/5512981552955" target="_blank" rel="noopener">WhatsApp (12) 98155-2955</a>.</p>
       </form>
 
       <div class="tela-sucesso" id="inscricao-sucesso" hidden tabindex="-1">
@@ -3786,11 +3712,11 @@ h2.titulo-longo{font-size:clamp(1.9rem,1.2rem + 2.4vw,3rem);line-height:1.05}
         <article class="cartao" id="inbounds-contacts">
           <div class="cartao-icone"><svg aria-hidden="true"><use href="#i-telefone"/></svg></div>
           <h3>Contacts and emergency</h3>
-          <p>Brazil emergency numbers: <strong>190</strong> (police), <strong>192</strong> (ambulance / SAMU), <strong>193</strong> (fire). District YEP contacts: phone (12) 3621-9440, WhatsApp +55 12 98155-2955. Inbound coordinator: <span class="pendente">name and 24h contact, to be confirmed</span>.</p>
+          <p>Brazil emergency numbers: <strong>190</strong> (police), <strong>192</strong> (ambulance / SAMU), <strong>193</strong> (fire). District YEP contacts: phone (12) 3621-9440, WhatsApp +55 12 98155-2955.</p>
         </article>
       </div>
       <div class="aviso aviso-info">
-        <p><strong>Your survival kit:</strong> the district hands every inbound a welcome guide with host family etiquette, slang, and money tips. <span class="pendente">Welcome guide file, to be published</span></p>
+        <p><strong>Your survival kit:</strong> the district hands every inbound a welcome guide with host family etiquette, slang, and money tips.</p>
       </div>
     </div>
   </div>
@@ -3828,7 +3754,7 @@ h2.titulo-longo{font-size:clamp(1.9rem,1.2rem + 2.4vw,3rem);line-height:1.05}
         <article class="cartao">
           <div class="cartao-icone"><svg aria-hidden="true"><use href="#i-telefone"/></svg></div>
           <h3>Contactos y emergencias</h3>
-          <p>Números de emergencia en Brasil: <strong>190</strong> (policía), <strong>192</strong> (ambulancia / SAMU), <strong>193</strong> (bomberos). Contactos del distrito: teléfono (12) 3621-9440, WhatsApp +55 12 98155-2955. Coordinación de inbounds: <span class="pendente">nombre y contacto 24 h, a confirmar</span>.</p>
+          <p>Números de emergencia en Brasil: <strong>190</strong> (policía), <strong>192</strong> (ambulancia / SAMU), <strong>193</strong> (bomberos). Contactos del distrito: teléfono (12) 3621-9440, WhatsApp +55 12 98155-2955.</p>
         </article>
       </div>
     </div>
@@ -3867,7 +3793,7 @@ h2.titulo-longo{font-size:clamp(1.9rem,1.2rem + 2.4vw,3rem);line-height:1.05}
         <article class="cartao">
           <div class="cartao-icone"><svg aria-hidden="true"><use href="#i-telefone"/></svg></div>
           <h3>Contatos e emergência</h3>
-          <p>Emergências no Brasil: <strong>190</strong> (polícia), <strong>192</strong> (SAMU), <strong>193</strong> (bombeiros). Contatos do distrito: telefone (12) 3621-9440, WhatsApp +55 12 98155-2955. Coordenação de inbounds: <span class="pendente">nome e contato 24 h, a confirmar</span>.</p>
+          <p>Emergências no Brasil: <strong>190</strong> (polícia), <strong>192</strong> (SAMU), <strong>193</strong> (bombeiros). Contatos do distrito: telefone (12) 3621-9440, WhatsApp +55 12 98155-2955.</p>
         </article>
       </div>
     </div>
@@ -3939,7 +3865,7 @@ h2.titulo-longo{font-size:clamp(1.9rem,1.2rem + 2.4vw,3rem);line-height:1.05}
           <p>Pessoa de confiança designada para cada intercambista: o primeiro ouvido para dúvidas e problemas. Por regra de proteção, <strong>não pode</strong> ser membro da família anfitriã e deve estar preparado para encaminhar qualquer alegação pela via correta.</p>
         </article>
       </div>
-      <p style="margin-top:var(--esp-5)">Treinamentos de oficiais e conselheiros: <span class="pendente">agenda de treinamentos do ciclo, a confirmar</span></p>
+      
     </div>
   </div>
 
@@ -3949,20 +3875,6 @@ h2.titulo-longo{font-size:clamp(1.9rem,1.2rem + 2.4vw,3rem);line-height:1.05}
         <article class="cartao">
           <h2 style="font-size:var(--fs-xl)">Acordo do clube do ciclo</h2>
           <p style="margin-top:var(--esp-3)">Para participar do ciclo, o clube assina o acordo anual com a comissão distrital, formalizando responsabilidades de patrocínio e hospedagem, e mantém-se em dia com os requisitos de certificação do Rotary International.</p>
-          <div class="doc-cartao" style="margin-top:var(--esp-4)">
-            <div class="doc-icone"><svg width="22" height="22" aria-hidden="true"><use href="#i-doc"/></svg></div>
-            <div class="doc-corpo">
-              <h3>Acordo do Clube, <span class="pendente">ciclo 20XX/20XX</span></h3>
-              <div class="doc-meta"><span class="selo selo-contorno">A publicar</span><span><span class="pendente">arquivo e data, a confirmar</span></span></div>
-            </div>
-          </div>
-        </article>
-        <article class="cartao" id="clubes-materiais">
-          <h2 style="font-size:var(--fs-xl)">Materiais de divulgação</h2>
-          <p style="margin-top:var(--esp-3)">Kit para o clube divulgar o programa: cartaz para escolas, post para redes sociais, roteiro de palestra e folheto para pais. Tudo dentro da identidade visual do Rotary.</p>
-          <ul style="margin-top:var(--esp-4);list-style:none;padding:0;display:flex;flex-direction:column;gap:var(--esp-3)">
-            <li class="doc-cartao"><div class="doc-icone"><svg width="22" height="22" aria-hidden="true"><use href="#i-download"/></svg></div><div class="doc-corpo"><h3>Kit de divulgação do ciclo</h3><div class="doc-meta"><span class="selo selo-contorno">A publicar</span><span><span class="pendente">materiais a produzir com a comissão</span></span></div></div></li>
-          </ul>
         </article>
       </div>
       <div class="cartao" style="margin-top:var(--esp-6)">
@@ -4021,7 +3933,7 @@ h2.titulo-longo{font-size:clamp(1.9rem,1.2rem + 2.4vw,3rem);line-height:1.05}
             <li>A sede do <strong>Rotary International é notificada em até 72 horas</strong>.</li>
             <li>A <strong>investigação cabe integralmente às autoridades</strong>, não ao Rotary. O distrito coopera e acompanha, sem jamais conduzir apuração própria no lugar da polícia.</li>
           </ol>
-          <p style="font-size:var(--fs-sm);margin-top:var(--esp-4)"><strong>Para denunciar:</strong> fale com o Representante Distrital de Proteção aos Jovens (<span class="pendente">nome e contato direto do representante, a confirmar</span>) ou com qualquer adulto de confiança da rede do programa.</p>
+          <p style="font-size:var(--fs-sm);margin-top:var(--esp-4)"><strong>Para denunciar:</strong> fale com o Representante Distrital de Proteção aos Jovens ou com qualquer adulto de confiança da rede do programa.</p>
         </article>
       </div>
 
@@ -4043,13 +3955,6 @@ h2.titulo-longo{font-size:clamp(1.9rem,1.2rem + 2.4vw,3rem);line-height:1.05}
       </div>
 
       <div class="grade grade-2" style="margin-top:var(--esp-7)">
-        <div class="doc-cartao">
-          <div class="doc-icone"><svg width="22" height="22" aria-hidden="true"><use href="#i-doc"/></svg></div>
-          <div class="doc-corpo">
-            <h3>Política Distrital de Proteção à Juventude</h3>
-            <div class="doc-meta"><span class="selo selo-contorno">A publicar</span><span><span class="pendente">documento oficial do distrito, a confirmar</span></span></div>
-          </div>
-        </div>
         <div class="doc-cartao">
           <div class="doc-icone"><svg width="22" height="22" aria-hidden="true"><use href="#i-escudo"/></svg></div>
           <div class="doc-corpo">
@@ -4222,7 +4127,7 @@ h2.titulo-longo{font-size:clamp(1.9rem,1.2rem + 2.4vw,3rem);line-height:1.05}
         <article class="cartao"><h3>Relatórios</h3><p>O intercambista manda relatórios a cada dois meses para a coordenação de outbounds do distrito.</p><p class="legenda">Regulamento, item 4.8.</p></article>
         <article class="cartao"><h3>Viagens</h3><p>Só com aprovação por escrito do distrito anfitrião, do clube e dos pais, com o roteiro completo, e nunca sozinho. Viagens extras são pagas pela família.</p><p class="legenda">Regulamento, itens 10.7 e 12.5.</p></article>
         <article class="cartao"><h3>Parentes no país</h3><p>Parentes ou amigos que morem no país anfitrião não têm autoridade sobre o estudante: durante o intercâmbio, ele fica sob a tutela do programa.</p><p class="legenda">Regulamento, item 12.2.</p></article>
-        <article class="cartao"><h3>Visitas</h3><p>Combine qualquer visita antes com a comissão, porque ela depende das regras do distrito anfitrião. <span class="pendente">confirmar a orientação oficial sobre visitas</span></p></article>
+        <article class="cartao"><h3>Visitas</h3><p>Combine qualquer visita antes com a comissão, porque ela depende das regras do distrito anfitrião.</p></article>
       </div>
     </div>
   </div>
@@ -4324,13 +4229,6 @@ h2.titulo-longo{font-size:clamp(1.9rem,1.2rem + 2.4vw,3rem);line-height:1.05}
     <div class="container">
       <h2 id="documentos-edital" style="font-size:var(--fs-xl);margin-bottom:var(--esp-4)">Edital e regulamento</h2>
       <div class="grade grade-2" style="margin-bottom:var(--esp-7)">
-        <div class="doc-cartao">
-          <div class="doc-icone"><svg width="22" height="22" aria-hidden="true"><use href="#i-doc"/></svg></div>
-          <div class="doc-corpo">
-            <h3>Edital do Processo Seletivo, <span class="pendente">ciclo 20XX/20XX</span></h3>
-            <div class="doc-meta"><span class="selo selo-vigente">Vigente</span><span>Versão de <span class="pendente">DD/MM/AAAA</span></span></div>
-          </div>
-        </div>
         <div class="doc-cartao"><div class="doc-icone"><svg width="22" height="22" aria-hidden="true"><use href="#i-doc"/></svg></div><div class="doc-corpo"><h3>Regulamento P.I.I.J. Longa Duração (assinado, set/2025)</h3><div class="doc-meta"><span class="selo selo-historico">Confirmar vigência</span><span>PDF · 565 KB</span><a href="docs/regulamento-piij-longa-duracao.pdf" target="_blank" rel="noopener">Baixar</a></div></div></div>
       </div>
 
@@ -4415,7 +4313,6 @@ h2.titulo-longo{font-size:clamp(1.9rem,1.2rem + 2.4vw,3rem);line-height:1.05}
         <div class="doc-cartao"><div class="doc-icone"><svg width="22" height="22" aria-hidden="true"><use href="#i-doc"/></svg></div><div class="doc-corpo"><h3>Ficha de apresentação e aprovação do candidato</h3><p class="legenda">Preenchida pelo Rotary Club patrocinador.</p><div class="doc-meta"><span class="selo selo-historico">Ciclo 2025/26</span><span>DOCX · 33 KB</span><a href="docs/2-ficha-apresentacao-aprovacao-candidato.docx" target="_blank" rel="noopener">Baixar</a></div></div></div>
         <div class="doc-cartao"><div class="doc-icone"><svg width="22" height="22" aria-hidden="true"><use href="#i-doc"/></svg></div><div class="doc-corpo"><h3>Termo de compromisso do clube patrocinador</h3><p class="legenda">Compromissos do Rotary Club que apresenta o candidato.</p><div class="doc-meta"><span class="selo selo-historico">Ciclo 2025/26</span><span>DOCX · 37 KB</span><a href="docs/5-termo-compromisso-clube-patrocinador.docx" target="_blank" rel="noopener">Baixar</a></div></div></div>
         <div class="doc-cartao"><div class="doc-icone"><svg width="22" height="22" aria-hidden="true"><use href="#i-doc"/></svg></div><div class="doc-corpo"><h3>Instruções do processo de seleção</h3><p class="legenda">Passo a passo operacional do processo seletivo do PIJ.</p><div class="doc-meta"><span class="selo selo-historico">Ciclo 2025/26</span><span>DOCX · 35 KB</span><a href="docs/1-instrucoes-processo-selecao.docx" target="_blank" rel="noopener">Baixar</a></div></div></div>
-        <div class="doc-cartao"><div class="doc-icone"><svg width="22" height="22" aria-hidden="true"><use href="#i-doc"/></svg></div><div class="doc-corpo"><h3>Autorização de uso de imagem</h3><div class="doc-meta"><span class="selo selo-contorno">A publicar</span><span><span class="pendente">arquivo do ciclo, a confirmar</span></span></div></div></div>
       </div>
 
       <h2 id="documentos-amizade" style="font-size:var(--fs-xl);margin-bottom:var(--esp-4)">Intercâmbio da Amizade</h2>
@@ -4545,7 +4442,7 @@ h2.titulo-longo{font-size:clamp(1.9rem,1.2rem + 2.4vw,3rem);line-height:1.05}
     <div class="container">
       <nav class="trilha" aria-label="Você está em"><a href="#inicio" data-rota-link>Início</a> › <span aria-current="page">Calendário</span></nav>
       <h1 id="calendario-titulo" class="titulo-condensado">Calendário do ciclo</h1>
-      <p class="lead">Cronograma, atividades e prazos, do lançamento do edital ao embarque. As datas oficiais são as do edital: <span class="pendente">DATAS DO CICLO VIGENTE: a confirmar</span></p>
+      <p class="lead">Cronograma, atividades e prazos, do lançamento do edital ao embarque. As datas oficiais são as do edital de cada ciclo.</p>
     </div>
   </div>
   <div class="secao">
@@ -4568,27 +4465,47 @@ h2.titulo-longo{font-size:clamp(1.9rem,1.2rem + 2.4vw,3rem);line-height:1.05}
     <div class="container">
       <nav class="trilha" aria-label="Você está em"><a href="#inicio" data-rota-link>Início</a> › <span aria-current="page">Depoimentos e galeria</span></nav>
       <h1 id="depoimentos-titulo" class="titulo-condensado">Depoimentos e galeria</h1>
-      <p class="lead">Histórias reais convertem mais que qualquer folheto. <span class="rotulo-ilustrativo" style="background:var(--branco)">Conteúdo ilustrativo, a substituir por depoimentos reais autorizados</span></p>
+      <p class="lead">Recados dos intercambistas e fotos do programa.</p>
     </div>
   </div>
   <div class="secao">
     <div class="container">
-      <div class="grade grade-3" id="depoimentos-grade">
-        <!-- Cartões gerados por JS a partir de DADOS.depoimentos -->
-      </div>
+      <ul class="videos-depo">
+        <li class="video-depo">
+          <a class="video-depo-capa" href="assets/videos/depoimento-pedro-c-suica.mp4" data-video="assets/videos/depoimento-pedro-c-suica.mp4" data-legenda="assets/videos/depoimento-pedro-c-suica.vtt" data-poster="assets/fotos/intercambistas/depoimento-pedro-c-suica.webp" data-titulo="Pedro C., na Suíça">
+            <img src="assets/fotos/intercambistas/depoimento-pedro-c-suica-capa.webp" alt="" width="640" height="360" loading="lazy">
+            <span class="video-depo-play" aria-hidden="true"></span>
+            <span class="video-depo-duracao" aria-hidden="true">0:40</span>
+            <span class="sr-only">Assistir ao depoimento de Pedro C., na Suíça (40 segundos, com legendas)</span>
+          </a>
+          <p class="video-depo-nome">Pedro C.</p>
+          <p class="video-depo-info">Suíça</p>
+        </li>
+        <li class="video-depo">
+          <a class="video-depo-capa" href="assets/videos/depoimento-livia-l-tchequia.mp4" data-video="assets/videos/depoimento-livia-l-tchequia.mp4" data-legenda="assets/videos/depoimento-livia-l-tchequia.vtt" data-poster="assets/fotos/intercambistas/depoimento-livia-l-tchequia.webp" data-titulo="Lívia L., na República Tcheca">
+            <img src="assets/fotos/intercambistas/depoimento-livia-l-tchequia-capa.webp" alt="" width="640" height="360" loading="lazy">
+            <span class="video-depo-play" aria-hidden="true"></span>
+            <span class="video-depo-duracao" aria-hidden="true">0:43</span>
+            <span class="sr-only">Assistir ao depoimento de Lívia L., na República Tcheca (43 segundos, com legendas)</span>
+          </a>
+          <p class="video-depo-nome">Lívia L.</p>
+          <p class="video-depo-info">República Tcheca</p>
+        </li>
+      </ul>
 
       <div class="cabecalho-secao" style="margin-top:var(--esp-8)">
         <h2 class="titulo-condensado">Galeria</h2>
         <p class="lead">Toda foto publicada aqui passa antes por um termo de autorização de uso de imagem, que, para menores de 18 anos, é assinado pelos pais ou responsáveis. Sem termo, sem foto: é política do programa.</p>
       </div>
-      <div class="grade grade-3">
-        <figure class="foto-placeholder"><svg aria-hidden="true"><use href="#i-camera"/></svg><figcaption>Chegada de inbounds no aeroporto, com abraços e cartazes de boas-vindas.</figcaption></figure>
-        <figure class="foto-placeholder"><svg aria-hidden="true"><use href="#i-camera"/></svg><figcaption>Outbounds no treinamento de orientação, em dinâmica de grupo.</figcaption></figure>
-        <figure class="foto-placeholder"><svg aria-hidden="true"><use href="#i-camera"/></svg><figcaption>Intercambista estrangeiro em aula em escola do distrito.</figcaption></figure>
-        <figure class="foto-placeholder"><svg aria-hidden="true"><use href="#i-camera"/></svg><figcaption>Famílias anfitriãs e inbounds em passeio pela região.</figcaption></figure>
-        <figure class="foto-placeholder"><svg aria-hidden="true"><use href="#i-camera"/></svg><figcaption>Blazer coberto de broches e flâmulas, o "diário de bordo" de todo intercambista.</figcaption></figure>
-        <figure class="foto-placeholder"><svg aria-hidden="true"><use href="#i-camera"/></svg><figcaption>Encontro distrital de intercambistas, com bandeiras dos países participantes.</figcaption></figure>
+      <div class="galeria-exterior">
+        <figure><img src="assets/fotos/intercambistas/grupo-outbounds-banners.webp" alt="Grupo de outbounds de 2026-27, de blazer com pins, entre os banners do Rotary Youth Exchange e do Distrito 4571" width="666" height="888" loading="lazy"><figcaption>Outbounds de 2026-27 com os banners do programa</figcaption></figure>
+        <figure><img src="assets/fotos/intercambistas/exterior-victor-r-laura-c-italia.webp" alt="Victor R. e Laura C., enrolados na bandeira do Brasil, sorriem lado a lado na Itália" width="960" height="773" loading="lazy"><figcaption>Victor R. e Laura C., Itália</figcaption></figure>
+        <figure><img src="assets/fotos/intercambistas/exterior-isa-a-romenia-castelo.webp" alt="Isa A. em frente ao Castelo de Peleș, na Romênia" width="720" height="960" loading="lazy"><figcaption>Isa A. no Castelo de Peleș, Romênia</figcaption></figure>
+        <figure><img src="assets/fotos/intercambistas/grupo-parque-capivari.webp" alt="Grupo de intercambistas de blazer numa moldura de bondinho do Parque Capivari" width="666" height="444" loading="lazy"><figcaption>Intercambistas no Parque Capivari, em Campos do Jordão</figcaption></figure>
+        <figure><img src="assets/fotos/intercambistas/exterior-victor-r-italia-rotary.webp" alt="Victor R. fala ao microfone num encontro do Rotary na Itália, com bandeiras ao fundo" width="960" height="639" loading="lazy"><figcaption>Victor R. num encontro do Rotary, Itália</figcaption></figure>
+        <figure><img src="assets/fotos/intercambistas/exterior-alice-r-romenia-muralha.webp" alt="Alice R. sentada numa muralha de tijolos, na Romênia" width="718" height="960" loading="lazy"><figcaption>Alice R. numa muralha, Romênia</figcaption></figure>
       </div>
+      <p style="margin-top:var(--esp-5)"><a class="link-seta" href="#intercambistas" data-rota-link>Conheça os intercambistas de 2026-27</a></p>
     </div>
   </div>
 </section>
@@ -4601,7 +4518,7 @@ h2.titulo-longo{font-size:clamp(1.9rem,1.2rem + 2.4vw,3rem);line-height:1.05}
     <div class="container">
       <nav class="trilha" aria-label="Você está em"><a href="#inicio" data-rota-link>Início</a> › <span aria-current="page">Notícias</span></nav>
       <h1 id="noticias-titulo" class="titulo-condensado">Notícias</h1>
-      <p class="lead">Avisos oficiais, prorrogações, eventos e conquistas do programa. <span class="rotulo-ilustrativo" style="background:var(--branco)">Conteúdo ilustrativo de exemplo</span></p>
+      <p class="lead">Avisos oficiais, prorrogações, eventos e conquistas do programa.</p>
     </div>
   </div>
   <div class="secao">
@@ -4645,7 +4562,7 @@ h2.titulo-longo{font-size:clamp(1.9rem,1.2rem + 2.4vw,3rem);line-height:1.05}
             </li>
             <li class="doc-cartao">
               <div class="doc-icone"><svg width="22" height="22" aria-hidden="true"><use href="#i-mail"/></svg></div>
-              <div class="doc-corpo"><h3>E-mail institucional</h3><p class="legenda">No último edital (2025/26): contato.rye@intercambiod4571.org</p><div class="doc-meta"><span class="pendente">confirmar o domínio oficial: hoje aparecem intercambiod4571.org.br, .org, .com.br e um Gmail</span></div></div>
+              <div class="doc-corpo"><h3>E-mail institucional</h3><p class="legenda">No último edital (2025/26): contato.rye@intercambiod4571.org</p></div>
             </li>
             <li class="doc-cartao">
               <div class="doc-icone"><svg width="22" height="22" aria-hidden="true"><use href="#i-instagram"/></svg></div>
@@ -4658,7 +4575,7 @@ h2.titulo-longo{font-size:clamp(1.9rem,1.2rem + 2.4vw,3rem);line-height:1.05}
             </li>
             <li class="doc-cartao">
               <div class="doc-icone"><svg width="22" height="22" aria-hidden="true"><use href="#i-casa"/></svg></div>
-              <div class="doc-corpo"><h3>Endereço da secretaria</h3><p class="legenda">Programa de Intercâmbio de Jovens, Distrito 4571<br>Rua Cap. Emydio Moreira, 109, Ponte Alta, Aparecida/SP, CEP 12572-072</p><div class="doc-meta"><span class="pendente">endereço do último edital (2025/26), confirmar vigência</span></div></div>
+              <div class="doc-corpo"><h3>Endereço da secretaria</h3><p class="legenda">Programa de Intercâmbio de Jovens, Distrito 4571<br>Rua Cap. Emydio Moreira, 109, Ponte Alta, Aparecida/SP, CEP 12572-072</p></div>
             </li>
           </ul>
         </div>
@@ -4690,22 +4607,22 @@ h2.titulo-longo{font-size:clamp(1.9rem,1.2rem + 2.4vw,3rem);line-height:1.05}
   <div class="secao">
     <div class="container" style="max-width:52rem">
       <h2 style="font-size:var(--fs-xl);margin-bottom:var(--esp-3)">Quem somos e por que tratamos dados</h2>
-      <p>O Programa de Intercâmbio de Jovens do Rotary no Distrito 4571 é conduzido por voluntários. Tratamos dados pessoais exclusivamente para operar o programa: receber manifestações de interesse, conduzir o processo seletivo, organizar hospedagens e cumprir obrigações do Rotary International. Controlador dos dados: <span class="pendente">ENTIDADE LEGAL RESPONSÁVEL E CNPJ, a confirmar (ver pendência jurídica sobre a associação do programa)</span>.</p>
+      <p>O Programa de Intercâmbio de Jovens do Rotary no Distrito 4571 é conduzido por voluntários. Tratamos dados pessoais exclusivamente para operar o programa: receber manifestações de interesse, conduzir o processo seletivo, organizar hospedagens e cumprir obrigações do Rotary International.</p>
       <h2 style="font-size:var(--fs-xl);margin:var(--esp-6) 0 var(--esp-3)">Dados de menores de idade</h2>
       <p>Dados de crianças e adolescentes são tratados no melhor interesse do menor, nos termos do art. 14 da LGPD, com <strong>consentimento específico e em destaque dado por ao menos um dos pais ou responsável legal</strong>. Todos os nossos formulários coletam esse consentimento de forma explícita, com linguagem clara.</p>
       <h2 style="font-size:var(--fs-xl);margin:var(--esp-6) 0 var(--esp-3)">O que coletamos e por quanto tempo</h2>
       <ul style="display:flex;flex-direction:column;gap:var(--esp-2)">
-        <li><strong>Formulário de interesse:</strong> dados de contato e escolaridade, para roteamento ao clube local. Retenção: <span class="pendente">prazo de retenção, a definir</span>.</li>
+        <li><strong>Formulário de interesse:</strong> dados de contato e escolaridade, para roteamento ao clube local.</li>
         <li><strong>Inscrição no processo seletivo:</strong> dados cadastrais, escolares, familiares e de saúde exigidos pelo edital. Retenção conforme obrigações do processo e do RI.</li>
         <li><strong>Candidatura de família anfitriã:</strong> dados de contato e do domicílio, para triagem.</li>
       </ul>
       <h2 style="font-size:var(--fs-xl);margin:var(--esp-6) 0 var(--esp-3)">Uso de imagem</h2>
       <p>Nenhuma foto ou vídeo de participante é publicado sem <strong>termo de autorização de uso de imagem</strong>, que, para menores de 18 anos, é assinado pelos pais ou responsáveis. Isso vale para o site, redes sociais e materiais impressos.</p>
       <h2 style="font-size:var(--fs-xl);margin:var(--esp-6) 0 var(--esp-3)">Seus direitos</h2>
-      <p>Você (ou o responsável legal) pode solicitar acesso, correção, portabilidade e eliminação dos dados, além de revogar consentimentos, pelo canal: <span class="pendente">E-MAIL DO ENCARREGADO (DPO), a definir</span>.</p>
+      <p>Você (ou o responsável legal) pode solicitar acesso, correção, portabilidade e eliminação dos dados, além de revogar consentimentos, pelos canais da página <a href="#contato" data-rota-link>Contato</a>.</p>
       <h2 style="font-size:var(--fs-xl);margin:var(--esp-6) 0 var(--esp-3)">Cookies</h2>
       <p>Este protótipo não usa cookies nem qualquer armazenamento do navegador: por isso não exibe banner de consentimento. Em produção, se houver cookies, o banner vai listar os que forem de fato usados.</p>
-      <p class="legenda" style="margin-top:var(--esp-6)">Versão desta política: protótipo, <span class="pendente">revisão jurídica pendente antes da publicação</span>.</p>
+      
     </div>
   </div>
 </section>
@@ -4793,11 +4710,11 @@ h2.titulo-longo{font-size:clamp(1.9rem,1.2rem + 2.4vw,3rem);line-height:1.05}
         <img src="assets/logo-oficial.png" alt="Rotary Distrito 4571, Intercâmbio Rotário da Amizade" width="723" height="183" style="height:3.2rem;width:auto;display:block">
       </span>
       <p class="rodape-roda"><span><strong>Intercâmbio de Jovens do Distrito 4571</strong> · YEP D4571<br>Criando Impacto Duradouro. Rio de Janeiro e São Paulo.</span></p>
-      <p>Este site é mantido por voluntários do Distrito 4571 do Rotary International. · <a href="#privacidade" data-rota-link>Política de Privacidade e LGPD</a> · <button type="button" id="abrir-demo" style="color:var(--rotary-powder-blue);text-decoration:underline;font-size:inherit">Painel do protótipo: ciclo e pendências</button></p>
-      <p>Contato: (12) 3621-9440 · WhatsApp (12) 98155-2955 · <span class="pendente">e-mail institucional a confirmar</span></p>
+      <p>Este site é mantido por voluntários do Distrito 4571 do Rotary International. · <a href="#privacidade" data-rota-link>Política de Privacidade e LGPD</a></p>
+      <p>Contato: (12) 3621-9440 · WhatsApp (12) 98155-2955</p>
       <details class="creditos-fotos" style="font-size:var(--fs-xs)">
         <summary style="cursor:pointer">Créditos das fotos</summary>
-        <p style="margin-top:var(--esp-2);max-width:none">Fotos ilustrativas do Unsplash, de uso livre pela licença Unsplash, a substituir por fotos do distrito com termo de autorização. Autores: Alex Lujan, Cameron Cox, Pim de Boer, Agustin Diaz Gargiulo, gustavo nacht, Luke Porter, nika tchokhonelidze, National Cancer Institute, Sidral Mundet, Brelyn Bashrum, Naassom Azevedo, Markus McKay, Mathias Reding, Pretty Pink, LARAM, Thomas Tucker, William Zhang, Umberto di Capua, Ana Carolina, Samuel Nascimento da Silva e The Tampa Bay Estuary Program. Lista completa com links em assets/fotos/CREDITOS.md. Fotos dos intercambistas 2026-27: acervo do distrito, publicadas com autorização dos responsáveis.</p>
+        <p style="margin-top:var(--esp-2);max-width:none">Algumas fotos são do Unsplash, de uso livre pela licença Unsplash. Autores: Alex Lujan, Cameron Cox, Pim de Boer, Agustin Diaz Gargiulo, gustavo nacht, Luke Porter, nika tchokhonelidze, National Cancer Institute, Sidral Mundet, Brelyn Bashrum, Naassom Azevedo, Markus McKay, Mathias Reding, Pretty Pink, LARAM, Thomas Tucker, William Zhang, Umberto di Capua, Ana Carolina, Samuel Nascimento da Silva e The Tampa Bay Estuary Program. <a href="assets/fotos/CREDITOS.md" target="_blank" rel="noopener">Lista completa de créditos</a>. Fotos dos intercambistas 2026-27: acervo do distrito, publicadas com autorização dos responsáveis.</p>
       </details>
     </div>
   </div>
@@ -4847,20 +4764,6 @@ h2.titulo-longo{font-size:clamp(1.9rem,1.2rem + 2.4vw,3rem);line-height:1.05}
   <video controls playsinline preload="none"></video>
 </dialog>
 
-<!-- ══════════════════════════════════════════════════════════════════════════
-     PAINEL DEMO (apenas protótipo): alterna estados do ciclo de inscrições
-     ══════════════════════════════════════════════════════════════════════════ -->
-<div class="painel-demo" id="painel-demo" role="region" aria-label="Demonstração de estados do ciclo" hidden>
-  <h2>Painel do protótipo <button type="button" class="modal-fechar" id="fechar-demo" aria-label="Fechar painel" style="float:right;width:1.8rem;height:1.8rem;font-size:1rem">×</button></h2>
-  <p class="legenda" style="margin-bottom:var(--esp-3)">Recurso do protótipo para a Comissão ver o portal em cada fase do ciclo e conferir o que ainda falta.</p>
-  <div class="form-check" style="margin-bottom:var(--esp-3)"><input type="checkbox" id="demo-revisao"><label for="demo-revisao">Destacar conteúdo pendente</label></div>
-  <div class="opcoes" role="group" aria-label="Escolher estado">
-    <button type="button" class="opcao" data-demo-estado="nao-abertas">Inscrições ainda não abertas</button>
-    <button type="button" class="opcao" data-demo-estado="abertas" aria-pressed="true">Inscrições abertas</button>
-    <button type="button" class="opcao" data-demo-estado="encerrando">Encerrando (&lt; 15 dias)</button>
-    <button type="button" class="opcao" data-demo-estado="encerradas">Inscrições encerradas</button>
-  </div>
-</div>
 
 <style>
 /* Ajustes finais dependentes de JS */
@@ -4876,11 +4779,11 @@ body.sem-scroll{overflow:hidden}
      edital do ciclo vigente.
    ══════════════════════════════════════════════════════════════════════════ */
 const CICLO = {
-  rotulo: '20XX/20XX',            // ex.: '2027/2028' — A CONFIRMAR no edital
-  rotuloPendente: true,
-  inicioInscricoes: '2026-08-01', // DEMO — A CONFIRMAR
-  fimInscricoes: '2026-10-31',    // DEMO — A CONFIRMAR
-  estadoForcado: null             // controlado pelo painel de demonstração
+  rotulo: '',                     // ex.: '2027/2028', quando sair o edital
+  rotuloPendente: false,
+  inicioInscricoes: null,         // 'AAAA-MM-DD' do edital; sem data, o site mostra "aguardando edital"
+  fimInscricoes: null,
+  estadoForcado: null
 };
 
 /* ══════════════════════════════════════════════════════════════════════════
@@ -4892,71 +4795,48 @@ const DADOS = {};
    "certificados" lista os clubes certificados para o Intercâmbio no ciclo
    2025/26 (Edital 007, item 18). A certificação é anual. */
 DADOS.cidades = [
-  { nome:'Taubaté', uf:'SP', regiao:'Vale do Paraíba' , certificados:['RC de Taubaté'] },
-  { nome:'São José dos Campos', uf:'SP', regiao:'Vale do Paraíba' , certificados:['RC de São José dos Campos', 'RC de São José dos Campos-Leste', 'RC de São José dos Campos-Satélite', 'RC de São José dos Campos-Sul'] },
+  { nome:'Taubaté', uf:'SP', regiao:'Vale do Paraíba' , certificados:['Rotary Club de Taubaté'] },
+  { nome:'São José dos Campos', uf:'SP', regiao:'Vale do Paraíba' , certificados:['Rotary Club de São José dos Campos', 'Rotary Club de São José dos Campos-Leste', 'Rotary Club de São José dos Campos-Satélite', 'Rotary Club de São José dos Campos-Sul'] },
   { nome:'Jacareí', uf:'SP', regiao:'Vale do Paraíba' },
   { nome:'Caçapava', uf:'SP', regiao:'Vale do Paraíba' },
-  { nome:'Pindamonhangaba', uf:'SP', regiao:'Vale do Paraíba' , certificados:['RC de Pindamonhangaba'] },
-  { nome:'Guaratinguetá', uf:'SP', regiao:'Vale do Paraíba' , certificados:['RC de Guaratinguetá-Terra das Garças'] },
-  { nome:'Aparecida', uf:'SP', regiao:'Vale do Paraíba' , certificados:['RC de Aparecida'] },
+  { nome:'Pindamonhangaba', uf:'SP', regiao:'Vale do Paraíba' , certificados:['Rotary Club de Pindamonhangaba'] },
+  { nome:'Guaratinguetá', uf:'SP', regiao:'Vale do Paraíba' , certificados:['Rotary Club de Guaratinguetá-Terra das Garças'] },
+  { nome:'Aparecida', uf:'SP', regiao:'Vale do Paraíba' , certificados:['Rotary Club de Aparecida'] },
   { nome:'Lorena', uf:'SP', regiao:'Vale do Paraíba' },
-  { nome:'Cruzeiro', uf:'SP', regiao:'Vale do Paraíba' , certificados:['RC de Cruzeiro', 'RC de Cruzeiro-Mantiqueira'] },
+  { nome:'Cruzeiro', uf:'SP', regiao:'Vale do Paraíba' , certificados:['Rotary Club de Cruzeiro', 'Rotary Club de Cruzeiro-Mantiqueira'] },
   { nome:'Cunha', uf:'SP', regiao:'Vale do Paraíba' },
   { nome:'Piquete', uf:'SP', regiao:'Vale do Paraíba' },
   { nome:'Roseira', uf:'SP', regiao:'Vale do Paraíba' },
   { nome:'Potim', uf:'SP', regiao:'Vale do Paraíba' },
-  { nome:'Campos do Jordão', uf:'SP', regiao:'Serra da Mantiqueira' , certificados:['RC de Campos do Jordão'] },
-  { nome:'Guararema', uf:'SP', regiao:'Vale do Paraíba' , certificados:['RC de Guararema'] },
-  { nome:'Caraguatatuba', uf:'SP', regiao:'Litoral Norte' , certificados:['RC de Caraguatatuba-Poiares'] },
+  { nome:'Campos do Jordão', uf:'SP', regiao:'Serra da Mantiqueira' , certificados:['Rotary Club de Campos do Jordão'] },
+  { nome:'Guararema', uf:'SP', regiao:'Vale do Paraíba' , certificados:['Rotary Club de Guararema'] },
+  { nome:'Caraguatatuba', uf:'SP', regiao:'Litoral Norte' , certificados:['Rotary Club de Caraguatatuba-Poiares'] },
   { nome:'São Sebastião', uf:'SP', regiao:'Litoral Norte' },
-  { nome:'Ilhabela', uf:'SP', regiao:'Litoral Norte' , certificados:['RC de Ilhabela'] },
-  { nome:'Ubatuba', uf:'SP', regiao:'Litoral Norte' , certificados:['RC de Ubatuba'] },
-  { nome:'Rio de Janeiro', uf:'RJ', regiao:'Capital' , certificados:['RC do Rio de Janeiro', 'RC de Bangu', 'RC de Copacabana', 'RC do Rio de Janeiro-Dois Irmãos', 'RC do Rio de Janeiro-Lagoa', 'RC do Rio de Janeiro-Maracanã', 'RC do Rio de Janeiro-Sernambetiba', 'RC do Rio de Janeiro-Vésper'] },
+  { nome:'Ilhabela', uf:'SP', regiao:'Litoral Norte' , certificados:['Rotary Club de Ilhabela'] },
+  { nome:'Ubatuba', uf:'SP', regiao:'Litoral Norte' , certificados:['Rotary Club de Ubatuba'] },
+  { nome:'Rio de Janeiro', uf:'RJ', regiao:'Capital' , certificados:['Rotary Club do Rio de Janeiro', 'Rotary Club de Bangu', 'Rotary Club de Copacabana', 'Rotary Club do Rio de Janeiro-Dois Irmãos', 'Rotary Club do Rio de Janeiro-Lagoa', 'Rotary Club do Rio de Janeiro-Maracanã', 'Rotary Club do Rio de Janeiro-Sernambetiba', 'Rotary Club do Rio de Janeiro-Vésper'] },
   { nome:'Petrópolis', uf:'RJ', regiao:'Região Serrana' },
   { nome:'Nova Iguaçu', uf:'RJ', regiao:'Baixada Fluminense' },
   { nome:'Duque de Caxias', uf:'RJ', regiao:'Baixada Fluminense' },
-  { nome:'Belford Roxo', uf:'RJ', regiao:'Baixada Fluminense' , certificados:['RC de Belford Roxo Lote 15'] },
+  { nome:'Belford Roxo', uf:'RJ', regiao:'Baixada Fluminense' , certificados:['Rotary Club de Belford Roxo Lote 15'] },
   { nome:'Nilópolis', uf:'RJ', regiao:'Baixada Fluminense' },
   { nome:'Mesquita', uf:'RJ', regiao:'Baixada Fluminense' },
   { nome:'Queimados', uf:'RJ', regiao:'Baixada Fluminense' },
-  { nome:'Volta Redonda', uf:'RJ', regiao:'Sul Fluminense' , certificados:['RC de Volta Redonda-Leste'] },
-  { nome:'Barra Mansa', uf:'RJ', regiao:'Sul Fluminense' , certificados:['RC de Barra Mansa-Alvorada'] },
-  { nome:'Barra do Piraí', uf:'RJ', regiao:'Sul Fluminense' , certificados:['RC de Barra do Piraí'] },
+  { nome:'Volta Redonda', uf:'RJ', regiao:'Sul Fluminense' , certificados:['Rotary Club de Volta Redonda-Leste'] },
+  { nome:'Barra Mansa', uf:'RJ', regiao:'Sul Fluminense' , certificados:['Rotary Club de Barra Mansa-Alvorada'] },
+  { nome:'Barra do Piraí', uf:'RJ', regiao:'Sul Fluminense' , certificados:['Rotary Club de Barra do Piraí'] },
   { nome:'Resende', uf:'RJ', regiao:'Sul Fluminense' },
-  { nome:'Valença', uf:'RJ', regiao:'Sul Fluminense' , certificados:['RC de Valença-Centenário'] },
+  { nome:'Valença', uf:'RJ', regiao:'Sul Fluminense' , certificados:['Rotary Club de Valença-Centenário'] },
   { nome:'Angra dos Reis', uf:'RJ', regiao:'Costa Verde' },
-  { nome:'Engenheiro Paulo de Frontin', uf:'RJ', regiao:'Centro-Sul Fluminense' , certificados:['RC de Engenheiro Paulo de Frontin'] }
+  { nome:'Engenheiro Paulo de Frontin', uf:'RJ', regiao:'Centro-Sul Fluminense' , certificados:['Rotary Club de Engenheiro Paulo de Frontin'] }
 ];
 
 /* Depoimentos — FICTÍCIOS, apenas para demonstrar o componente.
    Substituir por depoimentos reais com termo de autorização assinado. */
-DADOS.depoimentos = [
-  { nome:'Marina S.', origem:'Taubaté, SP', destino:'Alemanha', ano:'20XX',
-    texto:'Cheguei sem falar uma palavra de alemão e voltei sonhando no idioma. Minhas famílias anfitriãs viraram minhas famílias para sempre. Passei um Natal de neve que conto até hoje.',
-    fotoDesc:'Retrato documental de intercambista em cidade alemã' },
-  { nome:'Pedro H.', origem:'Petrópolis, RJ', destino:'Taiwan', ano:'20XX',
-    texto:'O Rotary me deu o que nenhuma agência vende: uma rede de gente que cuida. Quando fiquei doente, tinha conselheiro, família e clube inteiro por perto em menos de uma hora.',
-    fotoDesc:'Intercambista em mercado noturno em Taiwan' },
-  { nome:'Família Oliveira', origem:'Volta Redonda, RJ', destino:'anfitriã de intercambista da França', ano:'20XX',
-    texto:'Recebemos a Chloé por um trimestre e a casa nunca mais foi a mesma, no melhor sentido. Nossos filhos ganharam uma irmã francesa e a nossa mesa ganhou histórias novas.',
-    fotoDesc:'Família anfitriã e intercambista cozinhando juntas' },
-  { nome:'Luiza M.', origem:'São José dos Campos, SP', destino:'Finlândia', ano:'20XX',
-    texto:'A prova, a entrevista, as orientações… o processo é sério, e ainda bem. Embarquei preparada, sabendo exatamente quem procurar em qualquer situação. Melhor ano da minha vida.',
-    fotoDesc:'Intercambista com blazer de flâmulas em aeroporto' }
-];
+DADOS.depoimentos = [];
 
 /* Notícias — EXEMPLOS ILUSTRATIVOS para demonstrar o componente. */
-DADOS.noticias = [
-  { data:'05/08/20XX', titulo:'Inscrições do novo ciclo: o que muda este ano',
-    resumo:'Resumo das novidades do edital, prazos e documentos exigidos. Conteúdo ilustrativo, a substituir pela primeira notícia real do ciclo.',
-    fotoDesc:'Estudantes em orientação distrital' },
-  { data:'18/07/20XX', titulo:'Inbounds do próximo ciclo já têm cidades definidas',
-    resumo:'Os clubes anfitriões se preparam para receber os estudantes estrangeiros. Conteúdo ilustrativo.',
-    fotoDesc:'Mapa com marcações de cidades do distrito' },
-  { data:'30/06/20XX', titulo:'Encontro de famílias anfitriãs reúne veteranas e novatas',
-    resumo:'Troca de experiências entre famílias que já hospedaram e as que vão receber pela primeira vez. Conteúdo ilustrativo.',
-    fotoDesc:'Roda de conversa entre famílias' }
-];
+DADOS.noticias = [];
 
 /* Países parceiros informados pela coordenação do programa em 13/12/2026.
    As vagas de cada ciclo saem no edital. */
@@ -5390,6 +5270,7 @@ function datasDoEstado(estado){
 }
 function estadoCiclo(){
   if (CICLO.estadoForcado) return CICLO.estadoForcado;
+  if (!CICLO.inicioInscricoes || !CICLO.fimInscricoes) return 'aguardando';
   const hoje = hojeZero();
   const ini = new Date(CICLO.inicioInscricoes+'T00:00:00');
   const fim = new Date(CICLO.fimInscricoes+'T00:00:00');
@@ -5410,19 +5291,24 @@ function renderFaixa(){
   const contador = $('#faixa-contador');
   const link = $('#faixa-link');
   faixa.dataset.estado = estado;
-  const notaDemo = ' <span class="legenda" style="color:inherit">· datas de demonstração</span>';
+  if (estado==='aguardando'){
+    msg.textContent = 'As inscrições para o próximo ciclo abrem com o novo edital.';
+    contador.hidden = true;
+    link.textContent = 'Quero ser avisado'; link.setAttribute('href','#interesse');
+    return;
+  }
   if (estado==='abertas' || estado==='encerrando'){
     const dias = Math.max(0, Math.round((fim-hojeZero())/DIA_MS));
-    msg.innerHTML = `Inscrições para o intercâmbio ${rotuloCicloHTML()} <strong>abertas até ${fmtData(fim)}</strong>.`+notaDemo;
+    msg.innerHTML = `Inscrições para o intercâmbio ${rotuloCicloHTML()} <strong>abertas até ${fmtData(fim)}</strong>.`;
     contador.hidden = false;
     contador.textContent = estado==='encerrando' ? `Últimos ${dias} dias` : `Faltam ${dias} dias`;
     link.textContent = 'Inscreva-se'; link.setAttribute('href','#interesse');
   } else if (estado==='encerradas'){
-    msg.innerHTML = `Inscrições para o intercâmbio ${rotuloCicloHTML()} <strong>encerradas</strong> em ${fmtData(fim)}.`+notaDemo;
+    msg.innerHTML = `Inscrições para o intercâmbio ${rotuloCicloHTML()} <strong>encerradas</strong> em ${fmtData(fim)}.`;
     contador.hidden = false; contador.textContent = 'Encerradas';
     link.textContent = 'Avise-me do próximo ciclo'; link.setAttribute('href','#interesse');
   } else {
-    msg.innerHTML = `Inscrições para o intercâmbio ${rotuloCicloHTML()} <strong>ainda não abertas</strong>, com abertura prevista para ${fmtData(ini)}.`+notaDemo;
+    msg.innerHTML = `Inscrições para o intercâmbio ${rotuloCicloHTML()} <strong>ainda não abertas</strong>, com abertura prevista para ${fmtData(ini)}.`;
     contador.hidden = false; contador.textContent = 'Em breve';
     link.textContent = 'Quero ser avisado'; link.setAttribute('href','#interesse');
   }
@@ -5434,17 +5320,16 @@ function renderPrazosResumo(){
   const alvo = $('#prazos-resumo');
   if (!alvo) return;
   const cartoes = [
-    { titulo:'Abertura das inscrições', valor: fmtData(ini) },
-    { titulo:'Encerramento das inscrições', valor: fmtData(fim) },
+    { titulo:'Abertura das inscrições', valor: estado==='aguardando' ? null : fmtData(ini) },
+    { titulo:'Encerramento das inscrições', valor: estado==='aguardando' ? null : fmtData(fim) },
     { titulo:'Resultado e próximas etapas', valor: null }
   ];
   alvo.innerHTML = cartoes.map(c=>`
     <article class="cartao">
       <p class="noticia-data">${esc(c.titulo)}</p>
       <p style="font-size:var(--fs-xl);font-weight:var(--peso-bold);color:var(--rotary-royal-blue);margin-top:var(--esp-2)">
-        ${c.valor ? esc(c.valor) : '<span class="pendente" style="font-size:var(--fs-base)">datas no edital</span>'}
+        ${c.valor ? esc(c.valor) : '<span style="font-size:var(--fs-base)">No edital do ciclo</span>'}
       </p>
-      <p class="legenda" style="margin-top:var(--esp-2)">Datas demonstrativas, a confirmar no edital do ciclo.</p>
     </article>`).join('');
 }
 
@@ -5458,6 +5343,7 @@ function renderTimelineProcesso(){
     if (i===0){
       if (estado==='abertas'||estado==='encerrando'){ status='andamento'; selo='Em andamento'; data=`até ${fmtData(fim)}`; }
       else if (estado==='encerradas'){ status='concluida'; selo='Concluída'; data=`encerrada em ${fmtData(fim)}`; }
+      else if (estado==='aguardando'){ data='abre com o novo edital'; }
       else { data=`abre em ${fmtData(ini)}`; }
     }
     if (i===1 && estado==='encerradas'){ status='andamento'; selo='Em andamento'; }
@@ -5468,7 +5354,7 @@ function renderTimelineProcesso(){
         <h3>${esc(etapa.titulo)}</h3>
         <p class="etapa-meta">
           <span class="selo selo-status-${status}">${selo}</span>
-          <span class="etapa-data">${esc(data)} <span class="pendente">confirmar</span></span>
+          <span class="etapa-data">${esc(data)}</span>
         </p>
         <p>${esc(etapa.desc)}</p>
         ${etapa.aviso ? `<div class="aviso" style="margin-bottom:0"><p><strong>${esc(etapa.aviso)}</strong></p></div>` : ''}
@@ -5483,7 +5369,7 @@ function renderCalendario(){
   const estado = estadoCiclo();
   lista.innerHTML = DADOS.calendarioCiclo.map((item,i)=>{
     let status='futura', selo='Futura';
-    if (i===0 && estado!=='nao-abertas'){ status='concluida'; selo='Concluída'; }
+    if (i===0 && estado!=='nao-abertas' && estado!=='aguardando'){ status='concluida'; selo='Concluída'; }
     if (i===1){
       if (estado==='abertas'||estado==='encerrando'){ status='andamento'; selo='Em andamento'; }
       if (estado==='encerradas'){ status='concluida'; selo='Concluída'; }
@@ -5496,7 +5382,7 @@ function renderCalendario(){
         <h3>${esc(item.titulo)}</h3>
         <p class="etapa-meta">
           <span class="selo selo-status-${status}">${selo}</span>
-          <span class="etapa-data">${esc(item.quando)} · <span class="pendente">data oficial a confirmar</span></span>
+          <span class="etapa-data">${esc(item.quando)}</span>
         </p>
       </div>
     </li>`;
@@ -5510,7 +5396,7 @@ function aplicarEstadoCiclo(){
   renderTimelineProcesso();
   renderCalendario();
   const encerradas = (estado==='encerradas');
-  const naoAbertas = (estado==='nao-abertas');
+  const naoAbertas = (estado==='nao-abertas' || estado==='aguardando');
   const cta = $('.header-cta');
   if (cta) cta.textContent = (encerradas||naoAbertas) ? 'Avise-me' : 'Inscreva-se';
   const avisoQueroIr = $('#aviso-ciclo-encerrado');
@@ -5537,22 +5423,8 @@ function aplicarEstadoCiclo(){
   $$('[data-cta-outbound]').forEach(a=>{
     if (a.getAttribute('href')==='#inscricao') a.hidden = (encerradas||naoAbertas);
   });
-  /* Sincroniza painel demo */
-  $$('#painel-demo .opcao').forEach(b=>{
-    b.setAttribute('aria-pressed', String(b.dataset.demoEstado===estado));
-  });
 }
 
-/* Painel de demonstração de estados (recurso do protótipo) */
-$('#abrir-demo').addEventListener('click', ()=>{ $('#painel-demo').hidden=false; });
-$('#fechar-demo').addEventListener('click', ()=>{ $('#painel-demo').hidden=true; });
-$('#demo-revisao').addEventListener('change', e=>{ document.body.classList.toggle('revisao', e.target.checked); });
-$$('#painel-demo .opcao').forEach(b=>{
-  b.addEventListener('click', ()=>{
-    CICLO.estadoForcado = b.dataset.demoEstado;
-    aplicarEstadoCiclo();
-  });
-});
 
 /* ══════════════════════════════════════════════════════════════════════════
    RENDERS DE CONTEÚDO — depoimentos, notícias, países, FAQs
@@ -5564,14 +5436,14 @@ function renderCarrossel(){
   trilho.innerHTML = DADOS.depoimentos.map(d=>`
     <figure class="depoimento">
       <div class="depoimento-foto">
-        <div class="foto-placeholder" role="img" aria-label="${esc(d.fotoDesc)} (foto pendente)">
+        <div class="foto-placeholder" role="img" aria-label="${esc(d.fotoDesc)}">
           <svg aria-hidden="true"><use href="#i-camera"/></svg>
         </div>
       </div>
       <div>
         <blockquote><p>“${esc(d.texto)}”</p></blockquote>
         <figcaption>
-          <span class="dep-nome">${esc(d.nome)} <span class="rotulo-ilustrativo">exemplo ilustrativo</span></span>
+          <span class="dep-nome">${esc(d.nome)}</span>
           <span class="dep-rota">${esc(d.origem)} → ${esc(d.destino)} · ${esc(d.ano)}</span>
         </figcaption>
       </div>
@@ -5614,11 +5486,11 @@ function renderCarrossel(){
 function cartaoNoticia(n){
   return `
   <article class="cartao cartao-interativo noticia-cartao">
-    <div class="foto-placeholder" role="img" aria-label="${esc(n.fotoDesc)} (foto pendente)">
+    <div class="foto-placeholder" role="img" aria-label="${esc(n.fotoDesc)}">
       <svg aria-hidden="true"><use href="#i-camera"/></svg>
     </div>
     <div class="noticia-corpo">
-      <p class="noticia-data">${esc(n.data)} <span class="rotulo-ilustrativo">exemplo</span></p>
+      <p class="noticia-data">${esc(n.data)}</p>
       <h3>${esc(n.titulo)}</h3>
       <p>${esc(n.resumo)}</p>
       <a class="link-seta" href="#noticias" data-rota-link>Ler notícia<span class="sr-only">: ${esc(n.titulo)}</span></a>
@@ -5685,12 +5557,12 @@ function renderDepoimentosPagina(){
   grade.innerHTML = DADOS.depoimentos.map(d=>`
     <article class="cartao">
       <div class="depoimento-foto" style="margin-bottom:var(--esp-4)">
-        <div class="foto-placeholder" role="img" aria-label="${esc(d.fotoDesc)} (foto pendente)">
+        <div class="foto-placeholder" role="img" aria-label="${esc(d.fotoDesc)}">
           <svg aria-hidden="true"><use href="#i-camera"/></svg>
         </div>
       </div>
       <p class="serifado" style="font-style:italic;color:var(--rotary-royal-blue)">“${esc(d.texto)}”</p>
-      <p style="margin-top:var(--esp-3)"><strong>${esc(d.nome)}</strong> <span class="rotulo-ilustrativo">exemplo ilustrativo</span><br>
+      <p style="margin-top:var(--esp-3)"><strong>${esc(d.nome)}</strong><br>
       <span class="legenda">${esc(d.origem)} → ${esc(d.destino)} · ${esc(d.ano)}</span></p>
     </article>`).join('');
 }
@@ -6040,7 +5912,7 @@ function initFormInteresse(){
       ? `do <strong>${esc(clubeNominal)}</strong>`
       : (cidade ? `do <strong>Rotary Club responsável por ${esc(cidade.nome)}</strong>` : 'do <strong>distrito do Rotary da sua região</strong>');
     $('#interesse-sucesso-msg').innerHTML =
-      `Recebemos o seu interesse. Um voluntário ${destino} entra em contato pelo e-mail ou WhatsApp informado em até <span class="pendente">N dias úteis, definir prazo de resposta</span> para orientar você e a sua família.`;
+      `Para seguir, fale com a equipe pelo <a href="https://wa.me/5512981552955" target="_blank" rel="noopener">WhatsApp (12) 98155-2955</a>. Ela coloca você em contato com o voluntário ${destino}.`;
     form.hidden = true;
     const sucesso = $('#interesse-sucesso');
     sucesso.hidden = false;
