@@ -235,3 +235,24 @@ A avaliação do estudo de UX e a lista do que já foi aplicado estão em
 - Se a inscrição formal ficará no site ou com o clube, como manda o edital.
   O estudo recomenda que o site faça só uma pré-inscrição de três etapas, sem
   CPF, dados de saúde ou fotos.
+
+## Decisões do André em 28/12/2026
+
+- Formulários: continuam abertos como estão. Avisam que as respostas ainda não
+  chegam à equipe e indicam o WhatsApp (12) 98155-2955.
+- Arquivos internos (este PENDENCIAS.md, PLANO-UX.md e README.md): fora do site
+  publicado, pelo `_config.yml`. O repositório no GitHub continua público.
+- Domínio próprio: vem em breve. Quando chegar, configurar nas opções do Pages.
+- Notícias: página e links do menu fora do ar até haver notícia relevante. Para
+  reativar, recuperar a seção "PÁGINA: NOTÍCIAS" e os três links no commit
+  d2391c2 e preencher `DADOS.noticias`.
+- Confirmados: e-mail contato.rye@intercambiod4571.org e endereço de Aparecida;
+  87 clubes e 1.509 associados; Rotary Club de Piquete, Rotary Club de Jacareí e
+  Érica Ramos.
+- Visitas dos pais: o distrito não proíbe, mas desaconselha, porque atrapalham a
+  adaptação. Texto aplicado na página Para pais.
+- Revisão jurídica da política de privacidade: feita pela própria equipe do
+  intercâmbio.
+- Cookies: o site não usa; saiu o banner de consentimento, que nunca abria.
+- Em aberto: Alcione como presidente da comissão em 2026-27; prazo de guarda
+  dos dados pessoais (sugestão enviada ao André).

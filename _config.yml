@@ -1,0 +1,5 @@
+# GitHub Pages: os arquivos internos do projeto ficam fora do site publicado.
+exclude:
+  - PENDENCIAS.md
+  - PLANO-UX.md
+  - README.md

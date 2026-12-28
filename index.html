@@ -5,19 +5,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="description" content="Portal oficial do Programa de Intercâmbio de Jovens do Rotary, Distrito 4571 (Rio de Janeiro e São Paulo). Intercâmbio sem fins lucrativos para jovens de 13 a 30 anos, conforme a modalidade: longa duração, curta duração, camps e NGSE.">
 <title>Intercâmbio de Jovens | Rotary Distrito 4571</title>
-<!-- ══════════════════════════════════════════════════════════════════════════
-     PROTÓTIPO — PORTAL DO INTERCÂMBIO DE JOVENS · ROTARY DISTRITO 4571
-     ──────────────────────────────────────────────────────────────────────────
-     · Arquivo único, autossuficiente. HTML/CSS/JS puro, sem dependências.
-     · Estado exclusivamente em memória (nenhum uso de localStorage/sessionStorage).
-     · Todo dado não confirmado pela Comissão Distrital aparece como
-       placeholder visual [[entre colchetes duplos]] — ver "Lista de pendências".
-     · Depoimentos, notícias e países exibidos são EXEMPLOS ILUSTRATIVOS,
-       rotulados como tal na interface. Nada aqui deve ser publicado como fato
-       sem validação da Comissão Distrital de Intercâmbio de Jovens.
-     · O logo em SVG é uma APROXIMAÇÃO para o protótipo — substituir pelos
-       arquivos oficiais do Rotary Brand Center antes de publicar.
-     ────────────────────────────────────────────────────────────────────────── -->
+<!-- Portal do Intercâmbio de Jovens · Rotary Distrito 4571
+     Arquivo único, HTML/CSS/JS puro, sem dependências; estado só em memória (sem localStorage). -->
 <!-- Favicon: Mark of Excellence (roda) — uso permitido como avatar/favicon -->
 <link rel="icon" href='data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><g fill="%23F7A81B"><g><rect x="46.5" y="0" width="7" height="11" rx="2"/><rect x="46.5" y="0" width="7" height="11" rx="2" transform="rotate(15 50 50)"/><rect x="46.5" y="0" width="7" height="11" rx="2" transform="rotate(30 50 50)"/><rect x="46.5" y="0" width="7" height="11" rx="2" transform="rotate(45 50 50)"/><rect x="46.5" y="0" width="7" height="11" rx="2" transform="rotate(60 50 50)"/><rect x="46.5" y="0" width="7" height="11" rx="2" transform="rotate(75 50 50)"/><rect x="46.5" y="0" width="7" height="11" rx="2" transform="rotate(90 50 50)"/><rect x="46.5" y="0" width="7" height="11" rx="2" transform="rotate(105 50 50)"/><rect x="46.5" y="0" width="7" height="11" rx="2" transform="rotate(120 50 50)"/><rect x="46.5" y="0" width="7" height="11" rx="2" transform="rotate(135 50 50)"/><rect x="46.5" y="0" width="7" height="11" rx="2" transform="rotate(150 50 50)"/><rect x="46.5" y="0" width="7" height="11" rx="2" transform="rotate(165 50 50)"/><rect x="46.5" y="0" width="7" height="11" rx="2" transform="rotate(180 50 50)"/><rect x="46.5" y="0" width="7" height="11" rx="2" transform="rotate(195 50 50)"/><rect x="46.5" y="0" width="7" height="11" rx="2" transform="rotate(210 50 50)"/><rect x="46.5" y="0" width="7" height="11" rx="2" transform="rotate(225 50 50)"/><rect x="46.5" y="0" width="7" height="11" rx="2" transform="rotate(240 50 50)"/><rect x="46.5" y="0" width="7" height="11" rx="2" transform="rotate(255 50 50)"/><rect x="46.5" y="0" width="7" height="11" rx="2" transform="rotate(270 50 50)"/><rect x="46.5" y="0" width="7" height="11" rx="2" transform="rotate(285 50 50)"/><rect x="46.5" y="0" width="7" height="11" rx="2" transform="rotate(300 50 50)"/><rect x="46.5" y="0" width="7" height="11" rx="2" transform="rotate(315 50 50)"/><rect x="46.5" y="0" width="7" height="11" rx="2" transform="rotate(330 50 50)"/><rect x="46.5" y="0" width="7" height="11" rx="2" transform="rotate(345 50 50)"/></g><circle cx="50" cy="50" r="37" fill="none" stroke="%23F7A81B" stroke-width="8"/><g><rect x="47.5" y="20" width="5" height="26"/><rect x="47.5" y="20" width="5" height="26" transform="rotate(60 50 50)"/><rect x="47.5" y="20" width="5" height="26" transform="rotate(120 50 50)"/><rect x="47.5" y="20" width="5" height="26" transform="rotate(180 50 50)"/><rect x="47.5" y="20" width="5" height="26" transform="rotate(240 50 50)"/><rect x="47.5" y="20" width="5" height="26" transform="rotate(300 50 50)"/></g><circle cx="50" cy="50" r="11" fill="none" stroke="%23F7A81B" stroke-width="6"/><rect x="47.5" y="36" width="5" height="6"/></g></svg>'>
 <style>
@@ -1393,7 +1382,6 @@ h2.titulo-longo{font-size:clamp(1.9rem,1.2rem + 2.4vw,3rem);line-height:1.05}
         <li><a href="#documentos" data-rota-link>Documentos</a></li>
         <li><a href="#calendario" data-rota-link>Calendário</a></li>
         <li><a href="#depoimentos" data-rota-link>Depoimentos</a></li>
-        <li><a href="#noticias" data-rota-link>Notícias</a></li>
         <li><a href="#contato" data-rota-link>Contato</a></li>
       </ul>
     </nav>
@@ -1555,7 +1543,6 @@ h2.titulo-longo{font-size:clamp(1.9rem,1.2rem + 2.4vw,3rem);line-height:1.05}
         <li class="drawer-grupo"><a href="#documentos" data-rota-link>Documentos</a></li>
         <li class="drawer-grupo"><a href="#calendario" data-rota-link>Calendário</a></li>
         <li class="drawer-grupo"><a href="#depoimentos" data-rota-link>Depoimentos e galeria</a></li>
-        <li class="drawer-grupo"><a href="#noticias" data-rota-link>Notícias</a></li>
         <li class="drawer-grupo"><a href="#contato" data-rota-link>Contato</a></li>
       </ul>
     </nav>
@@ -3577,7 +3564,7 @@ h2.titulo-longo{font-size:clamp(1.9rem,1.2rem + 2.4vw,3rem);line-height:1.05}
             <p class="erro-msg" id="w-carta-pais-erro"></p>
           </div>
           <span class="rotulo">As cinco fotos exigidas <span aria-hidden="true">*</span></span>
-          <p class="dica" style="margin-bottom:var(--esp-3)">Fotos naturais, de boa qualidade. Uploads simulados no protótipo.</p>
+          <p class="dica" style="margin-bottom:var(--esp-3)">Fotos naturais, de boa qualidade.</p>
           <div class="grade" style="grid-template-columns:repeat(auto-fill,minmax(11rem,1fr));margin-bottom:var(--esp-5)">
             <label class="upload-simulado" for="w-foto1">Foto pessoal<input type="file" id="w-foto1" name="wFoto1" accept="image/*" aria-describedby="w-fotos-erro"><span class="upload-nome" id="w-foto1-nome"></span></label>
             <label class="upload-simulado" for="w-foto2">Com a família<input type="file" id="w-foto2" name="wFoto2" accept="image/*" aria-describedby="w-fotos-erro"><span class="upload-nome" id="w-foto2-nome"></span></label>
@@ -3590,8 +3577,7 @@ h2.titulo-longo{font-size:clamp(1.9rem,1.2rem + 2.4vw,3rem);line-height:1.05}
             <span class="rotulo" id="w-video-rotulo">Vídeo de autoapresentação (1 a 2 minutos) <span aria-hidden="true">*</span></span>
             <label class="upload-simulado" for="w-video">
               <svg width="22" height="22" style="margin-inline:auto" aria-hidden="true"><use href="#i-camera"/></svg>
-              Clique para anexar o vídeo<br>
-              <span class="legenda">(upload simulado; em produção, será aceito link ou arquivo)</span>
+              Clique para anexar o vídeo
               <input type="file" id="w-video" name="wVideo" accept="video/*" aria-labelledby="w-video-rotulo" aria-describedby="w-video-erro">
               <span class="upload-nome" id="w-video-nome"></span>
             </label>
@@ -3649,9 +3635,8 @@ h2.titulo-longo{font-size:clamp(1.9rem,1.2rem + 2.4vw,3rem);line-height:1.05}
 
       <div class="tela-sucesso" id="inscricao-sucesso" hidden tabindex="-1">
         <div class="icone-sucesso"><svg aria-hidden="true"><use href="#i-check"/></svg></div>
-        <h2>Inscrição enviada!</h2>
-        <p>Número de protocolo (simulado): <strong id="inscricao-protocolo"></strong></p>
-        <p>A secretaria da comissão confere a documentação e retorna com a confirmação e as orientações da taxa de inscrição. Fique de olho no e-mail e no WhatsApp informados.</p>
+        <h2>Obrigado!</h2>
+        <p>As inscrições feitas por este site ainda não chegam à comissão. Para seguir com a sua, fale com a equipe pelo <a href="https://wa.me/5512981552955" target="_blank" rel="noopener">WhatsApp (12) 98155-2955</a>.</p>
         <p><a class="link-seta" href="#quero-ir-passo-a-passo" data-rota-link>Ver as próximas etapas do processo</a></p>
       </div>
     </div>
@@ -4127,7 +4112,7 @@ h2.titulo-longo{font-size:clamp(1.9rem,1.2rem + 2.4vw,3rem);line-height:1.05}
         <article class="cartao"><h3>Relatórios</h3><p>O intercambista manda relatórios a cada dois meses para a coordenação de outbounds do distrito.</p><p class="legenda">Regulamento, item 4.8.</p></article>
         <article class="cartao"><h3>Viagens</h3><p>Só com aprovação por escrito do distrito anfitrião, do clube e dos pais, com o roteiro completo, e nunca sozinho. Viagens extras são pagas pela família.</p><p class="legenda">Regulamento, itens 10.7 e 12.5.</p></article>
         <article class="cartao"><h3>Parentes no país</h3><p>Parentes ou amigos que morem no país anfitrião não têm autoridade sobre o estudante: durante o intercâmbio, ele fica sob a tutela do programa.</p><p class="legenda">Regulamento, item 12.2.</p></article>
-        <article class="cartao"><h3>Visitas</h3><p>Combine qualquer visita antes com a comissão, porque ela depende das regras do distrito anfitrião.</p></article>
+        <article class="cartao"><h3>Visitas</h3><p>O distrito não proíbe, mas desaconselha visitas dos pais durante o ano de intercâmbio, porque elas atrapalham a adaptação do jovem. Se a visita acontecer, combine antes com a comissão: ela também depende das regras do distrito anfitrião.</p></article>
       </div>
     </div>
   </div>
@@ -4511,31 +4496,6 @@ h2.titulo-longo{font-size:clamp(1.9rem,1.2rem + 2.4vw,3rem);line-height:1.05}
 </section>
 
 <!-- ══════════════════════════════════════════════════════════════════════════
-     PÁGINA: NOTÍCIAS
-     ══════════════════════════════════════════════════════════════════════════ -->
-<section class="rota-view" data-rota="noticias" aria-labelledby="noticias-titulo">
-  <div class="pagina-hero">
-    <div class="container">
-      <nav class="trilha" aria-label="Você está em"><a href="#inicio" data-rota-link>Início</a> › <span aria-current="page">Notícias</span></nav>
-      <h1 id="noticias-titulo" class="titulo-condensado">Notícias</h1>
-      <p class="lead">Avisos oficiais, prorrogações, eventos e conquistas do programa.</p>
-    </div>
-  </div>
-  <div class="secao">
-    <div class="container">
-      <h2 class="sr-only">Todas as notícias</h2>
-      <div class="grade grade-3" id="noticias-grade">
-        <!-- Cartões gerados por JS a partir de DADOS.noticias -->
-      </div>
-      <div id="noticias-vazio" class="tela-sucesso" hidden style="margin-top:var(--esp-6)">
-        <h2>Nenhuma notícia publicada ainda</h2>
-        <p>Assim que houver novidades do ciclo, elas aparecem aqui e nas nossas redes sociais.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ══════════════════════════════════════════════════════════════════════════
      PÁGINA: CONTATO
      ══════════════════════════════════════════════════════════════════════════ -->
 <section class="rota-view" data-rota="contato" aria-labelledby="contato-titulo">
@@ -4562,7 +4522,7 @@ h2.titulo-longo{font-size:clamp(1.9rem,1.2rem + 2.4vw,3rem);line-height:1.05}
             </li>
             <li class="doc-cartao">
               <div class="doc-icone"><svg width="22" height="22" aria-hidden="true"><use href="#i-mail"/></svg></div>
-              <div class="doc-corpo"><h3>E-mail institucional</h3><p class="legenda">No último edital (2025/26): contato.rye@intercambiod4571.org</p></div>
+              <div class="doc-corpo"><h3>E-mail institucional</h3><p class="legenda"><a href="mailto:contato.rye@intercambiod4571.org">contato.rye@intercambiod4571.org</a></p></div>
             </li>
             <li class="doc-cartao">
               <div class="doc-icone"><svg width="22" height="22" aria-hidden="true"><use href="#i-instagram"/></svg></div>
@@ -4621,7 +4581,7 @@ h2.titulo-longo{font-size:clamp(1.9rem,1.2rem + 2.4vw,3rem);line-height:1.05}
       <h2 style="font-size:var(--fs-xl);margin:var(--esp-6) 0 var(--esp-3)">Seus direitos</h2>
       <p>Você (ou o responsável legal) pode solicitar acesso, correção, portabilidade e eliminação dos dados, além de revogar consentimentos, pelos canais da página <a href="#contato" data-rota-link>Contato</a>.</p>
       <h2 style="font-size:var(--fs-xl);margin:var(--esp-6) 0 var(--esp-3)">Cookies</h2>
-      <p>Este protótipo não usa cookies nem qualquer armazenamento do navegador: por isso não exibe banner de consentimento. Em produção, se houver cookies, o banner vai listar os que forem de fato usados.</p>
+      <p>Este site não usa cookies nem guarda nada no seu navegador, por isso não pede consentimento para cookies. Se isso mudar, esta política vai listar os cookies usados.</p>
       
     </div>
   </div>
@@ -4662,7 +4622,6 @@ h2.titulo-longo{font-size:clamp(1.9rem,1.2rem + 2.4vw,3rem);line-height:1.05}
         <ul>
           <li><a href="#calendario" data-rota-link>Cronograma do ciclo</a></li>
           <li><a href="#quero-ir-prazos" data-rota-link>Prazos de inscrição</a></li>
-          <li><a href="#noticias" data-rota-link>Atividades e eventos</a></li>
         </ul>
       </nav>
       <nav aria-labelledby="rodape-col-documentos">
@@ -4711,7 +4670,7 @@ h2.titulo-longo{font-size:clamp(1.9rem,1.2rem + 2.4vw,3rem);line-height:1.05}
       </span>
       <p class="rodape-roda"><span><strong>Intercâmbio de Jovens do Distrito 4571</strong> · YEP D4571<br>Criando Impacto Duradouro. Rio de Janeiro e São Paulo.</span></p>
       <p>Este site é mantido por voluntários do Distrito 4571 do Rotary International. · <a href="#privacidade" data-rota-link>Política de Privacidade e LGPD</a></p>
-      <p>Contato: (12) 3621-9440 · WhatsApp (12) 98155-2955</p>
+      <p>Contato: (12) 3621-9440 · WhatsApp (12) 98155-2955 · <a href="mailto:contato.rye@intercambiod4571.org">contato.rye@intercambiod4571.org</a></p>
       <details class="creditos-fotos" style="font-size:var(--fs-xs)">
         <summary style="cursor:pointer">Créditos das fotos</summary>
         <p style="margin-top:var(--esp-2);max-width:none">Algumas fotos são do Unsplash, de uso livre pela licença Unsplash. Autores: Alex Lujan, Cameron Cox, Pim de Boer, Agustin Diaz Gargiulo, gustavo nacht, Luke Porter, nika tchokhonelidze, National Cancer Institute, Sidral Mundet, Brelyn Bashrum, Naassom Azevedo, Markus McKay, Mathias Reding, Pretty Pink, LARAM, Thomas Tucker, William Zhang, Umberto di Capua, Ana Carolina, Samuel Nascimento da Silva e The Tampa Bay Estuary Program. <a href="assets/fotos/CREDITOS.md" target="_blank" rel="noopener">Lista completa de créditos</a>. Fotos dos intercambistas 2026-27: acervo do distrito, publicadas com autorização dos responsáveis.</p>
@@ -4723,18 +4682,6 @@ h2.titulo-longo{font-size:clamp(1.9rem,1.2rem + 2.4vw,3rem);line-height:1.05}
 <!-- Datalist global de cidades do distrito (autocomplete nativo) -->
 <datalist id="lista-cidades-distrito"></datalist>
 
-<!-- ══════════════════════════════════════════════════════════════════════════
-     BANNER DE COOKIES (consentimento em memória — protótipo sem cookies reais)
-     ══════════════════════════════════════════════════════════════════════════ -->
-<div class="banner-cookies" id="banner-cookies" role="region" aria-label="Aviso de privacidade e cookies" hidden>
-  <h2>Sua privacidade</h2>
-  <p>Este protótipo não usa cookies nem armazena nada no seu navegador, mas o site final poderá usar cookies essenciais e de métricas. Escolha a sua preferência; ela vale só para esta visita.</p>
-  <div class="form-acoes">
-    <button type="button" class="botao botao-primario botao-pequeno" id="cookies-aceitar">Aceitar todos</button>
-    <button type="button" class="botao botao-secundario botao-pequeno" id="cookies-essenciais">Somente essenciais</button>
-    <a href="#privacidade" data-rota-link style="align-self:center;font-size:var(--fs-sm)">Política de Privacidade</a>
-  </div>
-</div>
 
 <!-- ══════════════════════════════════════════════════════════════════════════
      MODAL DE POLÍTICA DE PRIVACIDADE (resumo, aberto pelos formulários)
@@ -4835,7 +4782,8 @@ DADOS.cidades = [
    Substituir por depoimentos reais com termo de autorização assinado. */
 DADOS.depoimentos = [];
 
-/* Notícias — EXEMPLOS ILUSTRATIVOS para demonstrar o componente. */
+/* Notícias: a página está fora do ar até haver notícias reais. Para reativar, recuperar a seção
+   "PÁGINA: NOTÍCIAS" e os links do menu no commit d2391c2 e preencher esta lista. */
 DADOS.noticias = [];
 
 /* Países parceiros informados pela coordenação do programa em 13/12/2026.
@@ -5109,8 +5057,6 @@ function idadeEm(nascStr, ref){
   if (m<0 || (m===0 && r.getDate()<n.getDate())) idade--;
   return idade;
 }
-/* Consentimento de cookies — apenas em memória (some ao recarregar) */
-let consentimentoCookies = null;
 
 /* ══════════════════════════════════════════════════════════════════════════
    ROTEADOR — hash routing (#/rota/subsecao), estado da rota em memória
@@ -5130,7 +5076,6 @@ const TITULOS = {
   'documentos':'Documentos | Intercâmbio de Jovens D4571',
   'calendario':'Calendário | Intercâmbio de Jovens D4571',
   'depoimentos':'Depoimentos e galeria | Intercâmbio de Jovens D4571',
-  'noticias':'Notícias | Intercâmbio de Jovens D4571',
   'contato':'Contato | Intercâmbio de Jovens D4571',
   'privacidade':'Política de Privacidade | Intercâmbio de Jovens D4571',
   'pais':'Para pais e responsáveis | Intercâmbio de Jovens D4571',
@@ -5954,7 +5899,7 @@ function initWizard(){
     input.addEventListener('change', ()=>{
       const nome = input.files && input.files[0] ? input.files[0].name : '';
       wizardEstado.arquivos[idInput] = nome;
-      document.getElementById(idNome).textContent = nome ? `✓ ${nome} (simulado)` : '';
+      document.getElementById(idNome).textContent = nome ? `✓ ${nome}` : '';
     });
   });
 
@@ -5993,7 +5938,7 @@ function initWizard(){
       ok('w-escola-contato', v=>v.trim().length>=8, 'Informe um contato da escola.');
       if (!wizardEstado.arquivos['w-historico']){
         const msgEl = $('#w-historico-erro');
-        msgEl.textContent = 'Anexe o histórico e o boletim (upload simulado).';
+        msgEl.textContent = 'Anexe o histórico e o boletim.';
         msgEl.classList.add('visivel');
         erros.push({id:'w-historico', msg:'Histórico escolar não anexado.'});
       } else { $('#w-historico-erro').classList.remove('visivel'); }
@@ -6021,13 +5966,13 @@ function initWizard(){
       const fotosFaltando = ['w-foto1','w-foto2','w-foto3','w-foto4','w-foto5'].filter(id=>!wizardEstado.arquivos[id]);
       const fotosErro = $('#w-fotos-erro');
       if (fotosFaltando.length){
-        fotosErro.textContent = `Faltam ${fotosFaltando.length} das 5 fotos exigidas (upload simulado).`;
+        fotosErro.textContent = `Faltam ${fotosFaltando.length} das 5 fotos exigidas.`;
         fotosErro.classList.add('visivel');
         erros.push({id:fotosFaltando[0], msg:'As 5 fotos exigidas não foram todas anexadas.'});
       } else { fotosErro.textContent=''; fotosErro.classList.remove('visivel'); }
       if (!wizardEstado.arquivos['w-video']){
         const vErro = $('#w-video-erro');
-        vErro.textContent = 'Anexe o vídeo de autoapresentação (upload simulado).';
+        vErro.textContent = 'Anexe o vídeo de autoapresentação.';
         vErro.classList.add('visivel');
         erros.push({id:'w-video', msg:'Vídeo de autoapresentação não anexado.'});
       } else { $('#w-video-erro').classList.remove('visivel'); }
@@ -6126,7 +6071,7 @@ function initWizard(){
       { etapa:4, titulo:'Sobre você', linhas:[
         ['Carta do candidato', (d.wCarta||'').slice(0,140)+'…'],
         ['Carta dos pais', (d.wCartaPais||'').slice(0,140)+'…'],
-        ['Fotos', ['w-foto1','w-foto2','w-foto3','w-foto4','w-foto5'].map(k=>arq[k]).filter(Boolean).length+' de 5 anexadas (simulado)'],
+        ['Fotos', ['w-foto1','w-foto2','w-foto3','w-foto4','w-foto5'].map(k=>arq[k]).filter(Boolean).length+' de 5 anexadas'],
         ['Vídeo', arq['w-video']||'não informado']]},
       { etapa:5, titulo:'Clube, termos e taxa', linhas:[
         ['Clube patrocinador', d.wClube==='sem-contato' ? 'Apoio da comissão para indicação de clube' : d.wClube],
@@ -6153,8 +6098,6 @@ function initWizard(){
         return;
       }
     }
-    const protocolo = 'PIJ-' + new Date().getFullYear() + '-' + String(Math.floor(1000+Math.random()*9000));
-    $('#inscricao-protocolo').textContent = protocolo;
     form.hidden = true;
     $('#wizard-progresso').hidden = true;
     const sucesso = $('#inscricao-sucesso');
@@ -6233,16 +6176,8 @@ function initFormHospedar(){
 }
 
 /* ══════════════════════════════════════════════════════════════════════════
-   BANNER DE COOKIES · MODAL DE PRIVACIDADE · IDIOMA INBOUNDS
+   MODAL DE PRIVACIDADE · IDIOMA INBOUNDS
    ══════════════════════════════════════════════════════════════════════════ */
-function initCookies(){
-  const banner = $('#banner-cookies');
-  if (consentimentoCookies===null){
-    /* protótipo sem cookies: o banner não abre sozinho */
-  }
-  $('#cookies-aceitar').addEventListener('click', ()=>{ consentimentoCookies='todos'; banner.hidden = true; });
-  $('#cookies-essenciais').addEventListener('click', ()=>{ consentimentoCookies='essenciais'; banner.hidden = true; });
-}
 
 function initModalPrivacidade(){
   const modal = $('#modal-privacidade');
@@ -6338,7 +6273,6 @@ document.addEventListener('DOMContentLoaded', ()=>{
   initFormInteresse();
   initWizard();
   initFormHospedar();
-  initCookies();
   initModalPrivacidade();
   initLightboxVideos();
   initIdiomaInbounds();
