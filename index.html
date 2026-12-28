@@ -884,7 +884,7 @@ textarea.campo{min-height:7rem;resize:vertical}
 .banner-cookies p{font-size:var(--fs-sm)}
 .banner-cookies .form-acoes{margin-top:var(--esp-4)}
 dialog.modal{
-  border:none;border-radius:var(--raio-lg);box-shadow:var(--sombra-3);
+  margin:auto;border:none;border-radius:var(--raio-lg);box-shadow:var(--sombra-3);
   padding:0;max-width:min(38rem,92vw);width:100%;max-height:85vh;
 }
 dialog.modal::backdrop{background:rgba(0,0,0,.5)}
@@ -1111,10 +1111,25 @@ h2.titulo-condensado{font-size:clamp(2.5rem,1.4rem + 4vw,4.5rem)}
 .galeria-exterior figure{margin:0 0 var(--esp-5);break-inside:avoid}
 .galeria-exterior img{display:block;width:100%;height:auto}
 .galeria-exterior figcaption{font-size:.9rem;color:var(--cor-texto-suave);margin-top:var(--esp-2)}
-.depoimentos-video{display:flex;flex-wrap:wrap;gap:var(--esp-6);align-items:flex-start}
-.depoimentos-video figure{margin:0;flex:0 1 320px}
-.depoimentos-video video{display:block;width:100%;height:auto;background:#000}
-.depoimentos-video figcaption{font-size:.9rem;color:var(--cor-texto-suave);margin-top:var(--esp-2)}
+.videos-depo{list-style:none;margin:0;padding:0;display:grid;gap:var(--esp-6);grid-template-columns:repeat(auto-fill,minmax(min(100%,18rem),1fr))}
+.video-depo-capa{position:relative;display:block;aspect-ratio:16/9;overflow:hidden;background:var(--preto)}
+.video-depo-capa img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .2s ease}
+.video-depo-capa:hover img,.video-depo-capa:focus-visible img{transform:scale(1.03)}
+.video-depo-capa:focus-visible{outline:3px solid var(--cor-foco);outline-offset:3px}
+.video-depo-play{position:absolute;inset:0;margin:auto;width:4rem;height:4rem;border-radius:50%;background:rgba(0,0,0,.6);box-shadow:0 0 0 2px rgba(255,255,255,.9);display:flex;align-items:center;justify-content:center;transition:background-color .2s ease}
+.video-depo-play::before{content:"";border-style:solid;border-width:.75rem 0 .75rem 1.2rem;border-color:transparent transparent transparent var(--branco);margin-left:.3rem}
+.video-depo-capa:hover .video-depo-play,.video-depo-capa:focus-visible .video-depo-play{background:var(--rotary-royal-blue)}
+.video-depo-duracao{position:absolute;right:.5rem;bottom:.5rem;padding:.1rem .45rem;background:rgba(0,0,0,.75);color:var(--branco);font-size:.8rem;font-weight:600;line-height:1.4}
+.video-depo-nome{margin:var(--esp-3) 0 0;font-weight:700;color:var(--cor-texto-forte)}
+.video-depo-info{margin:0;font-size:.9rem;color:var(--cor-texto-suave)}
+@media (prefers-reduced-motion:reduce){.video-depo-capa img,.video-depo-play{transition:none}.video-depo-capa:hover img,.video-depo-capa:focus-visible img{transform:none}}
+dialog.modal-video{max-width:min(62rem,94vw);background:var(--preto);color:var(--branco);overflow:hidden}
+dialog.modal-video::backdrop{background:rgba(0,0,0,.85)}
+.modal-video .modal-cabecalho{position:static;background:var(--preto);border-bottom-color:rgba(255,255,255,.15);padding:var(--esp-3) var(--esp-5)}
+.modal-video .modal-cabecalho h2{color:var(--branco)}
+.modal-video .modal-fechar{color:var(--branco)}
+.modal-video .modal-fechar:hover{background:rgba(255,255,255,.15)}
+.modal-video video{display:block;width:100%;height:min(calc(85vh - 4rem),34rem);object-fit:contain;background:var(--preto)}
 .equipe-funcao{font-family:var(--fonte-display);font-stretch:75%;font-weight:800;text-transform:uppercase;font-size:1.3rem;line-height:1.05;color:var(--rotary-royal-blue);margin:0}
 .equipe-nome{font-weight:var(--peso-semi);font-size:1.05rem;margin:0}
 .equipe-info{list-style:none;padding:0;margin:0;font-size:.9rem}
@@ -2392,22 +2407,28 @@ h2.titulo-longo{font-size:clamp(1.9rem,1.2rem + 2.4vw,3rem);line-height:1.05}
         <h2 class="titulo-condensado">Depoimentos</h2>
         <p class="lead">Recados que os outbounds gravaram em dezembro de 2026, contando como está sendo o intercâmbio. Os vídeos têm legendas em português.</p>
       </div>
-      <div class="depoimentos-video">
-        <figure>
-          <video controls preload="none" playsinline width="368" height="368" poster="assets/fotos/intercambistas/depoimento-pedro-c-suica.webp">
-            <source src="assets/videos/depoimento-pedro-c-suica.mp4" type="video/mp4">
-            <track kind="captions" src="assets/videos/depoimento-pedro-c-suica.vtt" srclang="pt-BR" label="Português" default>
-          </video>
-          <figcaption>Pedro C., na Suíça (40 s)</figcaption>
-        </figure>
-        <figure>
-          <video controls preload="none" playsinline width="480" height="854" poster="assets/fotos/intercambistas/depoimento-livia-l-tchequia.webp">
-            <source src="assets/videos/depoimento-livia-l-tchequia.mp4" type="video/mp4">
-            <track kind="captions" src="assets/videos/depoimento-livia-l-tchequia.vtt" srclang="pt-BR" label="Português" default>
-          </video>
-          <figcaption>Lívia L., na República Tcheca (43 s)</figcaption>
-        </figure>
-      </div>
+      <ul class="videos-depo">
+        <li class="video-depo">
+          <a class="video-depo-capa" href="assets/videos/depoimento-pedro-c-suica.mp4" data-video="assets/videos/depoimento-pedro-c-suica.mp4" data-legenda="assets/videos/depoimento-pedro-c-suica.vtt" data-poster="assets/fotos/intercambistas/depoimento-pedro-c-suica.webp" data-titulo="Pedro C., na Suíça">
+            <img src="assets/fotos/intercambistas/depoimento-pedro-c-suica-capa.webp" alt="" width="640" height="360" loading="lazy">
+            <span class="video-depo-play" aria-hidden="true"></span>
+            <span class="video-depo-duracao" aria-hidden="true">0:40</span>
+            <span class="sr-only">Assistir ao depoimento de Pedro C., na Suíça (40 segundos, com legendas)</span>
+          </a>
+          <p class="video-depo-nome">Pedro C.</p>
+          <p class="video-depo-info">Suíça</p>
+        </li>
+        <li class="video-depo">
+          <a class="video-depo-capa" href="assets/videos/depoimento-livia-l-tchequia.mp4" data-video="assets/videos/depoimento-livia-l-tchequia.mp4" data-legenda="assets/videos/depoimento-livia-l-tchequia.vtt" data-poster="assets/fotos/intercambistas/depoimento-livia-l-tchequia.webp" data-titulo="Lívia L., na República Tcheca">
+            <img src="assets/fotos/intercambistas/depoimento-livia-l-tchequia-capa.webp" alt="" width="640" height="360" loading="lazy">
+            <span class="video-depo-play" aria-hidden="true"></span>
+            <span class="video-depo-duracao" aria-hidden="true">0:43</span>
+            <span class="sr-only">Assistir ao depoimento de Lívia L., na República Tcheca (43 segundos, com legendas)</span>
+          </a>
+          <p class="video-depo-nome">Lívia L.</p>
+          <p class="video-depo-info">República Tcheca</p>
+        </li>
+      </ul>
     </div>
   </div>
 </section>
@@ -4811,6 +4832,14 @@ h2.titulo-longo{font-size:clamp(1.9rem,1.2rem + 2.4vw,3rem);line-height:1.05}
   </div>
 </dialog>
 
+<dialog class="modal modal-video" id="modal-video" aria-labelledby="modal-video-titulo">
+  <div class="modal-cabecalho">
+    <h2 id="modal-video-titulo">Depoimento</h2>
+    <button type="button" class="modal-fechar" data-fecha-modal aria-label="Fechar o vídeo">×</button>
+  </div>
+  <video controls playsinline preload="none"></video>
+</dialog>
+
 <!-- ══════════════════════════════════════════════════════════════════════════
      PAINEL DEMO (apenas protótipo): alterna estados do ciclo de inscrições
      ══════════════════════════════════════════════════════════════════════════ -->
@@ -6353,6 +6382,42 @@ function initModalPrivacidade(){
   modal.addEventListener('click', e=>{ if (e.target===modal) modal.close(); });
 }
 
+function initLightboxVideos(){
+  const modal = $('#modal-video');
+  if (!modal || typeof modal.showModal !== 'function') return;   /* sem suporte: o link abre o arquivo do vídeo */
+  const video = $('video', modal), titulo = $('#modal-video-titulo', modal);
+  let origem = null;
+  const tirarLegendas = ()=> $$('track', video).forEach(t=> video.removeChild(t));
+  document.addEventListener('click', e=>{
+    const link = e.target.closest('a[data-video]');
+    if (!link) return;
+    e.preventDefault();
+    origem = link;
+    titulo.textContent = link.dataset.titulo;
+    tirarLegendas();
+    video.poster = link.dataset.poster || '';
+    video.src = link.dataset.video;
+    if (link.dataset.legenda){
+      const faixa = document.createElement('track');
+      Object.assign(faixa, { kind:'captions', srclang:'pt-BR', label:'Português', src:link.dataset.legenda, default:true });
+      video.appendChild(faixa);
+      faixa.track.mode = 'showing';
+    }
+    modal.showModal();
+    const tocando = video.play();
+    if (tocando && tocando.catch) tocando.catch(()=>{});
+  });
+  $$('[data-fecha-modal]', modal).forEach(b=> b.addEventListener('click', ()=> modal.close()));
+  modal.addEventListener('click', e=>{ if (e.target===modal) modal.close(); });
+  modal.addEventListener('close', ()=>{
+    video.pause();
+    video.removeAttribute('src');
+    tirarLegendas();
+    video.load();
+    if (origem) origem.focus();
+  });
+}
+
 function initIdiomaInbounds(){
   const titulos = { en:'Welcome to District 4571!', es:'¡Bienvenido al Distrito 4571!', pt:'Bem-vindo ao Distrito 4571!' };
   const leads = {
@@ -6396,6 +6461,7 @@ document.addEventListener('DOMContentLoaded', ()=>{
   initFormHospedar();
   initCookies();
   initModalPrivacidade();
+  initLightboxVideos();
   initIdiomaInbounds();
   aplicarEstadoCiclo();
   navegar();
