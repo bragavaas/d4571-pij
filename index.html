@@ -1323,6 +1323,19 @@ h2.titulo-longo{font-size:clamp(1.9rem,1.2rem + 2.4vw,3rem);line-height:1.05}
   .prog-painel,.prog-painel img,.prog-texto{transition:none}
   .prog-painel img,.prog-texto,.prog-painel.saindo .prog-texto{transform:none}
 }
+/* Home · onde o distrito está: São Paulo e Rio de Janeiro lado a lado, regiões nas cores do mapa */
+.h-estados{display:grid;gap:var(--esp-7) var(--esp-7);margin-top:var(--esp-6)}
+@media(min-width:900px){.h-estados{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.h-estado h3{font-family:var(--fonte-display);font-stretch:85%;font-weight:800;font-size:var(--fs-xl);line-height:1.1;text-transform:uppercase;color:var(--rotary-royal-blue);padding-bottom:var(--esp-2);border-bottom:1px solid var(--cor-borda)}
+.h-estado-fotos{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--esp-3);margin:var(--esp-4) 0 var(--esp-5)}
+.h-estado-fotos figure{margin:0}
+.h-estado-fotos .foto{aspect-ratio:4/3;border-radius:var(--raio-md)}
+.h-estado-fotos figcaption{font-family:var(--fonte-display);font-stretch:80%;font-weight:750;font-size:.95rem;text-transform:uppercase;margin-top:.4rem;color:var(--rotary-royal-blue)}
+.h-regioes{list-style:none;padding:0;display:flex;flex-direction:column;gap:var(--esp-4)}
+.h-regioes li{display:flex;gap:var(--esp-4);align-items:flex-start}
+.h-reg-letra{flex:none;display:grid;place-items:center;width:2.75rem;height:2.75rem;border-radius:var(--raio-sm);background:var(--cor-regiao);color:var(--cor-letra);font-family:var(--fonte-display);font-stretch:85%;font-weight:800;font-size:1.5rem;line-height:1}
+.h-reg-nome{font-weight:var(--peso-semi);font-size:var(--fs-sm);color:var(--rotary-royal-blue)}
+.h-reg-cidades{font-size:.95rem;line-height:1.55}
 </style>
 
 </head>
@@ -1793,37 +1806,46 @@ h2.titulo-longo{font-size:clamp(1.9rem,1.2rem + 2.4vw,3rem);line-height:1.05}
     <div class="container">
       <div class="h-cabecalho">
         <h2 class="titulo-condensado">Onde o Distrito<br>4571 está</h2>
-        <p>Do Vale do Paraíba e do Litoral Norte paulista à capital fluminense, à Baixada, ao Sul Fluminense e à Região Serrana. É esta região que recebe os intercambistas de fora.</p>
+        <p>Cidades de São Paulo e do Rio de Janeiro, divididas em cinco regiões. É esta região que recebe os intercambistas de fora.</p>
       </div>
-      <div class="h-regiao">
-        <figure><div class="foto"><img src="assets/fotos/rio-cristo.webp" alt="Cristo Redentor e a Baía de Guanabara vistos do alto" width="1600" height="902" loading="lazy"></div><figcaption>Rio de Janeiro</figcaption></figure>
-        <figure><div class="foto"><img src="assets/fotos/petropolis.webp" alt="Catedral de Petrópolis sob céu azul" width="1000" height="750" loading="lazy"></div><figcaption>Petrópolis</figcaption></figure>
-        <figure><div class="foto"><img src="assets/fotos/ilhabela.webp" alt="Barco branco no mar azul do litoral norte paulista" width="1000" height="1333" loading="lazy"></div><figcaption>Litoral Norte</figcaption></figure>
+      <div class="h-estados">
+        <div class="h-estado" role="group" aria-labelledby="estado-sp">
+          <h3 id="estado-sp">São Paulo</h3>
+          <div class="h-estado-fotos">
+            <figure><div class="foto"><img src="assets/fotos/ilhabela.webp" alt="Barco branco no mar azul do litoral norte paulista" width="1000" height="1333" loading="lazy"></div><figcaption>Ilhabela</figcaption></figure>
+            <figure><div class="foto"><img src="assets/fotos/intercambistas/grupo-parque-capivari.webp" alt="Grupo de intercambistas de blazer numa moldura de bondinho do Parque Capivari" width="666" height="444" loading="lazy"></div><figcaption>Campos do Jordão</figcaption></figure>
+          </div>
+          <ul class="h-regioes">
+            <li style="--cor-regiao:var(--rotary-slate);--cor-letra:#fff"><span class="h-reg-letra" aria-hidden="true">A</span><div><p class="h-reg-nome">Região A</p><p class="h-reg-cidades">São José dos Campos, Jacareí, Caraguatatuba, Ubatuba, São Sebastião, Ilhabela, Guararema e Santa Branca</p></div></li>
+            <li style="--cor-regiao:var(--rotary-lavender);--cor-letra:var(--rotary-royal-blue)"><span class="h-reg-letra" aria-hidden="true">B</span><div><p class="h-reg-nome">Região B</p><p class="h-reg-cidades">Taubaté, Pindamonhangaba, Guaratinguetá, Caçapava, Lorena, Cruzeiro, Campos do Jordão, Tremembé, Aparecida, Potim, Cunha, Piquete e Roseira</p></div></li>
+          </ul>
+        </div>
+        <div class="h-estado" role="group" aria-labelledby="estado-rj">
+          <h3 id="estado-rj">Rio de Janeiro</h3>
+          <div class="h-estado-fotos">
+            <figure><div class="foto"><img src="assets/fotos/petropolis.webp" alt="Catedral de Petrópolis sob céu azul" width="1000" height="750" loading="lazy"></div><figcaption>Petrópolis</figcaption></figure>
+            <figure><div class="foto"><img src="assets/fotos/rio-cristo.webp" alt="Cristo Redentor e a Baía de Guanabara vistos do alto" width="1600" height="902" loading="lazy"></div><figcaption>Rio de Janeiro</figcaption></figure>
+          </div>
+          <ul class="h-regioes">
+            <li style="--cor-regiao:var(--rotary-storm);--cor-letra:#fff"><span class="h-reg-letra" aria-hidden="true">C</span><div><p class="h-reg-nome">Região C</p><p class="h-reg-cidades">Volta Redonda, Barra Mansa, Angra dos Reis, Resende, Barra do Piraí, Valença, Vassouras, Miguel Pereira, Porto Real, Mendes e Engenheiro Paulo de Frontin</p></div></li>
+            <li style="--cor-regiao:var(--rotary-powder-blue);--cor-letra:var(--rotary-royal-blue)"><span class="h-reg-letra" aria-hidden="true">D</span><div><p class="h-reg-nome">Região D</p><p class="h-reg-cidades">Duque de Caxias, Nova Iguaçu, Belford Roxo, São João de Meriti, Petrópolis, Mesquita, Nilópolis, Queimados, Itaguaí, Três Rios, Paraíba do Sul e Paracambi</p></div></li>
+            <li style="--cor-regiao:var(--rotary-taupe);--cor-letra:var(--rotary-royal-blue)"><span class="h-reg-letra" aria-hidden="true">E</span><div><p class="h-reg-nome">Região E</p><p class="h-reg-cidades">Rio de Janeiro</p></div></li>
+          </ul>
+        </div>
       </div>
       <div class="h-busca">
         <div>
           <h3>Encontre o Rotary Club mais perto de você</h3>
-          <p style="margin-block:var(--esp-3)">Digite a sua cidade. Se ela fica na área do Distrito 4571, mostramos como falar com um clube local.</p>
+          <p style="margin-top:var(--esp-3)">Digite a sua cidade. Se ela fica na área do Distrito 4571, mostramos como falar com um clube local.</p>
+        </div>
+        <div>
           <div class="busca-clube">
             <label class="sr-only" for="busca-cidade">Buscar cidade</label>
-            <input class="campo" type="text" id="busca-cidade" placeholder="Ex.: Taubaté, Petrópolis, Rio de Janeiro" autocomplete="off" role="combobox" aria-expanded="false" aria-controls="busca-lista" aria-autocomplete="list">
+            <input class="campo" type="text" id="busca-cidade" placeholder="Ex.: São José dos Campos, Taubaté, Volta Redonda" autocomplete="off" role="combobox" aria-expanded="false" aria-controls="busca-lista" aria-autocomplete="list">
             <ul class="autocomplete-lista" id="busca-lista" role="listbox" aria-label="Cidades sugeridas" hidden></ul>
           </div>
           <div class="resultado-clube" id="resultado-clube" aria-live="polite"></div>
         </div>
-        <details>
-          <summary style="cursor:pointer;font-weight:var(--peso-semi);color:var(--rotary-royal-blue)">Ver todas as cidades e áreas atendidas</summary>
-          <div style="margin-top:var(--esp-4)">
-            <h4 style="font-size:var(--fs-base)">São Paulo</h4>
-            <ul class="lista-cidades">
-              <li>Taubaté</li><li>São José dos Campos</li><li>Jacareí</li><li>Caçapava</li><li>Pindamonhangaba</li><li>Guaratinguetá</li><li>Aparecida</li><li>Lorena</li><li>Cruzeiro</li><li>Cunha</li><li>Piquete</li><li>Roseira</li><li>Potim</li><li>Campos do Jordão</li><li>Guararema</li><li>Caraguatatuba</li><li>São Sebastião</li><li>Ilhabela</li><li>Ubatuba</li>
-            </ul>
-            <h4 style="font-size:var(--fs-base);margin-top:var(--esp-4)">Rio de Janeiro</h4>
-            <ul class="lista-cidades">
-              <li>Rio de Janeiro (Centro, Copacabana, Leblon-Gávea, Tijuca, Barra da Tijuca, Bangu, Rio Comprido, Rocha Miranda e Imperial)</li><li>Petrópolis</li><li>Nova Iguaçu</li><li>Duque de Caxias</li><li>Belford Roxo</li><li>Nilópolis</li><li>Mesquita</li><li>Queimados</li><li>Volta Redonda</li><li>Barra Mansa</li><li>Barra do Piraí</li><li>Resende</li><li>Valença</li><li>Angra dos Reis</li><li>Engenheiro Paulo de Frontin</li>
-            </ul>
-          </div>
-        </details>
       </div>
     </div>
   </div>
@@ -4869,7 +4891,54 @@ DADOS.cidades = [
   { nome:'Resende', uf:'RJ', regiao:'Sul Fluminense' },
   { nome:'Valença', uf:'RJ', regiao:'Sul Fluminense' , certificados:['Rotary Club de Valença-Centenário'] },
   { nome:'Angra dos Reis', uf:'RJ', regiao:'Costa Verde' },
-  { nome:'Engenheiro Paulo de Frontin', uf:'RJ', regiao:'Centro-Sul Fluminense' , certificados:['Rotary Club de Engenheiro Paulo de Frontin'] }
+  { nome:'Engenheiro Paulo de Frontin', uf:'RJ', regiao:'Centro-Sul Fluminense' , certificados:['Rotary Club de Engenheiro Paulo de Frontin'] },
+  /* Cidades com Rotary Club que faltavam (mapa do distrito, ed. 12/06/2021) */
+  { nome:'Santa Branca', uf:'SP', regiao:'Vale do Paraíba' },
+  { nome:'Tremembé', uf:'SP', regiao:'Vale do Paraíba' },
+  { nome:'Porto Real', uf:'RJ', regiao:'Sul Fluminense' },
+  { nome:'Vassouras', uf:'RJ', regiao:'Centro-Sul Fluminense' },
+  { nome:'Mendes', uf:'RJ', regiao:'Centro-Sul Fluminense' },
+  { nome:'Miguel Pereira', uf:'RJ', regiao:'Centro-Sul Fluminense' },
+  { nome:'Três Rios', uf:'RJ', regiao:'Centro-Sul Fluminense' },
+  { nome:'Paraíba do Sul', uf:'RJ', regiao:'Centro-Sul Fluminense' },
+  { nome:'São João de Meriti', uf:'RJ', regiao:'Baixada Fluminense' },
+  { nome:'Paracambi', uf:'RJ', regiao:'Baixada Fluminense' },
+  { nome:'Itaguaí', uf:'RJ', regiao:'Costa Verde' },
+  /* Cidades da área do distrito sem Rotary Club no mesmo mapa */
+  { nome:'São Bento do Sapucaí', uf:'SP', regiao:'Serra da Mantiqueira' },
+  { nome:'Santo Antônio do Pinhal', uf:'SP', regiao:'Serra da Mantiqueira' },
+  { nome:'Monteiro Lobato', uf:'SP', regiao:'Vale do Paraíba' },
+  { nome:'Lagoinha', uf:'SP', regiao:'Vale do Paraíba' },
+  { nome:'São Luiz do Paraitinga', uf:'SP', regiao:'Vale do Paraíba' },
+  { nome:'Redenção da Serra', uf:'SP', regiao:'Vale do Paraíba' },
+  { nome:'Jambeiro', uf:'SP', regiao:'Vale do Paraíba' },
+  { nome:'Natividade da Serra', uf:'SP', regiao:'Vale do Paraíba' },
+  { nome:'Paraibuna', uf:'SP', regiao:'Vale do Paraíba' },
+  { nome:'Canas', uf:'SP', regiao:'Vale do Paraíba' },
+  { nome:'Cachoeira Paulista', uf:'SP', regiao:'Vale do Paraíba' },
+  { nome:'Lavrinhas', uf:'SP', regiao:'Vale do Paraíba' },
+  { nome:'Queluz', uf:'SP', regiao:'Vale do Paraíba' },
+  { nome:'Silveiras', uf:'SP', regiao:'Vale do Paraíba' },
+  { nome:'Areias', uf:'SP', regiao:'Vale do Paraíba' },
+  { nome:'São José do Barreiro', uf:'SP', regiao:'Vale do Paraíba' },
+  { nome:'Arapeí', uf:'SP', regiao:'Vale do Paraíba' },
+  { nome:'Bananal', uf:'SP', regiao:'Vale do Paraíba' },
+  { nome:'Salesópolis', uf:'SP', regiao:'Alto Tietê' },
+  { nome:'Biritiba Mirim', uf:'SP', regiao:'Alto Tietê' },
+  { nome:'Itatiaia', uf:'RJ', regiao:'Sul Fluminense' },
+  { nome:'Quatis', uf:'RJ', regiao:'Sul Fluminense' },
+  { nome:'Pinheiral', uf:'RJ', regiao:'Sul Fluminense' },
+  { nome:'Piraí', uf:'RJ', regiao:'Sul Fluminense' },
+  { nome:'Rio Claro', uf:'RJ', regiao:'Sul Fluminense' },
+  { nome:'Rio das Flores', uf:'RJ', regiao:'Sul Fluminense' },
+  { nome:'Paty do Alferes', uf:'RJ', regiao:'Centro-Sul Fluminense' },
+  { nome:'Comendador Levy Gasparian', uf:'RJ', regiao:'Centro-Sul Fluminense' },
+  { nome:'Areal', uf:'RJ', regiao:'Centro-Sul Fluminense' },
+  { nome:'São José do Vale do Rio Preto', uf:'RJ', regiao:'Região Serrana' },
+  { nome:'Japeri', uf:'RJ', regiao:'Baixada Fluminense' },
+  { nome:'Seropédica', uf:'RJ', regiao:'Baixada Fluminense' },
+  { nome:'Mangaratiba', uf:'RJ', regiao:'Costa Verde' },
+  { nome:'Paraty', uf:'RJ', regiao:'Costa Verde' },
 ];
 
 /* Depoimentos — FICTÍCIOS, apenas para demonstrar o componente.
